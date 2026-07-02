@@ -1,6 +1,6 @@
-# Edison Papers — AI-Assisted Transcription Benchmark
+# Evolving Edison Papers
 
-A benchmark-first pipeline for AI-assisted transcription of historical documents from the
+A pipeline for transcription of historical documents from the
 [Thomas A. Edison Papers](https://edisondigital.rutgers.edu) archive (1880s–1890s letters,
 telegrams, technical notes, and patent drafts).
 
