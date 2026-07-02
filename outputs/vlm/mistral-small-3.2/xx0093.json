@@ -1,0 +1,27 @@
+{
+  "document_id": "xx0093",
+  "method": "mistral-small-3.2",
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "doc_type": "Letter",
+  "book_type": "Experimental Note",
+  "known_challenges": [
+    "handwriting",
+    "marginal_note",
+    "long_document"
+  ],
+  "page_count": 1,
+  "prediction": "Friend Siemens, Have been thinking over the system proposed for Frankfort, and I cannot clearly see what becomes of the lamps should a short circuit occur on one of the split circuits. I think it would be safer to double wind your regular dynamo and use it as a continuous current transformer, opening three or four sub-stations, each in charge of a boy. There is absolutely no spark on these transformers, the action as a motor being the opposite as a dynamo. You can have several transformers at each station taking them off as the load diminishes, thus obtaining best economy. 1200 volts could be used on trunk main leading to sub stations all being in multiple arc. I have not received details of copper process. Your contract will probably go through if we can remove the objections of Drexel Morgan & Co. I cabled Siemens Bros today for prices on 140 miles cable for conveying 20,000 horsepower to Buffalo from Niagara Falls. I propose laying gutta percha cable all the way (20 miles) in the river and canal. Drexel Morgan & other bankers are interested and I think they will do it. Give my respects to your kind wife. Very truly, Thomas A. Edison Orange N.J. Nov. 2, 1889",
+  "ground_truth": "Orange N.J. Nov 2 1889-Friend Siemens Have been thinking over the system proposed for Frankfort, and I cannot clearly see what becomes of the lamps should a short circuit occur on one of the split circuits- I think it would be safer to double wind your regular dynamo and use it as a continuous current transformer, opening three or four sub stations each in charge of a boy. There is absolutely no spark on these transformers the action as a motor being the opposite as a dynamo. You can have several transformers at each station taking them o\" as the load diminishes thus obtaining best economy. 1200 volts could be used on trunk main leading to sub stations all being in multiple arc- I have not received details of copper process- Your contract will probably go through if we can remove the objections of Drexel Morgan & Co- I cabled Siemens Bros today for prices 140 miles cable for conveying 20,000 horsepower to Buffalo from Niagara Falls- I propose laying gutta percha cable all the way (20 miles) in the river and canal. Drexel Morgan & other bankers are interested and I think they will do it. Give my respects to your kind wife Very truly Thomas A Edison",
+  "metrics": {
+    "cer": 0.0567,
+    "wer": 0.1196
+  },
+  "usage": {
+    "cost": 0.00019,
+    "prompt_tokens": 1807,
+    "completion_tokens": 270
+  },
+  "runtime_seconds": 0.0,
+  "run_date": "2026-06-25T13:49:02.839251",
+  "prompt_version": "v2_edison_context"
+}

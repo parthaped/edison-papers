@@ -1,0 +1,27 @@
+{
+  "document_id": "ew0305",
+  "method": "qwen3.6-27b",
+  "model": "qwen/qwen3.6-27b",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note"
+  ],
+  "page_count": 1,
+  "prediction": "Westinghouse New York City, 7th Oct. 1889. My dear Sir: I intended to go out and dine with you, and spend the evening. But the conference on the Filament case has lasted all day in my office until 5-30, and the accumulated work of the day will compel me to continue at work this evening. I am pushing things all along the line, and it keeps me busy day and night. I procured a certified copy of Bradley's decision late this afternoon. I am keeping the typewriters at work to night making copies. One copy has just come in, and I send it to you by bearer, thinking you may like to look it over this evening. Please keep it. When I took the lawyers up stairs to lunch today, Mr. Kerr called me over to a table where he, Westinghouse and associates were lunching. Mr. Westinghouse remarked to me that he felt very much hurt by your calling him a \"shyster\" in this mornings \"Herald\". He was really cut up about it. I shall certainly go out to see you tomorrow morning. Please present my compliments to the Countess, and believe me to remain, Sincerely yours, J. W. Bates To Mr. Edison.",
+  "ground_truth": "New York City, 7th Oct. 1889. My dear Sir: I intended to go out and dine with you, and spend the evening. But the conference on the Filament case has lasted all day in my office until 5-30, and the accumulated work of the day will compel me to continue at work this evening. I am pushing things all along the line, and it keeps me busy day and night. I procured a certified copy of Bradley’s decision late this afternoon. I am keeping the typewriters at work to night making copies. One copy has just come in, and I send it to you by bearer, thinking you may like to look it over this evening. Please keep it. When I took the lawyers up stairs to lunch today, Mr. Kerr called me over to a table where he, Westinghouse and associates were lunching. Mr. Westinghouse remarked to me that he felt very much hurt by your calling him a “shyster” in this mornings “Herald.” He was really cut up about it. I shall certainly go out to see you tomorrow morning. Please\npresent my compliments to the Countess, and believe me to remain, Sincerely yours, S. B. Eaton",
+  "metrics": {
+    "cer": 0.0351,
+    "wer": 0.0503
+  },
+  "usage": {
+    "cost": 0.003326,
+    "prompt_tokens": 654,
+    "completion_tokens": 978
+  },
+  "runtime_seconds": 24.78,
+  "run_date": "2026-06-25T10:02:05.434252",
+  "prompt_version": "v2_edison_context"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "D8907AAX",
+  "pages": [
+    {
+      "page_id": "eu0588",
+      "page": 1,
+      "image_path": "images/eu0588.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8907AAX/eu0588.jpg",
+      "width": 492,
+      "height": 760
+    },
+    {
+      "page_id": "eu0589",
+      "page": 2,
+      "image_path": "images/eu0589.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8907AAX/eu0589.jpg",
+      "width": 517,
+      "height": 764
+    }
+  ],
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "transcription": "New York, March 30/89 Dear Sir- We are greatly bothered by letters and people, concerning the bright star to be seen every evening in the Western heavens. The belief has become universal that the star is an electric light designed by you and sent up every evening attached to a balloon. Will you kindly send by mail a letter on this subject, (not necessarily for publication), that we can show to the many who insist that the star is an invention of yours. Very Respectfully F. W. Shipman for City Editor",
+  "metadata": {
+    "doc_id": "D8907AAX",
+    "date": "1889-03-30",
+    "timestamp": "30 March 1889",
+    "author": "New York World",
+    "recipient": "Edison, Thomas Alva",
+    "mentioned": null,
+    "subject": [
+      "Newspapers, books, other publications",
+      "Incandescent lamp"
+    ],
+    "folder_id": "[D8907-F] Document File Series -- 1889",
+    "microfilm_id": "125:603",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note"
+  ],
+  "split": "test"
+}

@@ -1,0 +1,381 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  :root {
+    --bg: #ffffff;
+    --line: #d2d2d7;
+    --ink: #1d1d1f;
+    --muted: #6e6e73;
+    --blue: #0066cc;
+    --serif: "New York", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: -apple-system, "SF Pro Text", "Inter", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    font-family: var(--sans);
+    color: var(--ink);
+    background: transparent;
+  }
+
+  /* Unified shell — source + transcription in ONE embedding */
+  #shell {
+    display: flex;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--bg);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 10px 30px rgba(0,0,0,0.05);
+  }
+
+  /* ── Left: IIIF source ── */
+  #left {
+    position: relative;
+    flex: 1 1 50%;
+    min-width: 0;
+    background: #2a2a2c;
+    border-right: 1px solid var(--line);
+  }
+  #osd { width: 100%; height: 100%; }
+  .badge {
+    position: absolute;
+    top: 12px; left: 16px;
+    z-index: 6;
+    background: rgba(29,29,31,0.82);
+    color: #f5f5f7;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.2px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    backdrop-filter: blur(8px);
+    pointer-events: none;
+  }
+  .placeholder {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    color: #c7c7cc; text-align: center; padding: 24px;
+  }
+  .placeholder a { color: #5ac8fa; text-decoration: none; }
+
+  /* ── Right: transcription ── */
+  #right {
+    flex: 1 1 50%;
+    min-width: 0;
+    display: flex; flex-direction: column;
+    background: var(--bg);
+  }
+  #toolbar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 12px 16px;
+    border-bottom: 1px solid #ececef;
+  }
+  #toolbar .label {
+    font-size: 12px; font-weight: 600;
+    letter-spacing: 0.4px; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .seg {
+    display: inline-flex;
+    background: #f0f0f3;
+    border-radius: 9px;
+    padding: 2px;
+  }
+  .seg button {
+    border: 0; background: transparent;
+    font-family: var(--sans); font-size: 12px; font-weight: 500;
+    color: var(--muted);
+    padding: 4px 11px;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+  .seg button.active {
+    background: #ffffff; color: var(--ink);
+    box-shadow: 0 1px 2px rgba(0,0,0,0.12);
+  }
+  #editor, #highlight {
+    flex: 1 1 auto;
+    width: 100%;
+    margin: 0;
+    padding: 18px 18px;
+    border: 0; outline: none; resize: none;
+    font-family: var(--serif);
+    font-size: 16px; line-height: 1.7;
+    color: var(--ink);
+    background: var(--bg);
+    overflow-y: auto;
+  }
+  #highlight { white-space: pre-wrap; display: none; }
+  .uncertain {
+    background: #fff3cd;
+    border-bottom: 1.5px dotted #e0a800;
+    border-radius: 2px;
+    padding: 0 1px;
+  }
+  #notes-wrap {
+    border-top: 1px solid #ececef;
+    padding: 12px 16px;
+    background: #fbfbfd;
+  }
+  #notes {
+    width: 100%;
+    font-family: var(--sans); font-size: 13px;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 9px 12px;
+    outline: none;
+    background: #ffffff;
+  }
+  #notes:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(0,102,204,0.12); }
+
+  /* ── Custom crisp viewer controls (replaces OSD's pixelated PNG buttons) ── */
+  .osd-controls {
+    position: absolute;
+    bottom: 16px; left: 50%;
+    transform: translateX(-50%);
+    z-index: 6;
+    display: flex; align-items: center; gap: 1px;
+    padding: 4px;
+    background: rgba(28,28,30,0.60);
+    backdrop-filter: blur(18px) saturate(170%);
+    -webkit-backdrop-filter: blur(18px) saturate(170%);
+    border: 0.5px solid rgba(255,255,255,0.16);
+    border-radius: 14px;
+    box-shadow: 0 8px 26px rgba(0,0,0,0.34);
+  }
+  .osd-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px;
+    margin: 0; padding: 0;
+    border: 0; border-radius: 10px;
+    background: transparent; cursor: pointer;
+    color: #f5f5f7;
+    transition: background 0.14s ease, transform 0.06s ease, opacity 0.14s ease;
+  }
+  .osd-btn:hover { background: rgba(255,255,255,0.16); }
+  .osd-btn:active { transform: scale(0.92); }
+  .osd-btn svg {
+    width: 19px; height: 19px;
+    fill: none; stroke: currentColor;
+    stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+  }
+  .osd-sep { width: 1px; height: 18px; background: rgba(255,255,255,0.16); margin: 0 3px; }
+  .osd-btn[hidden], .osd-sep[hidden] { display: none; }
+
+  /* Tidy the mini-map navigator */
+  .openseadragon-container .navigator {
+    border-radius: 8px !important;
+    border: 1px solid rgba(255,255,255,0.22) !important;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3) !important;
+    overflow: hidden;
+  }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
+</head>
+<body>
+  <div id="shell">
+    <div id="left">
+      <div class="badge" id="badge">Loading…</div>
+      <div id="osd"></div>
+      <div class="osd-controls" id="osd-controls">
+        <button class="osd-btn nav-only" id="ctl-prev" title="Previous page" aria-label="Previous page">
+          <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <span class="osd-sep nav-only"></span>
+        <button class="osd-btn" id="ctl-zoom-out" title="Zoom out" aria-label="Zoom out">
+          <svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg>
+        </button>
+        <button class="osd-btn" id="ctl-home" title="Fit to view" aria-label="Fit to view">
+          <svg viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 0 1 1-1h4M20 9V5a1 1 0 0 0-1-1h-4M4 15v4a1 1 0 0 0 1 1h4M20 15v4a1 1 0 0 1-1 1h-4"/></svg>
+        </button>
+        <button class="osd-btn" id="ctl-zoom-in" title="Zoom in" aria-label="Zoom in">
+          <svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg>
+        </button>
+        <span class="osd-sep"></span>
+        <button class="osd-btn" id="ctl-full" title="Fullscreen" aria-label="Fullscreen">
+          <svg viewBox="0 0 24 24"><path d="M8 4H4v4M16 4h4v4M16 20h4v-4M8 20H4v-4"/></svg>
+        </button>
+        <span class="osd-sep nav-only"></span>
+        <button class="osd-btn nav-only" id="ctl-next" title="Next page" aria-label="Next page">
+          <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="right">
+      <div id="toolbar">
+        <span class="label" id="rlabel">AI Transcription · For Review</span>
+        <span class="seg">
+          <button id="tab-edit" class="active">Edit</button>
+          <button id="tab-hl">Highlight uncertain</button>
+        </span>
+      </div>
+      <textarea id="editor" spellcheck="true"></textarea>
+      <div id="highlight"></div>
+      <div id="notes-wrap">
+        <input id="notes" type="text" placeholder="Optional notes about corrections made…" />
+      </div>
+    </div>
+  </div>
+
+<script>
+  // ── Streamlit component protocol (vanilla) ──────────────────────────────
+  function _send(type, data) {
+    window.parent.postMessage(Object.assign({ isStreamlitMessage: true, type: type }, data), "*");
+  }
+  function setComponentValue(value) { _send("streamlit:setComponentValue", { value: value, dataType: "json" }); }
+  function setFrameHeight(height) { _send("streamlit:setFrameHeight", { height: height }); }
+  function componentReady() { _send("streamlit:componentReady", { apiVersion: 1 }); }
+
+  var EDITOR = document.getElementById("editor");
+  var HIGHLIGHT = document.getElementById("highlight");
+  var NOTES = document.getElementById("notes");
+  var BADGE = document.getElementById("badge");
+  var LEFT = document.getElementById("left");
+  var SHELL = document.getElementById("shell");
+  var TAB_EDIT = document.getElementById("tab-edit");
+  var TAB_HL = document.getElementById("tab-hl");
+
+  var builtDocId = null;
+  var viewer = null;
+  var lastSent = null;
+  var sendTimer = null;
+  var frameHeight = 720;
+
+  // Highlight bracketed/uncertain tokens like [unclear: ...], [?], [illegible]
+  function escapeHtml(s) {
+    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+  function renderHighlight(text) {
+    var escaped = escapeHtml(text);
+    return escaped.replace(/\[[^\]]*\]/g, function (m) {
+      return '<span class="uncertain">' + m + "</span>";
+    });
+  }
+
+  function currentValue() {
+    return { text: EDITOR.value, notes: NOTES.value };
+  }
+  function sendValue() {
+    var v = currentValue();
+    var s = JSON.stringify(v);
+    if (s === lastSent) return;
+    lastSent = s;
+    setComponentValue(v);
+  }
+  function scheduleSend() {
+    clearTimeout(sendTimer);
+    sendTimer = setTimeout(sendValue, 250);
+  }
+
+  EDITOR.addEventListener("input", scheduleSend);
+  NOTES.addEventListener("input", scheduleSend);
+  EDITOR.addEventListener("blur", sendValue);
+  NOTES.addEventListener("blur", sendValue);
+
+  TAB_EDIT.addEventListener("click", function () {
+    TAB_EDIT.classList.add("active"); TAB_HL.classList.remove("active");
+    HIGHLIGHT.style.display = "none"; EDITOR.style.display = "block";
+  });
+  TAB_HL.addEventListener("click", function () {
+    HIGHLIGHT.innerHTML = renderHighlight(EDITOR.value);
+    TAB_HL.classList.add("active"); TAB_EDIT.classList.remove("active");
+    EDITOR.style.display = "none"; HIGHLIGHT.style.display = "block";
+  });
+
+  function buildViewer(imageUrls) {
+    if (viewer) { try { viewer.destroy(); } catch (e) {} viewer = null; }
+    document.querySelectorAll("#left .placeholder").forEach(function (n) { n.remove(); });
+
+    if (!imageUrls || imageUrls.length === 0) {
+      BADGE.style.display = "none";
+      var ph = document.createElement("div");
+      ph.className = "placeholder";
+      ph.innerHTML = '<div style="font-size:30px;margin-bottom:8px;">&#128196;</div>' +
+        '<div style="font-weight:600;color:#e5e5ea;">No image available</div>' +
+        '<div style="font-size:12px;margin-top:4px;">Source pages will appear here once loaded.</div>';
+      LEFT.appendChild(ph);
+      return;
+    }
+    BADGE.style.display = "block";
+    var sources = imageUrls.map(function (u) { return { type: "image", url: u }; });
+    var multi = sources.length > 1;
+
+    // Show page-navigation controls only for multi-page documents.
+    document.querySelectorAll(".nav-only").forEach(function (el) { el.hidden = !multi; });
+
+    var opts = {
+      id: "osd",
+      prefixUrl: "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/",
+      tileSources: sources,
+      showNavigator: true,
+      navigatorPosition: "TOP_RIGHT",
+      navigatorHeight: "62px",
+      navigatorWidth: "62px",
+      navigatorBackground: "#1d1d1f",
+      // Bind OSD actions to our crisp custom SVG buttons (no default PNG controls)
+      zoomInButton: "ctl-zoom-in",
+      zoomOutButton: "ctl-zoom-out",
+      homeButton: "ctl-home",
+      fullPageButton: "ctl-full",
+      showRotationControl: false,
+      crossOriginPolicy: false,
+      gestureSettingsMouse: { clickToZoom: false },
+      animationTime: 0.4,
+      springStiffness: 8,
+      minZoomImageRatio: 0.8,
+      maxZoomPixelRatio: 4,
+    };
+    if (multi) {
+      opts.sequenceMode = true;
+      opts.showReferenceStrip = false;
+      opts.previousButton = "ctl-prev";
+      opts.nextButton = "ctl-next";
+    }
+    viewer = OpenSeadragon(opts);
+    function updateBadge() {
+      BADGE.textContent = multi
+        ? "Page " + (viewer.currentPage() + 1) + " of " + sources.length
+        : "1 page";
+    }
+    viewer.addHandler("open", updateBadge);
+    viewer.addHandler("page", updateBadge);
+  }
+
+  function layout(height) {
+    frameHeight = height;
+    SHELL.style.height = height + "px";
+    LEFT.style.height = height + "px";
+    setFrameHeight(height + 4);
+  }
+
+  function onRender(args) {
+    var height = args.height || 720;
+    if (height !== frameHeight) layout(height);
+
+    // Only (re)build when the document changes — preserves edits across reruns.
+    if (args.doc_id !== builtDocId) {
+      builtDocId = args.doc_id;
+      EDITOR.value = (args.prediction != null) ? args.prediction : "";
+      NOTES.value = "";
+      HIGHLIGHT.style.display = "none";
+      EDITOR.style.display = "block";
+      TAB_EDIT.classList.add("active"); TAB_HL.classList.remove("active");
+      lastSent = null;
+      buildViewer(args.image_urls || []);
+      sendValue();
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data || event.data.type !== "streamlit:render") return;
+    onRender(event.data.args || {});
+  });
+
+  layout(720);
+  componentReady();
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "document_id": "eu0462",
+  "method": "llama-4-scout",
+  "model": "meta-llama/llama-4-scout",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note"
+  ],
+  "page_count": 1,
+  "prediction": "Aultman, Miller & Co  Bugkeye Mowers, Reapers and Binders, Akron, Oho Nov. 30th, 1889.  Mr. Thos. A. Edison, Orange, N.J.  Dear Mr. Edison:- The boys seem to have a good deal of trouble with the battery for the Phonograph. Just when we want it to work most nicely, the battery seems to trouble; otherwise the machine is doing splendidly and generally when we are alone in the house it works all right but when we have friends or some little gathering and want it to do first-class, it gives out. It has been rather annoying. It has brought us to think about other modes for driving it. Among the rest I have thought possibly that if we could do with the incandescent lamp what we did with the arc lights at the shop, the power might be reduced so as to have the same amount of force that the battery has when it is in good condition. That is, take out one of the 16 Candle-power lamps and put in in its place 16 one-candle-power lamps; then take out say one of the 16 lamps and put the phonograph motor in its place. What say you? The boys have been figuring on a weight a good deal. Could we not put the weight in the cellar and bring it",
+  "ground_truth": "Dear Mr. Edison:-The boys seem to have a good deal of trouble with the battery for the Phonograph. Just when we want it to work most nicely, the battery seems to trouble; otherwise the machine is doing splendidly and generally when we are alone in the house it works all right but when we have friends or some little gathering and want it to do first-class, it gives out. It has been rather annoying. It has brought us to think about other modes for driving it. Among the rest I have thought possibly that if we could do with the incandescent lamp what we did with the arc lights at the shop, the power might be reduced so as to have the same amount of force that the battery has when it is in good condition. That is, take out one of the 16 Candle-power lamps and put in in its place 16 one-candlepower lamps; then take out say one of the 16 lamps and put the phonograph motor in its place. What say you? The boys have been figuring on a weight a good deal. Could we not put the weight in the cellar and bring it up through the floor in the sitting room and thus make a motor pretty cheaply by some clock-work such as they have for gas machine work; or could they not use a spring power such as is used in those music boxes? Would it not run steady enough with a power such a your music box has? Have you done anything with the decarbonizing of cast iron? such as we talked of when last at your place? Yours resp'y, Lewis Miller",
+  "metrics": {
+    "cer": 0.3765,
+    "wer": 0.3728
+  },
+  "usage": {
+    "cost": 0.000255,
+    "prompt_tokens": 1712,
+    "completion_tokens": 281
+  },
+  "runtime_seconds": 8.53,
+  "run_date": "2026-06-25T12:14:37.300392",
+  "prompt_version": "v2_edison_context"
+}

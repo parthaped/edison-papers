@@ -1,0 +1,26 @@
+{
+  "document_id": "LB028810",
+  "method": "llama-4-scout",
+  "model": "meta-llama/llama-4-scout",
+  "doc_type": "Letter",
+  "book_type": "Letter",
+  "known_challenges": [
+    "handwriting",
+    "long_document"
+  ],
+  "page_count": 3,
+  "prediction": "W.H. Wiley res, #15 Astor Place New York Hyde Park: I have receivd from Mr Dredge samples of the first run which he has made with the Ore Milling Machine erected in London, and the results obtai[ned] are every thing poor. I am aware that he has an excellent Engineer in charge of the plant, but it is quite impossible for any man who has not been specially trained to take hold of the Ore Milling process and operate it succesfully. There are a great many details requiring attention - such as no the relation between the magnet ans hopper, strength of current etc, all of which vary with different ones - and this demands the presence of a man practically familiar with all the results ans proofs of any own work. any other man. no matter what his qualifications even begin is simply groping in the dark ans encountering all the obstacles which Iwas obliged to overcome during the early stages of my experiments. It is quite impetisible for me to leave another man to Englaus at this time. I have sent an ore Milling installation to Paris, in compeetent hands hands which will answer every purpose I now have in view, and I have for these reasons written Mr. Bridge asking him to take down the machinery in the yard of Menlo park and cart it to Menlo Park and observe and box the parts of the apparatus belonging to Mr. I regret that circumstances have obliged me to abandon the arrangement I disapointly anticipated. Thanking you for the interest you have displayed in this matter I am Your sincerely Thomas A. Edison",
+  "ground_truth": "March 25/89 My dear Sir: I have received from Mr Dredge samples of the first run which he has made with the Ore Milling Machine erected in London, and the results obtained are very poor. I am aware that he has an excellent Engineer in charge of the plant, but it is quite impossible for any man who has not been specially trained to take hold of the Ore Milling process and operate it successfully. There are a great many details requiring attention-such as a the relation between the magnet and hopper, strength of current &c &c, all of which vary with different ores-and these demand the presence of a person thoroughly familiar with all the results and proofs of my own work. Any other man, no matter what may be his qualifications as an Engineer, is simply working in the dark and encountering all the obstacles which I was obliged to overcome during the Early stages of my Experiments. It is quite impracticable for me to send another man to England at this time. I have sent an Ore Milling installation to Paris, in competent hands, a which will answer every purpose I now have in view, and I have for these reasons written Mr Dredge asking him to take down the Machinery in the yard\nof Messrs Vautin and Newbury and box the parts of the\napparatus belonging to me. I regret that circumstances have obliged me to abandon the arrangement I originally intended carrying out. Thanking you for the interest you have displayed in this matter I am Yours very truly Thomas A Edison",
+  "metrics": {
+    "cer": 0.1339,
+    "wer": 0.2509
+  },
+  "usage": {
+    "cost": 0.000821,
+    "prompt_tokens": 6447,
+    "completion_tokens": 329
+  },
+  "runtime_seconds": 10.29,
+  "run_date": "2026-06-25T12:16:01.681374",
+  "prompt_version": "v2_edison_context"
+}

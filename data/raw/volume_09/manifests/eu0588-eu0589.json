@@ -1,0 +1,160 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8907AAX/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8907AAX], Letter from New York World to Thomas Alva Edison, March 30th, 1889",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8907AAX], Letter from New York World to Thomas Alva Edison, March 30th, 1889"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "Prof. Thos A. Edison Dear Sir-- We are greatly bothered by letters and people concerning the bright star to be seen every evening in the Western heavens The belief has become universal that the star is an electric light designed by you and sent up eveyr evening attached to a balloon. Will you kindly send by mail a letter on this subject, (not necessarily for publication), that we can show to the many who insist that the star is an invention of yours.;  Very Respectfully F. W. Shipman for City Editor"
+        },
+        {
+            "label": "Author",
+            "value": "New York World"
+        },
+        {
+            "label": "Recipient",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Date",
+            "value": "1889-03-30"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Newspapers, books, other publications",
+                "Incandescent lamp"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8907-F] Document File Series -- 1889"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "125:603"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8907AAX"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8907AAX\">https://edisondigital.rutgers.edu/document/D8907AAX</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "30 March 1889"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm125&#x2F;page&#x2F;n612&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 125</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8907AAX/eu0588.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 492,
+        "height": 760
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8907AAX",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/48010",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8907AAX/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8907AAX/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8907AAX/eu0588.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 492,
+                        "height": 760
+                    },
+                    "width": 492,
+                    "height": 760,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8907AAX/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8907AAX/eu0588.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 492,
+                                "height": 760
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8907AAX/canvas/p1"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8907AAX/canvas/p2",
+                    "@type": "sc:Canvas",
+                    "label": "2",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8907AAX/eu0589.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 517,
+                        "height": 764
+                    },
+                    "width": 517,
+                    "height": 764,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8907AAX/annotation/p0002-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8907AAX/eu0589.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 517,
+                                "height": 764
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8907AAX/canvas/p2"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

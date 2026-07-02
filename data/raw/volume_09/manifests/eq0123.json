@@ -1,0 +1,132 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8803AAK/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8803AAK], Letter from Albert Blake Dick to Thomas Alva Edison, May 5th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8803AAK], Letter from Albert Blake Dick to Thomas Alva Edison, May 5th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "&quot;I am in search of a very thin, transparent, elastic Varnish or substance for coating our type-writer stencil paper which will make it impervious to ink, and to be spread over the stencil sheet after we have parafinned the fiberous paper with a very thin coating.  I have tried collodion] but with poor success as it does not adhere to the wax sufficiently well to make satisfactory work. ### You spoke to me, when last in your Laboratory, of a thin coating which could be used for this purpose or rather which could be used without the paraffine, and I thought perhaps it would be just what we are looking for to use in connection with the praffine to make the sheets absolutely impervious to ink. ### If you can help us on this it will be appreciated.&quot;"
+        },
+        {
+            "label": "Author",
+            "value": "Dick, Albert Blake"
+        },
+        {
+            "label": "Recipient",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Date",
+            "value": "1888-05-05"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Cellulose, resins, rubber, and related products",
+                "Electric pen and mimeograph",
+                "Chemicals, chemical products, and chemical processes"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8803-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "121:133"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8803AAK"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8803AAK\">https://edisondigital.rutgers.edu/document/D8803AAK</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "5 May 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm121&#x2F;page&#x2F;n143&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 121</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8803AAK/eq0123.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 715,
+        "height": 1115
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8803AAK",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/44498",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8803AAK/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8803AAK/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8803AAK/eq0123.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 715,
+                        "height": 1115
+                    },
+                    "width": 715,
+                    "height": 1115,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8803AAK/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8803AAK/eq0123.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 715,
+                                "height": 1115
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8803AAK/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

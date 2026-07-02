@@ -1,0 +1,22 @@
+{
+  "document_id": "ej0428",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Technical Note",
+  "book_type": "Patent series",
+  "known_challenges": [
+    "handwriting",
+    "marginal_note",
+    "crossout"
+  ],
+  "page_count": 1,
+  "prediction": "Sepbedtofthg eunestlm Co B dhe teualmtthed desonbed 3 prosuce plosen 6lanks Kha Chemuicaletaks are csed Ca AL ducal KT cobch ahale have make Thro Soapo ralll i Pecorahes Dounds Claim, Clo aneerd matral bhonograthe inueuhm Conarsts of Che LL kor tuelalles myelunes matallie Soapo ofthe ok $ Joafiar che oae OT a uilallea p0op failly acuds viede with othar Acer C a io maluenl, like CUaxes Resens 2U A m Jhe oleales olearaleso : - leas Magsdun alumma are the prefers'ace maliril. a w Tha ayludine - to 00 theor ooe de othor à corphoustthon mecd - Dults of che fatty Jhe sefirable mflme 3 - clu olcale  190 malle dead moueds",
+  "ground_truth": "The object of this invention is to produce phonogram blanks the material of which shall have superior qualities for recording & reproducing sounds-The invention consists of the use of a Metallic Soap or mixtures of the same, or a metallic soap mixed with other modifying materials like Waxes Resins & gums- The oleates stearates of Lead Magnesium Alumina are the preferable material for forming the cylinders as these soaps are more amorphous than the other salts of the fatty acids The preferable mixture is Equal quantities of Oleate & stearate of Lead-melted & poured into moulds The usual methods described in chemical works are used to make the soaps-Claim. as a recording material for phonographs metallic Soaps of the fatty acids.",
+  "metrics": {
+    "cer": 0.73,
+    "wer": 0.9917
+  },
+  "runtime_seconds": 16.99,
+  "run_date": "2026-06-24T15:20:00.024301",
+  "prompt_version": null
+}

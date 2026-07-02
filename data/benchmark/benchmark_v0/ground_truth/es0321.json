@@ -1,0 +1,43 @@
+{
+  "id": "es0321",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "image_path": "images/es0321.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8833AAA1/es0321.jpg",
+  "width": 696,
+  "height": 894,
+  "transcription": "Harrison, N.J., Jan. 12, 1888a Dear Sir,- Regarding the wiring of plants, where our lamps supersede Arc lamps, your instructions to Mr. Card was to sell the lamps and sockets, and to leave the wiring in the hands of the local electrician. We have not done this in the case of Altman Miller & Co., as it was the opinion of Messrs. Card, Jenks and Steringer that it would be highly dangerous to do so. There is very much more danger of fire, from these municipal circuits, than from ordinary Multiple Arc, and those who have had the most experience with wiring for these, feel that it would be highly dangerous for us to place our lamps on such circuits, unless they were installed by thoroughly competent persons; for, if these were caused by bad wiring, the public would attribute itb to Edison Light, though the Edison Company were in no way responsible for such, beyond advising the purchaser to do his own wiring. This, we do not care to do without your authorization. We prefer to take the safe course, and in work which Mr. Card solicits, and secures upon our account, we would advise that it be put in by thoroughly competent men, who have been accustomed to wiring for high tension currents. Yours truly The Edison Lamp Co., By Francis R. Upton, Treas. Dic. <Why not print thoroughly competent instructions It seems to me this kind of wiring with proper book of instructions can be done by man already in charge of arc circuits- It isnt so complicated as Regular Explain by any means>",
+  "metadata": {
+    "doc_id": "D8833AAA1",
+    "date": "1888-01-12",
+    "timestamp": "12 January 1888",
+    "author": "Upton, Francis Robbins",
+    "recipient": "Edison, Thomas Alva",
+    "mentioned": [
+      "Edison Lamp Co",
+      "Aultman Miller &amp; Co",
+      "Edison Electric Light Co",
+      "Card, Benjamin Franklin",
+      "Jenks, William J",
+      "Stieringer, Luther"
+    ],
+    "subject": [
+      "Health and safety",
+      "Arc lighting",
+      "Sockets, fuses, meters, and other interior elements"
+    ],
+    "folder_id": "[D8833-F] Document File Series -- 1888",
+    "microfilm_id": "123:323",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note",
+    "long_document"
+  ]
+}

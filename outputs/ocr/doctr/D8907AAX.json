@@ -1,0 +1,22 @@
+{
+  "document_id": "D8907AAX",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note"
+  ],
+  "page_count": 2,
+  "prediction": "gdnen Stor our, The Uulorls Juls World EDITORIAL, Building NEW YORN, ROOMS Park Row muanch 301 BrofThos a.colison /89 Dean Si We and greatly Aothered lay latten 3 and heof ple e > C tune - Irigut atar to h Reen erhm eing - tue mastern hlarno The lalieg has hreome ummsal teat te atar is aneletiic ligut deaigned lay vou and nent up n erfini a * à attacled 0 G ballool 0 Cwill Jon kindlry Rendhy A mail L a lette o aio aulyeet J (uat mecreaa l gur publicahion) that M Can R low Co Te ma D 20 mho amsint tuat te Aai à so - G nnuton B vouns Ver Reafeetfuely Ir. Phifunas toratzolito AO 2d0",
+  "ground_truth": "New York, March 30/89 Dear Sir- We are greatly bothered by letters and people, concerning the bright star to be seen every evening in the Western heavens. The belief has become universal that the star is an electric light designed by you and sent up every evening attached to a balloon. Will you kindly send by mail a letter on this subject, (not necessarily for publication), that we can show to the many who insist that the star is an invention of yours. Very Respectfully F. W. Shipman for City Editor",
+  "metrics": {
+    "cer": 0.5734,
+    "wer": 1.1868
+  },
+  "runtime_seconds": 3.28,
+  "run_date": "2026-06-24T15:21:28.761723",
+  "prompt_version": null
+}

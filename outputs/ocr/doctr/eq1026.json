@@ -1,0 +1,22 @@
+{
+  "document_id": "eq1026",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "faded"
+  ],
+  "page_count": 1,
+  "prediction": "Fai, l, Doa Iiss Shino:- 1n1 roply to vot lotter of the 13th instant, I ropet to say Chas 1 do not omloy cirls in my Tiboratory. You maddt writo to uto Naison Ta do., Tant ovark, 1. 1., where a groct many rirls uro omployed. Youre uly, - 07 H 6 Miss Hary T. Shinc, 20 Moado Stront, Orango, 3.",
+  "ground_truth": "Jan. 18, 88. Dear Miss Shine:- In reply to your letter of the 13th instant, I regret to say that I do not employ girls in my Laboratory. You might write to the Edison Lamp Co., East Newark, N.J., where a great many girls are employed. Yours truly, T.A.E.",
+  "metrics": {
+    "cer": 0.4449,
+    "wer": 0.9184
+  },
+  "runtime_seconds": 1.68,
+  "run_date": "2026-06-24T15:20:25.966108",
+  "prompt_version": null
+}

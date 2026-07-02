@@ -1,0 +1,426 @@
+{
+  "doctr": {
+    "total_docs": 26,
+    "avg_cer": 0.5162,
+    "avg_wer": 0.8233,
+    "best_doc": {
+      "id": "ew0305",
+      "cer": 0.1206
+    },
+    "worst_doc": {
+      "id": "D8959ADX",
+      "cer": 0.9858
+    },
+    "total_cost_usd": 0,
+    "total_prompt_tokens": 0,
+    "total_completion_tokens": 0,
+    "by_challenge": {
+      "handwriting": {
+        "count": 22,
+        "avg_cer": 0.5262,
+        "avg_wer": 0.8339
+      },
+      "typed": {
+        "count": 17,
+        "avg_cer": 0.4309,
+        "avg_wer": 0.723
+      },
+      "marginal_note": {
+        "count": 12,
+        "avg_cer": 0.49,
+        "avg_wer": 0.7744
+      },
+      "faded": {
+        "count": 5,
+        "avg_cer": 0.3708,
+        "avg_wer": 0.7499
+      },
+      "crossout": {
+        "count": 6,
+        "avg_cer": 0.6876,
+        "avg_wer": 1.0469
+      },
+      "insertion": {
+        "count": 5,
+        "avg_cer": 0.5434,
+        "avg_wer": 0.8616
+      },
+      "long_document": {
+        "count": 6,
+        "avg_cer": 0.6086,
+        "avg_wer": 0.8997
+      }
+    }
+  },
+  "qwen3.6-27b": {
+    "total_docs": 25,
+    "avg_cer": 0.2254,
+    "avg_wer": 0.285,
+    "best_doc": {
+      "id": "D8818AAJ",
+      "cer": 0.0273
+    },
+    "worst_doc": {
+      "id": "eq0449",
+      "cer": 0.6676
+    },
+    "total_cost_usd": 0.5692,
+    "total_prompt_tokens": 46052,
+    "total_completion_tokens": 202890,
+    "by_challenge": {
+      "handwriting": {
+        "count": 22,
+        "avg_cer": 0.2493,
+        "avg_wer": 0.3122
+      },
+      "typed": {
+        "count": 16,
+        "avg_cer": 0.1953,
+        "avg_wer": 0.2325
+      },
+      "marginal_note": {
+        "count": 12,
+        "avg_cer": 0.2382,
+        "avg_wer": 0.2988
+      },
+      "faded": {
+        "count": 5,
+        "avg_cer": 0.1126,
+        "avg_wer": 0.1799
+      },
+      "crossout": {
+        "count": 6,
+        "avg_cer": 0.3207,
+        "avg_wer": 0.428
+      },
+      "insertion": {
+        "count": 5,
+        "avg_cer": 0.2689,
+        "avg_wer": 0.3137
+      },
+      "long_document": {
+        "count": 5,
+        "avg_cer": 0.0676,
+        "avg_wer": 0.1232
+      }
+    }
+  },
+  "qwen3.6-flash": {
+    "total_docs": 25,
+    "avg_cer": 0.2359,
+    "avg_wer": 0.3002,
+    "best_doc": {
+      "id": "D8818AAJ",
+      "cer": 0.0222
+    },
+    "worst_doc": {
+      "id": "eq0449",
+      "cer": 0.7008
+    },
+    "total_cost_usd": 0.1747,
+    "total_prompt_tokens": 46604,
+    "total_completion_tokens": 147486,
+    "by_challenge": {
+      "handwriting": {
+        "count": 21,
+        "avg_cer": 0.2703,
+        "avg_wer": 0.3401
+      },
+      "typed": {
+        "count": 16,
+        "avg_cer": 0.2069,
+        "avg_wer": 0.2452
+      },
+      "marginal_note": {
+        "count": 11,
+        "avg_cer": 0.2514,
+        "avg_wer": 0.3223
+      },
+      "faded": {
+        "count": 5,
+        "avg_cer": 0.1196,
+        "avg_wer": 0.1865
+      },
+      "crossout": {
+        "count": 6,
+        "avg_cer": 0.3403,
+        "avg_wer": 0.4703
+      },
+      "insertion": {
+        "count": 5,
+        "avg_cer": 0.2947,
+        "avg_wer": 0.3482
+      },
+      "long_document": {
+        "count": 6,
+        "avg_cer": 0.0819,
+        "avg_wer": 0.1273
+      }
+    }
+  },
+  "llama-4-scout": {
+    "total_docs": 25,
+    "avg_cer": 0.2391,
+    "avg_wer": 0.3311,
+    "best_doc": {
+      "id": "ew0305",
+      "cer": 0.0541
+    },
+    "worst_doc": {
+      "id": "eq0449",
+      "cer": 0.6918
+    },
+    "total_cost_usd": 0.0134,
+    "total_prompt_tokens": 82781,
+    "total_completion_tokens": 9106,
+    "by_challenge": {
+      "handwriting": {
+        "count": 22,
+        "avg_cer": 0.2581,
+        "avg_wer": 0.355
+      },
+      "typed": {
+        "count": 16,
+        "avg_cer": 0.2059,
+        "avg_wer": 0.2761
+      },
+      "marginal_note": {
+        "count": 12,
+        "avg_cer": 0.2059,
+        "avg_wer": 0.3025
+      },
+      "faded": {
+        "count": 5,
+        "avg_cer": 0.1899,
+        "avg_wer": 0.2678
+      },
+      "crossout": {
+        "count": 6,
+        "avg_cer": 0.3321,
+        "avg_wer": 0.4806
+      },
+      "insertion": {
+        "count": 5,
+        "avg_cer": 0.2254,
+        "avg_wer": 0.3069
+      },
+      "long_document": {
+        "count": 5,
+        "avg_cer": 0.1513,
+        "avg_wer": 0.2461
+      }
+    }
+  },
+  "mistral-small-3.2": {
+    "total_docs": 26,
+    "avg_cer": 0.4516,
+    "avg_wer": 0.5031,
+    "best_doc": {
+      "id": "LB029076",
+      "cer": 0.0357
+    },
+    "worst_doc": {
+      "id": "D8959ADX",
+      "cer": 6.1114
+    },
+    "total_cost_usd": 0.0089,
+    "total_prompt_tokens": 61389,
+    "total_completion_tokens": 13789,
+    "by_challenge": {
+      "handwriting": {
+        "count": 22,
+        "avg_cer": 0.2484,
+        "avg_wer": 0.312
+      },
+      "typed": {
+        "count": 17,
+        "avg_cer": 0.5159,
+        "avg_wer": 0.5447
+      },
+      "marginal_note": {
+        "count": 12,
+        "avg_cer": 0.256,
+        "avg_wer": 0.3159
+      },
+      "faded": {
+        "count": 5,
+        "avg_cer": 0.1315,
+        "avg_wer": 0.1983
+      },
+      "crossout": {
+        "count": 6,
+        "avg_cer": 0.3618,
+        "avg_wer": 0.4653
+      },
+      "insertion": {
+        "count": 5,
+        "avg_cer": 0.2168,
+        "avg_wer": 0.275
+      },
+      "long_document": {
+        "count": 6,
+        "avg_cer": 1.0785,
+        "avg_wer": 1.0958
+      }
+    }
+  },
+  "paddleocr-vl": {
+    "total_docs": 26,
+    "avg_cer": 0.244,
+    "avg_wer": 0.3196,
+    "best_doc": {
+      "id": "ew0305",
+      "cer": 0.0351
+    },
+    "worst_doc": {
+      "id": "eq0449",
+      "cer": 0.716
+    },
+    "total_cost_usd": 0,
+    "total_prompt_tokens": 0,
+    "total_completion_tokens": 0,
+    "by_challenge": {
+      "handwriting": {
+        "count": 22,
+        "avg_cer": 0.269,
+        "avg_wer": 0.3543
+      },
+      "typed": {
+        "count": 17,
+        "avg_cer": 0.2105,
+        "avg_wer": 0.2529
+      },
+      "marginal_note": {
+        "count": 12,
+        "avg_cer": 0.2371,
+        "avg_wer": 0.3216
+      },
+      "faded": {
+        "count": 5,
+        "avg_cer": 0.19,
+        "avg_wer": 0.2698
+      },
+      "crossout": {
+        "count": 6,
+        "avg_cer": 0.3,
+        "avg_wer": 0.4541
+      },
+      "insertion": {
+        "count": 5,
+        "avg_cer": 0.2791,
+        "avg_wer": 0.3322
+      },
+      "long_document": {
+        "count": 6,
+        "avg_cer": 0.1135,
+        "avg_wer": 0.1762
+      }
+    }
+  },
+  "hybrid-doctr-qwen": {
+    "total_docs": 20,
+    "avg_cer": 0.2189,
+    "avg_wer": 0.2791,
+    "best_doc": {
+      "id": "D8818AAJ",
+      "cer": 0.0166
+    },
+    "worst_doc": {
+      "id": "eq0449",
+      "cer": 0.7035
+    },
+    "total_cost_usd": 0.2019,
+    "total_prompt_tokens": 32454,
+    "total_completion_tokens": 70806,
+    "by_challenge": {
+      "handwriting": {
+        "count": 17,
+        "avg_cer": 0.2492,
+        "avg_wer": 0.313
+      },
+      "typed": {
+        "count": 13,
+        "avg_cer": 0.1711,
+        "avg_wer": 0.2091
+      },
+      "marginal_note": {
+        "count": 11,
+        "avg_cer": 0.2373,
+        "avg_wer": 0.3029
+      },
+      "faded": {
+        "count": 5,
+        "avg_cer": 0.11,
+        "avg_wer": 0.1742
+      },
+      "crossout": {
+        "count": 4,
+        "avg_cer": 0.3218,
+        "avg_wer": 0.4571
+      },
+      "insertion": {
+        "count": 3,
+        "avg_cer": 0.2443,
+        "avg_wer": 0.339
+      },
+      "long_document": {
+        "count": 4,
+        "avg_cer": 0.0655,
+        "avg_wer": 0.124
+      }
+    }
+  },
+  "hybrid-paddle-qwen": {
+    "total_docs": 19,
+    "avg_cer": 0.1992,
+    "avg_wer": 0.2698,
+    "best_doc": {
+      "id": "ew0305",
+      "cer": 0.0237
+    },
+    "worst_doc": {
+      "id": "eq0449",
+      "cer": 0.6952
+    },
+    "total_cost_usd": 0.1801,
+    "total_prompt_tokens": 29329,
+    "total_completion_tokens": 62516,
+    "by_challenge": {
+      "handwriting": {
+        "count": 17,
+        "avg_cer": 0.2156,
+        "avg_wer": 0.2905
+      },
+      "typed": {
+        "count": 11,
+        "avg_cer": 0.1329,
+        "avg_wer": 0.1776
+      },
+      "marginal_note": {
+        "count": 11,
+        "avg_cer": 0.1842,
+        "avg_wer": 0.2552
+      },
+      "faded": {
+        "count": 4,
+        "avg_cer": 0.1401,
+        "avg_wer": 0.2144
+      },
+      "crossout": {
+        "count": 5,
+        "avg_cer": 0.2716,
+        "avg_wer": 0.3943
+      },
+      "insertion": {
+        "count": 4,
+        "avg_cer": 0.2197,
+        "avg_wer": 0.3035
+      },
+      "long_document": {
+        "count": 4,
+        "avg_cer": 0.0549,
+        "avg_wer": 0.1069
+      }
+    }
+  }
+}

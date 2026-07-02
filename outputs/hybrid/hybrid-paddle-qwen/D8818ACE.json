@@ -1,0 +1,26 @@
+{
+  "document_id": "D8818ACE",
+  "method": "hybrid-paddle-qwen",
+  "model": "PaddleOCR-VL + Qwen3.6-27b",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "typed",
+    "marginal_note"
+  ],
+  "page_count": 2,
+  "prediction": "Jan. 30, 83. MY DEAR INSULL:- I am making arrangements with the Lamp Company, Bergmann & Co. and the Light Co. (and I wish to make a similar arrangement with the Machine Works) for a weekly advance to cover the cost of experiments which I shall conduct in the interests of each of the four concerns. These advances will be credited to their respective accounts and every quarter bills will be rendered from this office for such work as has been carried on during the proceeding three months and a balance struck which can be adjusted one way or the other. In order to arrive at a basis for those advances I have made as close an estimate as it is possible to form at the present time, in connection with work now progressing, the Machine Works proportion of which is $850.00 per week, a check for which amount can be sent me on the same day as your own pay roll is not. You will readily see that my object in making this arrangement is to have each of the shops and the Light Co. provide Capital S. I. for their own work, which I am unable to do, and the method of weekly remittances will I apprehend be more satisfactory all around than the payment of large amounts at longer intervals. Yours very truly, T. A. E. Samuel Insull, Esq., Gen'l. Manager, The Edison Machine Works, Schenectady, N. Y. ( 2 )",
+  "ground_truth": "Jan. 30, 88. my dear insull:- I am making arrangements with the Lamp Company, Bergmann & Co. and the Light Co. (and I wish to make a similar arrangement with the Machine Works) for a weekly advance to cover the cost of experiments which I shall conduct in the interests of each of the four concerns. These advances will be credited to their respective accounts and every quarter bills will be rendered from this office for such work as has been carried on during the preceeding three months and a balance struck which can be adjusted one way or the other. In order to arrive at a basis for these advances I have made as close an estimate as it is possible to form at the present time, in connection with work now progressing, the Machine Works proportion of which is $350.00 per week, a check for which amount can be sent me on the same day as your own pay roll is met. You will readily see that my object in making this arrangement is to have each of the shops and the Light Co. provide Capitala for their own work, which I am unable to do, and the method of weekly remittances will I apprehend be more satisfactory all around than the payment of largerb sums at longer intervals. Yours very truly, T.A.E.",
+  "metrics": {
+    "cer": 0.0896,
+    "wer": 0.1244
+  },
+  "usage": {
+    "cost": 0.009845,
+    "prompt_tokens": 1801,
+    "completion_tokens": 4157
+  },
+  "runtime_seconds": 0.0,
+  "run_date": "2026-06-30T14:27:40.172489",
+  "prompt_version": "v2_edison_context"
+}

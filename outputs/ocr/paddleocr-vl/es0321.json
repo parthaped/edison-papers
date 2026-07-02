@@ -1,0 +1,28 @@
+{
+  "document_id": "es0321",
+  "method": "paddleocr-vl",
+  "model": "PaddleOCR-VL-1.6 (0.9B)",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note",
+    "long_document"
+  ],
+  "page_count": 1,
+  "prediction": "THE EDISON LAMP CO., Narrison, N.J., Jan. 12, 1888 Thomas A. Edison, Esq., Orange, New Jersey. Dear Sir, Regarding the wiring of plants, where our lamps supersede Arc lamps, your instructions to Mr. Card was to sell the lamps and sockets, and to leave the wiring in the hands of the local electrician. We have not done this in the case of Altman Miller & Co., as it was the opinion of Messrs. Card, Jenks and Steringer that it would be highly dangerous to do so. There is very much more danger of fire, from these municipal circuits, than from the ordinary Multiple Arc, and those who have had the most experience with wiring for these, feel that it would be highly dangerous for us to place our lamps on such circuits, unless they were installed by thoroughly competent per-songs; for if these were caused by bad wiring, the public would attribute it to Edison Light, though the Edison Company were in no way responsible for such, beyond advising the purchaser to do this own wiring. This, we do not care to do without your authorization. We prefer to take the safe course, and in work which Mr. Card. solicits, and secures upon our account, we would advise that it be put in by thoroughly competent men, who have been accustomed to wiring for high tension currents. Yours truly The Edison Lamp Co., By Francis R. Upton, Treas. Die Why not print thoroughly Competent instructions It seems to use this kind of warning with proper book of instructions can be done by man already in charge of are circuits - it isn't so complex as Regular system by any means",
+  "ground_truth": "Harrison, N.J., Jan. 12, 1888a Dear Sir,- Regarding the wiring of plants, where our lamps supersede Arc lamps, your instructions to Mr. Card was to sell the lamps and sockets, and to leave the wiring in the hands of the local electrician. We have not done this in the case of Altman Miller & Co., as it was the opinion of Messrs. Card, Jenks and Steringer that it would be highly dangerous to do so. There is very much more danger of fire, from these municipal circuits, than from ordinary Multiple Arc, and those who have had the most experience with wiring for these, feel that it would be highly dangerous for us to place our lamps on such circuits, unless they were installed by thoroughly competent persons; for, if these were caused by bad wiring, the public would attribute itb to Edison Light, though the Edison Company were in no way responsible for such, beyond advising the purchaser to do his own wiring. This, we do not care to do without your authorization. We prefer to take the safe course, and in work which Mr. Card solicits, and secures upon our account, we would advise that it be put in by thoroughly competent men, who have been accustomed to wiring for high tension currents. Yours truly The Edison Lamp Co., By Francis R. Upton, Treas. Dic. <Why not print thoroughly competent instructions It seems to me this kind of wiring with proper book of instructions can be done by man already in charge of arc circuits- It isnt so complicated as Regular Explain by any means>",
+  "metrics": {
+    "cer": 0.0657,
+    "wer": 0.1161
+  },
+  "usage": {
+    "cost": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  "runtime_seconds": 0.0,
+  "run_date": "2026-06-26T12:34:54.232211",
+  "prompt_version": null
+}

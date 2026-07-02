@@ -1,0 +1,29 @@
+{
+  "document_id": "es0436",
+  "method": "qwen3.6-27b",
+  "model": "qwen/qwen3.6-27b",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note",
+    "crossout",
+    "insertion"
+  ],
+  "page_count": 1,
+  "prediction": "In replying please address \"The Edison Machine Works.\" THOMAS A. EDISON, President. CHAR. BATCHELOR, Vice-President and Gen'l Mgr. SAMUEL INSULL, Secretary and Treasurer. JOHN KRUEGER, Assistant Gen'l Mgr. THE EDISON MACHINE WORKS. CABLE ADDRESS: \"XYDSUN NEW YORK.\" SCHENECTADY, N. Y. January 7th, 1888. A. O. Tate, Esq. Edisons Laboratory. Orange, N.J. Dear Tate, I have your favor of 5th inst. in which you ask me to send $9020.45 of our paper to Mr. Edison's order, in paid payment of our loan from him. The last time I saw Mr. Edison, which was about Dec. 1st. I showed him what we had paid out for his account up to that date. During the month of Dec. we rendered to him bills amounting to $18,108.95. We have here in the office to start out Jan. bills amounting to $4045.12, so that adding those 2 amounts together, it will show a total of $22214.17 paid Mr. Edison practically within 30 days. If I send you the Notes he now asks for it will bring this total up to $31234.62 paid back to him in this short period. The large and rapid calls that he has made upon us for money simply puts me in the position of being compelled to refuse to assume any further liability, until I have balanced up my books for the year 1887, and am enabled thus to get a clear idea of exactly how we stand. I am sorry to have to write this letter, but of course my first duty is to meet the liabilities that we have already incurred. I wrote Mr. Edison about 5 weeks ago that his demands on us began to scare me. They are now growing so heavy that I must call a halt until I can see and show him the exact situation. Very truly yours, Samuel Insull General Manager Please show this to Edison",
+  "ground_truth": "SCHENECTADY N.Y., January 7th. 1888. Dear Tate. I have your favor of the 6th inst. in which you ask me to send $9020.45 of our paper to Mr. Edison’s order, in half part payment of our loan from him. The last time I saw Mr. Edison, which was about Dec. 1st. I showed him what we had paid out for his account up to that date. During the month of Dec. we rendered to him bills amounting to $18,168.95. We have here in the office to start out Jan. bills amounting to $4045.12, so that adding these 2 amounts together, it will show a total of $22 214.17 paid Mr. Edison practically within30 days. If I send you the Notes he now asks for it will bring this total up to $31 234.62 paid back to him in this short period. The large and rapid calls that he has made upon us for money simply puts me in the position of being compelled to refuse to assume any further liability, until I have balanced up my books for the year 1887, and am enabled thus to get a clear idea of exactly how we stand. I am sorry to have to write this letter, but of course my first duty is to meet the liabilities that we have already incurred. I wrote Mr. Edison about 5 weeks ago that his demands onus began to scare me. They are now growing so heavy that I must call a halt until I can see him and show him the exact situation. Very truly yours, Saml Insull General Manager Please show this to Mr Edison",
+  "metrics": {
+    "cer": 0.2527,
+    "wer": 0.25
+  },
+  "usage": {
+    "cost": 0.005589,
+    "prompt_tokens": 914,
+    "completion_tokens": 1680
+  },
+  "runtime_seconds": 44.95,
+  "run_date": "2026-06-25T09:55:55.651579",
+  "prompt_version": "v2_edison_context"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ew0305",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "image_path": "images/ew0305.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8954ADC/ew0305.jpg",
+  "width": 676,
+  "height": 584,
+  "transcription": "New York City, 7th Oct. 1889. My dear Sir: I intended to go out and dine with you, and spend the evening. But the conference on the Filament case has lasted all day in my office until 5-30, and the accumulated work of the day will compel me to continue at work this evening. I am pushing things all along the line, and it keeps me busy day and night. I procured a certified copy of Bradley’s decision late this afternoon. I am keeping the typewriters at work to night making copies. One copy has just come in, and I send it to you by bearer, thinking you may like to look it over this evening. Please keep it. When I took the lawyers up stairs to lunch today, Mr. Kerr called me over to a table where he, Westinghouse and associates were lunching. Mr. Westinghouse remarked to me that he felt very much hurt by your calling him a “shyster” in this mornings “Herald.” He was really cut up about it. I shall certainly go out to see you tomorrow morning. Please\npresent my compliments to the Countess, and believe me to remain, Sincerely yours, S. B. Eaton",
+  "metadata": {
+    "doc_id": "D8954ADC",
+    "date": "1889-10-07",
+    "timestamp": "7 October 1889",
+    "author": "Eaton, Sherburne Blake",
+    "recipient": "Edison, Thomas Alva",
+    "mentioned": [
+      "Bradley, Joseph P",
+      "Westinghouse, George, Jr"
+    ],
+    "subject": [
+      "Patent infringement",
+      "Patent and legal counsel",
+      "Incandescent lamp"
+    ],
+    "folder_id": "[D8954-F] Document File Series -- 1889",
+    "microfilm_id": "127:308",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note"
+  ]
+}

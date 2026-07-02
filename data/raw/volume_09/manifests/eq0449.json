@@ -1,0 +1,197 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8805AFQ], Letter from Alfred Ord Tate to Thomas Alva Edison, August 21st, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8805AFQ], Letter from Alfred Ord Tate to Thomas Alva Edison, August 21st, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "[phono quantity]  &quot;I enclose record of Lamp Test today.  ## At the Phonograph Works they have the first full line (No. 1) of shafting belted and running and 25 toolmakers at work.  They are delayed on the other lines for want of pulleys hangers and benchlegs from the Machine Works.  All the other work is going ahead in good shape. ### The model phonograph will be put together tonight and ready for test tomorrow. (Wednesday).  ### Ott says the men on the 20 phonographs will begin assembling on Friday.  It looks as though they will finish just outside their time limit. ### I find that the total labor on these 20 machines is going to amount to about $900--- or $45.00 for each instrument. ### Fully half this time has been spent on tools in addition are all high priced men- The cost in the Phonograph Works, when we commence there, will be away below these figures-I should say material and Labor will come somewhere in the neighbor hand of $15-within a dollar one way or the other. ### I have received today two phonograms from Gouraud---chiefly gush-the only reference to business as follows under date 11th inst:- &#039;I shall answer your last long cable regarding the number of Phonographs I shall require as soon as I have had the opportunity of talking with Gilliland.&#039; ### Mr. Edwin [unclear] Fox asked me to send you the copy of his letter 18th inst. Attached.  He has written you under separate cover.&quot; Respectfully, A.O. Tate &quot;phono quantities&quot;"
+        },
+        {
+            "label": "Author",
+            "value": "Tate, Alfred Ord"
+        },
+        {
+            "label": "Recipient",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Gouraud, George Edward",
+                "Ott, John F"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1888-08-21"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Labor",
+                "Manufacturing",
+                "Cylinder phonograph"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8805-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "121:460"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8805AFQ"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8805AFQ\">https://edisondigital.rutgers.edu/document/D8805AFQ</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "21 August 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm121&#x2F;page&#x2F;n470&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 121</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AFQ/eq0449.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 730,
+        "height": 908
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8805AFQ",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/44686",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AFQ/eq0449.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 730,
+                        "height": 908
+                    },
+                    "width": 730,
+                    "height": 908,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AFQ/eq0449.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 730,
+                                "height": 908
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/canvas/p1"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/canvas/p2",
+                    "@type": "sc:Canvas",
+                    "label": "2",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AFQ/eq0450.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 772,
+                        "height": 921
+                    },
+                    "width": 772,
+                    "height": 921,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/annotation/p0002-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AFQ/eq0450.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 772,
+                                "height": 921
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/canvas/p2"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/canvas/p3",
+                    "@type": "sc:Canvas",
+                    "label": "3",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AFQ/eq0451.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 738,
+                        "height": 915
+                    },
+                    "width": 738,
+                    "height": 915,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/annotation/p0003-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AFQ/eq0451.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 738,
+                                "height": 915
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AFQ/canvas/p3"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ej0428",
+  "page": 1,
+  "doc_type": "Technical Note",
+  "book_type": "Patent series",
+  "image_path": "images/ej0428.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/PT032ABC1/ej0428.jpg",
+  "width": 950,
+  "height": 785,
+  "transcription": "The object of this invention is to produce phonogram blanks the material of which shall have superior qualities for recording & reproducing sounds-The invention consists of the use of a Metallic Soap or mixtures of the same, or a metallic soap mixed with other modifying materials like Waxes Resins & gums- The oleates stearates of Lead Magnesium Alumina are the preferable material for forming the cylinders as these soaps are more amorphous than the other salts of the fatty acids The preferable mixture is Equal quantities of Oleate & stearate of Lead-melted & poured into moulds The usual methods described in chemical works are used to make the soaps-Claim. as a recording material for phonographs metallic Soaps of the fatty acids.",
+  "metadata": {
+    "doc_id": "PT032ABC1",
+    "date": "1888-07-12",
+    "timestamp": "12 July 1888",
+    "author": "Edison, Thomas Alva",
+    "recipient": null,
+    "mentioned": "Seely, Henry W",
+    "subject": [
+      "Patent application",
+      "Cellulose, resins, rubber, and related products",
+      "Cylinder record and duplicating technology"
+    ],
+    "folder_id": "[PT032ABC-F] Patent Series -- Patent Application Files",
+    "microfilm_id": "114:430",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "marginal_note",
+    "crossout"
+  ]
+}

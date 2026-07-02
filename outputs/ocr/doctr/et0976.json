@@ -1,0 +1,23 @@
+{
+  "document_id": "et0976",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "marginal_note",
+    "crossout",
+    "insertion"
+  ],
+  "page_count": 1,
+  "prediction": "bul-lledues) Rom.thr-fedantony om thefaboratory Mommwd Edison. Homah Edison. Changelys Feh.t 188 8 CangalgeGb 1888 To allrys Aeelins alchiin that Slemmpipe ymau chy. Thi . Ehan Pntet J to Hafrig up tor Cautog put  s 8f-Seu Yin wilh Mised a 5 dut Jhemme- 600 ) we Jngt thesmnar hua clig foh. Yweral sorfing are Lu jvo fhis wab have pleuty ot fheir lehmatny Kpptesen Prriehe u 6A 2 heve boters lere i X Phe flecueuts ofde. mishy Fam raly Yo Kepa rourde of lertures on Ple abut hames ma Hir ausoholald Gike trget alleves Yo ux fhe lertwre rom for Phiz pureng. 7 shruld Cike fo Ge abl lu à Yha Aeatlerture fohr.Reunclly Yo Talk Da 90 To fhe said guutemen about Phe %'me ofhis lsturer. Hyou aick he Kand cuogh Denr Tralla bul Mna yan unh very hu uih oblige - Capes o L. Onau,",
+  "ground_truth": "Orange, N.J., Febr. 4 1888a Dear Sir Several gentlemen working in this laboratory expressed to me the wish, to have lectures here in the Elements of chemistry. I am ready to keep a course of lectures on the above named matter and should like to get allowed to use the lecture room for this purpose. I should like to be able in the next lecture of Mr. Kennelly to talk to the said gentlemen about the time of this lecturer. If you will be kind enough, dear Sir, to allow me this you will very much oblige Yours respectfully Dr. J. Braun <All right If you lecture illustrate it with Experiments otherwise these Lectures are no use>",
+  "metrics": {
+    "cer": 0.8983,
+    "wer": 1.1966
+  },
+  "runtime_seconds": 2.65,
+  "run_date": "2026-06-24T15:21:21.374672",
+  "prompt_version": null
+}

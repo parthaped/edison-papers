@@ -1,0 +1,27 @@
+{
+  "document_id": "et0696",
+  "method": "llama-4-scout",
+  "model": "meta-llama/llama-4-scout",
+  "doc_type": "Telegram",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "crossout",
+    "insertion"
+  ],
+  "page_count": 1,
+  "prediction": "Edison  Ormsby  London  May 14  (FROM GOURAUD)  1888  Important reew Hamilton certain salving f possible  Hamilton could sail any time but holding him for latest & important improvement, had public exhibit here great success will cable you soon when he can go",
+  "ground_truth": "Edison Orange Important know Hamilton certain sailing if possible Hamilton could sail any time but holding him for latest & important improvements. had public exhibit here great success will cable you soon when he can go",
+  "metrics": {
+    "cer": 0.2,
+    "wer": 0.3056
+  },
+  "usage": {
+    "cost": 0.000162,
+    "prompt_tokens": 1279,
+    "completion_tokens": 63
+  },
+  "runtime_seconds": 6.56,
+  "run_date": "2026-06-25T12:14:22.855434",
+  "prompt_version": "v2_edison_context"
+}

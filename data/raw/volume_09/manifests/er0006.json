@@ -1,0 +1,135 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAE1/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8818AAE1], Letter from Thomas Alva Edison to Kaldenberg (F.J.) Co, Frederick Julius Kaldenberg, January 3rd, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8818AAE1], Letter from Thomas Alva Edison to Kaldenberg (F.J.) Co, Frederick Julius Kaldenberg, January 3rd, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "[typed]  On Christmas Day as I was search through packages for Christmas presents, I came across one containing the beautiful samples you sent me. Mr. English tells me that you have the eyeballs of a mummy. When I am in New York, I will contact you and hope that you can show these to me; I am quite anxious to see them."
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": [
+                "Kaldenberg (F.J.) Co",
+                "Kaldenberg, Frederick Julius"
+            ]
+        },
+        {
+            "label": "Mentioned",
+            "value": "English, John C"
+        },
+        {
+            "label": "Date",
+            "value": "1888-01-03"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": "TAE friends and associates"
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8818-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "122:7"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8818AAE1"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8818AAE1\">https://edisondigital.rutgers.edu/document/D8818AAE1</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "3 January 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm122&#x2F;page&#x2F;n16&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 122</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8818AAE1/er0006.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 696,
+        "height": 910
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8818AAE1",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/45200",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAE1/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAE1/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8818AAE1/er0006.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 696,
+                        "height": 910
+                    },
+                    "width": 696,
+                    "height": 910,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAE1/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8818AAE1/er0006.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 696,
+                                "height": 910
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8818AAE1/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,139 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8954ADC/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8954ADC], Letter from Sherburne Blake Eaton to Thomas Alva Edison, October 7th, 1889",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8954ADC], Letter from Sherburne Blake Eaton to Thomas Alva Edison, October 7th, 1889"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "My dear Sir: I intend to go out and dine with you, and spend the evening. But the conference on the Filament case has lasted all day in my office until 5-30, and the accumulated work of the day will compel me to continue at work this evening. I am pushing things all along the line, and it keeps me busy day and night.##I procured a certified copy of Bradley&#039;s decision late this afternoon. I am keeping the typewriters at work to night making copies. One copy has just come in, and I send it to you by bearer, thinking you may like to look it over this evening. Please keep it.##When I took the lawyers up stairs to lunch today, Mr. Kerr called me over to a table where he, Westinghouse and associates were lunching. Mr. Westinghouse remarked to me that he felt very much hurt by your calling him a &quot;shyster&quot; in this mornings &quot;Herald.&quot; He was really cut up about it.##I shall certainly go out to see you tomorrow morning. Please present my compliments to the Countess, and believe me to remain, Sinccerely yours S.B. Eaton [name mention Mr. Kerr]"
+        },
+        {
+            "label": "Author",
+            "value": "Eaton, Sherburne Blake"
+        },
+        {
+            "label": "Recipient",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Bradley, Joseph P",
+                "Westinghouse, George, Jr"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1889-10-07"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Patent infringement",
+                "Patent and legal counsel",
+                "Incandescent lamp"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8954-F] Document File Series -- 1889"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "127:308"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8954ADC"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8954ADC\">https://edisondigital.rutgers.edu/document/D8954ADC</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "7 October 1889"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm127&#x2F;page&#x2F;n317&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 127</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8954ADC/ew0305.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 676,
+        "height": 584
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8954ADC",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/49401",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8954ADC/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8954ADC/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8954ADC/ew0305.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 676,
+                        "height": 584
+                    },
+                    "width": 676,
+                    "height": 584,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8954ADC/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8954ADC/ew0305.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 676,
+                                "height": 584
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8954ADC/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

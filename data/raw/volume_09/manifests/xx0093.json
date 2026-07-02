@@ -1,0 +1,131 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/X042DB/manifest",
+    "@type": "sc:Manifest",
+    "label": "[X042DB], Letter from Thomas Alva Edison to Werner von Siemens, November 2nd, 1889",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[X042DB], Letter from Thomas Alva Edison to Werner von Siemens, November 2nd, 1889"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "[SELECTABLE]  [TAE ALS]  Friend Siemens--  Have been thinking over the system proposed for Frankfort, and I cannot clearly see what becomes of the lamps should a short circuit occur on one of the split circuits.  I think it would be safer to double wind your regular dynamo and use it as a continuous current transformer, opening three or four sub stations each in charge of a boy.  There is absolutely no spark on these Transformers the action as a motor being the opposite as a dynamo.  You can have several transformers at each station taking them off as the load diminishes thus obtaing best economy.  1200 volts could be used on  trunk main leading to sub stations all being in multiple arc. ##  I have not received details of copper process. ## Your contract will probably go through if we can remove the objections nof Drexel M Organ &amp; Co.  ##  I cabled Siemens Bros today for prices 140 miles cable for conveying 20,000 horsepower to Buffalo from Niagara Falls.  I propose laying gutta percha cable all the way 20 miles in the river and canal.  Drexel Morgan &amp; other bankers are interested and I think they will do it.  ##  Give my respects to  your kind wife."
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": "Siemens, Werner von"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Drexel Morgan &amp; Co",
+                "Siemens Bros (London)"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1889-11-02"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Dynamos and generators",
+                "Electrical distribution system",
+                "Cables, feeders, and other exterior elements"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[X042D-F] Library of Congress"
+        },
+        {
+            "label": "Document ID",
+            "value": "X042DB"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;X042DB\">https://edisondigital.rutgers.edu/document/X042DB</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Manuscript Division, Library of Congress"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "2 November 1889"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/X042DB/xx0093.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 850,
+        "height": 1334
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/X042DB",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/146966",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/X042DB/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/X042DB/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/X042DB/xx0093.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 850,
+                        "height": 1334
+                    },
+                    "width": 850,
+                    "height": 1334,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/X042DB/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/X042DB/xx0093.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 850,
+                                "height": 1334
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/X042DB/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

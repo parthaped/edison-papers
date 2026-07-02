@@ -1,0 +1,33 @@
+{
+  "id": "et0696",
+  "page": 1,
+  "doc_type": "Telegram",
+  "book_type": "Document",
+  "image_path": "images/et0696.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8850ABN/et0696.jpg",
+  "width": 756,
+  "height": 480,
+  "transcription": "Edison Orange Important know Hamilton certain sailing if possible Hamilton could sail any time but holding him for latest & important improvements. had public exhibit here great success will cable you soon when he can go",
+  "metadata": {
+    "doc_id": "D8850ABN",
+    "date": "1888-05-14",
+    "timestamp": "14 May 1888",
+    "author": "Gouraud, George Edward",
+    "recipient": "Edison, Thomas Alva",
+    "mentioned": "Hamilton, Hugh De Coursey",
+    "subject": [
+      "International business operations"
+    ],
+    "folder_id": "[D8850-F] Document File Series -- 1888",
+    "microfilm_id": "124:701",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "crossout",
+    "insertion"
+  ]
+}

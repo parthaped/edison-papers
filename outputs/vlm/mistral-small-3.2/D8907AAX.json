@@ -1,0 +1,27 @@
+{
+  "document_id": "D8907AAX",
+  "method": "mistral-small-3.2",
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note"
+  ],
+  "page_count": 2,
+  "prediction": "[The World] EDITORIAL ROOMS 79-81 Park Row, New York [stamp: Aug. 2/89] march 30/89 Prof. Thos. A. Edison Dear Sir - We are greatly bothered by letters and people, concerning the bright star to be seen every evening in the western heavens. The belief has become universal that the star is an electric light designed by you and sent up every evening attached to a balloon. [edition star] Will you kindly send by mail a letter on this subject, (not necessarily for publication) that we can show to the many who insist that the star is an invention of yours. Very Respectfully, Dr. Shipman for City Editor",
+  "ground_truth": "New York, March 30/89 Dear Sir- We are greatly bothered by letters and people, concerning the bright star to be seen every evening in the Western heavens. The belief has become universal that the star is an electric light designed by you and sent up every evening attached to a balloon. Will you kindly send by mail a letter on this subject, (not necessarily for publication), that we can show to the many who insist that the star is an invention of yours. Very Respectfully F. W. Shipman for City Editor",
+  "metrics": {
+    "cer": 0.123,
+    "wer": 0.1758
+  },
+  "usage": {
+    "cost": 0.000153,
+    "prompt_tokens": 1634,
+    "completion_tokens": 154
+  },
+  "runtime_seconds": 24.5,
+  "run_date": "2026-06-25T13:46:35.796688",
+  "prompt_version": "v2_edison_context"
+}

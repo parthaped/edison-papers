@@ -1,0 +1,27 @@
+{
+  "document_id": "ej0561",
+  "method": "paddleocr-vl",
+  "model": "PaddleOCR-VL-1.6 (0.9B)",
+  "doc_type": "Technical Note",
+  "book_type": "Patent series",
+  "known_challenges": [
+    "handwriting",
+    "marginal_note",
+    "crossout"
+  ],
+  "page_count": 1,
+  "prediction": "From the Labourer Dys 98 From the Labourer P.S. Address will Patent, are to be taken out in Canada for Long years! — This also Orange. N. Coef 1 1888 Improvement in dem concentrating The object of this invention is to operate now magnetic from one from their genuine to the Concentrate will be sufficiently rich in even for funnass use. The invention consists in first pulverizing Hemitic or specular iron ores to ten mesh or thereabout, bringing the same to a red heat, on cooling. The particles will be magnetic and are then run through the Magnetic Cable Address Edwin, New York From the Laboratory Thomas A. Edison Ciango, NJ ___ 188 Operating Machine described in patent — and in application now pending — The trajectory of the falling magnetic paints being altered as other fall come side of or dividing board while the non-magnetic paints fall in the other side — Claim process 1st Crushing - 2nd Healing to make it magnetic 3rd Sequencing by our Operators or any other magnetic operators - Elisa",
+  "ground_truth": "Dyer & Seeley Patent-Improvement in Iron Concentrating The object of this invention is to separate non magnetic iron ores from their gangue so the Concentrate will be sufficiently rich in iron for furnace use Draft Patent Application: Ore Milling October-December 1888 392 The invention consists in first pulverizing non magnetic Hemitite or specular iron ores to ten mesh or thereabout, bringing The same to a red heat. on cooling The particles will be magnetic and are Then run through the Magnetic Seperating Machine described in patent and in applications now pending- The trajectory of the falling magnetic particles being altered fall one side of a dividing board while the non magnetic particles fall on the other side- Claim process 1st crushing- 2nd heating to make it magnetic 3rd seperating by our seperator or any other magnetic seperator-\nEdison Dyer & S P.S. All ore milling patents are to be taken out in Canada for Long period- This also Edison",
+  "metrics": {
+    "cer": 0.4875,
+    "wer": 0.7107
+  },
+  "usage": {
+    "cost": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  "runtime_seconds": 0.0,
+  "run_date": "2026-06-26T12:34:54.082071",
+  "prompt_version": null
+}

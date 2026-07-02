@@ -1,0 +1,143 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8833AAA1/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8833AAA1], Letter from Francis Robbins Upton to Thomas Alva Edison, January 12th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8833AAA1], Letter from Francis Robbins Upton to Thomas Alva Edison, January 12th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "&quot;Regarding the wiring of plants, where our lamps supersede Arc lamps, your instructions to Mr. Card was to sell the lamps and sockets, and to leave the wiring in the hands of the local electrician.  We have not done this in the case of Altman Miller &amp; Co., as it was the opinion of Messrs. Card, Jenks and Steringer that it wold be highly dangerous to do so.  ###  There is very much more danger of fire, from these municipal circuits, than from the ordinary Mutliple Arc, and those who have the most experience with wiring for these, feel that it would be highly dangerous for us to place our lamps on such circuits, unless they were installed by thoroughly competent persons; for, if these were caused by bad wiring, the public would attribute it to Edison Light though the Edison Company were in no way responsible for such, beyond advising the purchaser to do his own wiring.  This, we do not care to do without your authorization.  We prefer to take the safe course, and in work which Mr. Card solicits, and secures upon our account, we would advise that it be put in by thoroughly competent men, who have been accustomed to wiring for high tension currents.&quot;  Yours truly, The Edison Lamp Co., By Francis R. Upton, Treas.  [Marginalia: &quot;Why not present thoroughly competent instructions.  It seems to me this kind of wiring with proper book of instructions can be done by man already in charge of arc currents.  It can&#039;t so complicated as regular system by any means.  E&quot;]"
+        },
+        {
+            "label": "Author",
+            "value": "Upton, Francis Robbins"
+        },
+        {
+            "label": "Recipient",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Edison Lamp Co",
+                "Aultman Miller &amp; Co",
+                "Edison Electric Light Co",
+                "Card, Benjamin Franklin",
+                "Jenks, William J",
+                "Stieringer, Luther"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1888-01-12"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Health and safety",
+                "Arc lighting",
+                "Sockets, fuses, meters, and other interior elements"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8833-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "123:323"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8833AAA1"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8833AAA1\">https://edisondigital.rutgers.edu/document/D8833AAA1</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "12 January 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm123&#x2F;page&#x2F;n332&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 123</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8833AAA1/es0321.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 696,
+        "height": 894
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8833AAA1",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/46455",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8833AAA1/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8833AAA1/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8833AAA1/es0321.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 696,
+                        "height": 894
+                    },
+                    "width": 696,
+                    "height": 894,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8833AAA1/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8833AAA1/es0321.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 696,
+                                "height": 894
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8833AAA1/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

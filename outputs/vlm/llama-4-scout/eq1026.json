@@ -1,0 +1,27 @@
+{
+  "document_id": "eq1026",
+  "method": "llama-4-scout",
+  "model": "meta-llama/llama-4-scout",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "faded"
+  ],
+  "page_count": 1,
+  "prediction": "Dear Miss Shine:- In reply to your letter of the 15th instant, I regret to say that I do not employ girls in my laboratory. You might write to the Edison Lamp Co., West Orange, N. J., where a great many girls are employed. Yours truly, T. A. E. Miss Mary E. Shine, 20 Neade Street, Orange, N. J.",
+  "ground_truth": "Jan. 18, 88. Dear Miss Shine:- In reply to your letter of the 13th instant, I regret to say that I do not employ girls in my Laboratory. You might write to the Edison Lamp Co., East Newark, N.J., where a great many girls are employed. Yours truly, T.A.E.",
+  "metrics": {
+    "cer": 0.2992,
+    "wer": 0.4286
+  },
+  "usage": {
+    "cost": 0.000197,
+    "prompt_tokens": 1712,
+    "completion_tokens": 85
+  },
+  "runtime_seconds": 3.89,
+  "run_date": "2026-06-25T12:13:09.642358",
+  "prompt_version": "v2_edison_context"
+}

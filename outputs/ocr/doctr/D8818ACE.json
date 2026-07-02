@@ -1,0 +1,21 @@
+{
+  "document_id": "D8818ACE",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "typed",
+    "marginal_note"
+  ],
+  "page_count": 2,
+  "prediction": "Jan. 30, 88. INY DEAR INSULL:- I am making arrangoments vith the Lamp Company, Bor gnann a Co. and tho Jight Co. (and I wish to make a similar arrangaen with the Machine Works) for a wookly advanco to cover tho cost of experinonts which I shall conduet in the intorests of cach of tho Cour concorns. These advances will be aredited to thoir 20 moctive accomts and overy quartor bills will bo ron- dored from this office for auch work as hes beon carried on during the procceding th2ce months and a balance struck which can be adjjua tod ono way or tho otlor. In ordor to arrivo at a basis for thoso advancos I have mado as close an est: imato as it is pos sil blo to fam ut the presont timo, in connection with work now progressing, the Hachine Works pro- porti on of which is $350.00 por wock, a check for which amount can bo sent mo on tho samo day as your own pay rool is mot. You will readily seo that my objoet in making this arrango- mont is to have oach of the shops and the Licht Co. provide bafital S. I. for thoir own vork, wlich I an unablo to do, and tho nethod of vookly romitt tanecs will I approhand bo more satinfactory all arount than the paymont of largorsuns at longor intorvals. Yours vory truly, a.g. Samiel Inaull, Beq., (en'l. Managor, The Edison Hachine Vorks, Schonectady, N. Y. (2)",
+  "ground_truth": "Jan. 30, 88. my dear insull:- I am making arrangements with the Lamp Company, Bergmann & Co. and the Light Co. (and I wish to make a similar arrangement with the Machine Works) for a weekly advance to cover the cost of experiments which I shall conduct in the interests of each of the four concerns. These advances will be credited to their respective accounts and every quarter bills will be rendered from this office for such work as has been carried on during the preceeding three months and a balance struck which can be adjusted one way or the other. In order to arrive at a basis for these advances I have made as close an estimate as it is possible to form at the present time, in connection with work now progressing, the Machine Works proportion of which is $350.00 per week, a check for which amount can be sent me on the same day as your own pay roll is met. You will readily see that my object in making this arrangement is to have each of the shops and the Light Co. provide Capitala for their own work, which I am unable to do, and the method of weekly remittances will I apprehend be more satisfactory all around than the payment of largerb sums at longer intervals. Yours very truly, T.A.E.",
+  "metrics": {
+    "cer": 0.1799,
+    "wer": 0.48
+  },
+  "runtime_seconds": 4.8,
+  "run_date": "2026-06-24T15:20:43.211830",
+  "prompt_version": null
+}

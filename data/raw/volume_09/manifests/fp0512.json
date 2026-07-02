@@ -1,0 +1,135 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/SC89149A1/manifest",
+    "@type": "sc:Manifest",
+    "label": "[SC89149A1], Letter from Thomas Alva Edison to Gaston Tissandier, August 30th, 1889",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[SC89149A1], Letter from Thomas Alva Edison to Gaston Tissandier, August 30th, 1889"
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": "Tissandier, Gaston"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Nature (Paris)",
+                "Exhibition. N.Y. City International (1892)"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1889-08-30"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Newspapers, books, other publications",
+                "Expositions, demonstrations, lectures",
+                "Aviation"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[SC89-F] Unbound Clippings Series"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "146:512"
+        },
+        {
+            "label": "Document ID",
+            "value": "SC89149A1"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;SC89149A1\">https://edisondigital.rutgers.edu/document/SC89149A1</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "30 August 1889"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm146&#x2F;page&#x2F;n521&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 146</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/SC89149A1/fp0512.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 823,
+        "height": 1059
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/SC89149A1",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/131216",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/SC89149A1/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/SC89149A1/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/SC89149A1/fp0512.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 823,
+                        "height": 1059
+                    },
+                    "width": 823,
+                    "height": 1059,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/SC89149A1/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/SC89149A1/fp0512.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 823,
+                                "height": 1059
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/SC89149A1/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

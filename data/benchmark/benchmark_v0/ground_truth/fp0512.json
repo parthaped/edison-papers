@@ -1,0 +1,39 @@
+{
+  "id": "fp0512",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Scrapbook/Clippings",
+  "image_path": "images/fp0512.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/SC89149A1/fp0512.jpg",
+  "width": 823,
+  "height": 1059,
+  "transcription": "Aug 30 1889 Friend Tissandier Many thanks for the two books and the Copies of La Nature. I hope you will come to our exhibition in 1892. Bring a practical Aerial Ship with you- I am sure it can be done, but everyone seems to be on the wrong track. Yours Thos A Edison",
+  "metadata": {
+    "doc_id": "SC89149A1",
+    "date": "1889-08-30",
+    "timestamp": "30 August 1889",
+    "author": "Edison, Thomas Alva",
+    "recipient": "Tissandier, Gaston",
+    "mentioned": [
+      "Nature (Paris)",
+      "Exhibition. N.Y. City International (1892)"
+    ],
+    "subject": [
+      "Newspapers, books, other publications",
+      "Expositions, demonstrations, lectures",
+      "Aviation"
+    ],
+    "folder_id": "[SC89-F] Unbound Clippings Series",
+    "microfilm_id": "146:512",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note",
+    "long_document"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "document_id": "PM890910B-1",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Letter",
+  "book_type": "Published Materials",
+  "known_challenges": [
+    "typed"
+  ],
+  "page_count": 1,
+  "prediction": "Edison s'est inscrit sur le fameux livre - d'or sur lequel tous les princes ont ap- posé leurs signatures et il a joint à son nom le compliment suivant qu'il a lu ensuite à haute voix, aux applaudisse- ments de tous, Top Eiffel-Tower Sep. 10 - 1889. To - M. Eiffel the engineer, the brave builder of so gigantic original specimen of modern engineering from one who has the greatest respect and admiration for all engineers in- cluding the great engineer the Bon Dieu. Thomas-A. EDISON. En voici la traduction : : Du sommet de la Tour Eiffel, 10 septembre 1889. AM. Eiflel, l'ingénieur, le courageux cons- tructeur duspécimen si gigantesque et si ori- ginal de l'artde l'ingénieur moderne; un homme qui a le, plus grand respect et la plus grande. admiration, pour tous les ingénieurs, y compris le plus grand d'entre eux, le Bon Dicu! - Thomas A. EDISON. Le grand Américain a tracé ensuite quelques mots sur l'éventail de Mlle Eifel, un éventail déjà rempli des auto- graphes les plus célèbres. A quatre heures, tous les invités,ravis et charmés dé leur ascension et.de leur réunion, se trouvaient encore au som- met de la Tour. C'était la dernière jour- née d'Edison en France.",
+  "ground_truth": "Top Eiffel-Tower September 10-1889. To M. Eiffel the engineer, the brave builder of so gigantic original specimen of modern engineering from one who has the greatest respect and admiration for all engineers including the great engineer the Bon Dieu. Thomas-A. Edison.",
+  "metrics": {
+    "cer": 3.427,
+    "wer": 4.0488
+  },
+  "runtime_seconds": 3.42,
+  "run_date": "2026-06-24T15:22:28.652303",
+  "prompt_version": null
+}

@@ -1,0 +1,27 @@
+{
+  "document_id": "ej0428",
+  "method": "llama-4-scout",
+  "model": "meta-llama/llama-4-scout",
+  "doc_type": "Technical Note",
+  "book_type": "Patent series",
+  "known_challenges": [
+    "handwriting",
+    "marginal_note",
+    "crossout"
+  ],
+  "page_count": 1,
+  "prediction": "The object of this invention is to produce phonograms by means the material of which shall have superior qualities for recording and reproducing sounds - The inventive consists of the use of a metallic soap, or mylines of the same, or a metallic soap mixed with other modifying materials, like Waxes Resin or gums - The Oleates Oleorates and stearates of lead magnesia alumina are the preferable material, to forming the cylinders as these soaps are more amorphous than the other salts of the fatty acids - The preferable mixture is Equal parts of oleate of lead and stearate of lead - 1 pound of melted The usual methods described in chemical works are used to make the soaps - Claim, as a recording material for phonograph metallic soaps of the fatty acids,",
+  "ground_truth": "The object of this invention is to produce phonogram blanks the material of which shall have superior qualities for recording & reproducing sounds-The invention consists of the use of a Metallic Soap or mixtures of the same, or a metallic soap mixed with other modifying materials like Waxes Resins & gums- The oleates stearates of Lead Magnesium Alumina are the preferable material for forming the cylinders as these soaps are more amorphous than the other salts of the fatty acids The preferable mixture is Equal quantities of Oleate & stearate of Lead-melted & poured into moulds The usual methods described in chemical works are used to make the soaps-Claim. as a recording material for phonographs metallic Soaps of the fatty acids.",
+  "metrics": {
+    "cer": 0.118,
+    "wer": 0.2975
+  },
+  "usage": {
+    "cost": 0.000403,
+    "prompt_tokens": 1712,
+    "completion_tokens": 161
+  },
+  "runtime_seconds": 7.11,
+  "run_date": "2026-06-25T12:12:06.723364",
+  "prompt_version": "v2_edison_context"
+}

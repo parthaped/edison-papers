@@ -1,0 +1,193 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/manifest",
+    "@type": "sc:Manifest",
+    "label": "[PT032ABC1], Technical Note, Thomas Alva Edison, July 12th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[PT032ABC1], Technical Note, Thomas Alva Edison, July 12th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": [
+                "handwritten: object to produce phonogram blank of material superior for recording and reproducing  using metallic soap - this is important.  (Issues as U.S. Pat. 430,274, which is basic patent on the metallic soap waxes they use for cylinders)",
+                "Supplied day"
+            ]
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Mentioned",
+            "value": "Seely, Henry W"
+        },
+        {
+            "label": "Date",
+            "value": "1888-07-12"
+        },
+        {
+            "label": "Type",
+            "value": "Technical Note"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Patent application",
+                "Cellulose, resins, rubber, and related products",
+                "Cylinder record and duplicating technology"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[PT032ABC-F] Patent Series -- Patent Application Files"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "114:430"
+        },
+        {
+            "label": "Document ID",
+            "value": "PT032ABC1"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;PT032ABC1\">https://edisondigital.rutgers.edu/document/PT032ABC1</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "12 July 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm114&#x2F;page&#x2F;n439&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 114</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/PT032ABC1/ej0428.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 950,
+        "height": 785
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/PT032ABC1",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/119369",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/PT032ABC1/ej0428.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 950,
+                        "height": 785
+                    },
+                    "width": 950,
+                    "height": 785,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/PT032ABC1/ej0428.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 950,
+                                "height": 785
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/canvas/p1"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/canvas/p2",
+                    "@type": "sc:Canvas",
+                    "label": "2",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/PT032ABC1/ej0429.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 511,
+                        "height": 782
+                    },
+                    "width": 511,
+                    "height": 782,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/annotation/p0002-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/PT032ABC1/ej0429.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 511,
+                                "height": 782
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/canvas/p2"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/canvas/p3",
+                    "@type": "sc:Canvas",
+                    "label": "3",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/PT032ABC1/ej0430.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 490,
+                        "height": 774
+                    },
+                    "width": 490,
+                    "height": 774,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/annotation/p0003-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/PT032ABC1/ej0430.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 490,
+                                "height": 774
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/PT032ABC1/canvas/p3"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

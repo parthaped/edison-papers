@@ -1,0 +1,169 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAJ/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8818AAJ], Letter from Thomas Alva Edison to Samuel Insull, January 5th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8818AAJ], Letter from Thomas Alva Edison to Samuel Insull, January 5th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "I have seen your letter to Tate, who did not exactly express what I wanted to convey. These Japanese have come from Japan to buy a Central Station outfit or buying such things as they can&#039;t buy in England here. They have obtained estimates from competing companies, but are very prejudiced towards our system. However, Mr. Frazar&#039;s estimate is abnormally high and that may kill all our Japanese business. I never understood that Mr. frazar was adding such huge percentage to the goods we sold to him.I think Mr. Frazar is making a big mistake. We should restrict him to a moderate profit for the sake of future business. Please give me your ideas on the subject."
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": "Insull, Samuel"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Tate, Alfred Ord",
+                "Frazar, Everett",
+                "Niwa, Mr"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1888-01-05"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "International business operations",
+                "Sales and service",
+                "Central stations"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8818-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "122:12"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8818AAJ"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8818AAJ\">https://edisondigital.rutgers.edu/document/D8818AAJ</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "5 January 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm122&#x2F;page&#x2F;n21&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 122</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8818AAJ/er0011.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 696,
+        "height": 937
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8818AAJ",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/45205",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAJ/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAJ/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8818AAJ/er0011.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 696,
+                        "height": 937
+                    },
+                    "width": 696,
+                    "height": 937,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAJ/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8818AAJ/er0011.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 696,
+                                "height": 937
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8818AAJ/canvas/p1"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAJ/canvas/p2",
+                    "@type": "sc:Canvas",
+                    "label": "2",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8818AAJ/er0012.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 695,
+                        "height": 931
+                    },
+                    "width": 695,
+                    "height": 931,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAJ/annotation/p0002-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8818AAJ/er0012.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 695,
+                                "height": 931
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8818AAJ/canvas/p2"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

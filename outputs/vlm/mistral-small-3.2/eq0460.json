@@ -1,0 +1,27 @@
+{
+  "document_id": "eq0460",
+  "method": "mistral-small-3.2",
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "crossout"
+  ],
+  "page_count": 1,
+  "prediction": "You are worth some 2 or 3,000 more or less. I am on the brink of financial ruin - At this stage you accuse without question every story you hear then charge me with stillifying a record of 18 years by \"going back on you\" And then in retaliation you throw at me without the slightest hesitation - Do you not think I have earned the right to be heard before I am condemned to total irrevocable ruin I request you for an appointment and do not reply - Yours truly C.H. Johnson",
+  "ground_truth": "My Dr Edison You are worth some 2 or more or less. I am on the brink of financial ruin-At this stage you accept without question every story you hear then charge me with stultifying a record of 18 years by “going back on you” and then in retaliation you turn and Knife me without the slightest Apparent hesitation. Do you not think I have earned the right to be heard before I am Condemned to total & irrevocable ruin Yours Truly E. H. Johnson I wrote you for an Apptmt-you dont reply-",
+  "metrics": {
+    "cer": 0.233,
+    "wer": 0.3441
+  },
+  "usage": {
+    "cost": 0.000108,
+    "prompt_tokens": 1135,
+    "completion_tokens": 112
+  },
+  "runtime_seconds": 0.0,
+  "run_date": "2026-06-25T13:45:09.946053",
+  "prompt_version": "v2_edison_context"
+}

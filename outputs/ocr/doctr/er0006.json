@@ -1,0 +1,21 @@
+{
+  "document_id": "er0006",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed"
+  ],
+  "page_count": 1,
+  "prediction": "Jan, 6, 1888 lr. l. J. Kaldenberg, Broadvay, near Franklin St., No Y. City. noar sir -: On Chriemes Day in searching through various packagos in my house for Chrintmas prosonts, I camo across a packago from yoursol! containing tho boautifil sanploa which you 8o kinly sont o, and which had becn mi: slaid by one of my sor- vints. I rorret exccodingay that this should havo occurred and bos tho accoptance: of n thanks now for the ouriositios, vhich, I assuro you, I prizo vory highly. ir. Inglich tolls m0 that you have the noarost thing to tho eyeballs of a U. S. Sonator, namoly, tho eyobal la ofa mumy. The first timo I am in How York I shull do mynolf tho ploamuo 01 calling upon you, won I trust you will be oble to show 10 thoso; I am quite anxious to so0 thom. Xours truly, 7 X",
+  "ground_truth": "Jan. 3, 1888 Dear Sir:- On Christmas Day in searching through various packages in my house for Christmas presents, I came across a package from yourself containing the beautiful samples which you so kindly sent me, and which had been mislaid by one of my servants. I regret exceedingly that this should have occurred and beg the acceptance of my thanks now for the curiosities, which, I assure you, I prize very highly. Mr. English tells me that you have the nearest thing to the eyeballs of a U.S. Kaldenberg Senator, namely, the eyeballs of a mummy. The first time I am in New York I shall do myself the pleasure of calling upon you, when I trust you will be able to show me these; I am quite anxious to see them. Yours truly, T.A.E.",
+  "metrics": {
+    "cer": 0.2354,
+    "wer": 0.5735
+  },
+  "runtime_seconds": 2.83,
+  "run_date": "2026-06-24T15:20:28.813782",
+  "prompt_version": null
+}

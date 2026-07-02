@@ -1,0 +1,22 @@
+{
+  "document_id": "xx0093",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Letter",
+  "book_type": "Experimental Note",
+  "known_challenges": [
+    "handwriting",
+    "marginal_note",
+    "long_document"
+  ],
+  "page_count": 1,
+  "prediction": "en Diemena Haue: 6eert Tinkiitg auer The syolem prapoxedi a Mankford and  clearly bce whate 6ecamred * The fampa should a kat a m a H usno s A cwui pe Ihnee - ou A o Rutely spion e avefor A breung The oppos xo dyna m You con have eve ecic  them asthe fooid aTha best  1200 Volls Coulol 6e used c Tyunk: main leading o sub tatins Gzinqin uuttipleone. 2 nau not d details of Coppar process aatee awx Conract ot probabfy go H raugh we care ne wo ue TVL 6 obeduns y Srenelengewt X 2 cabled Siemens Broa foday for prices or, 140 miles cabfeii for conuayig 20000: horsepower to Buffato from Niagara Jallo propose faying qutta percha Cable allthe loby (20 madles) the Auer andicanaf Oreref llingan> other bankers CAnC iintwuoted hon K  ne4 wilf do d I LS a to your Konel wife a Very Orufu e > € y 211889",
+  "ground_truth": "Orange N.J. Nov 2 1889-Friend Siemens Have been thinking over the system proposed for Frankfort, and I cannot clearly see what becomes of the lamps should a short circuit occur on one of the split circuits- I think it would be safer to double wind your regular dynamo and use it as a continuous current transformer, opening three or four sub stations each in charge of a boy. There is absolutely no spark on these transformers the action as a motor being the opposite as a dynamo. You can have several transformers at each station taking them o\" as the load diminishes thus obtaining best economy. 1200 volts could be used on trunk main leading to sub stations all being in multiple arc- I have not received details of copper process- Your contract will probably go through if we can remove the objections of Drexel Morgan & Co- I cabled Siemens Bros today for prices 140 miles cable for conveying 20,000 horsepower to Buffalo from Niagara Falls- I propose laying gutta percha cable all the way (20 miles) in the river and canal. Drexel Morgan & other bankers are interested and I think they will do it. Give my respects to your kind wife Very truly Thomas A Edison",
+  "metrics": {
+    "cer": 0.5047,
+    "wer": 0.8038
+  },
+  "runtime_seconds": 2.89,
+  "run_date": "2026-06-24T15:22:31.560888",
+  "prompt_version": null
+}

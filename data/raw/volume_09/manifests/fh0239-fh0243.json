@@ -1,0 +1,252 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/manifest",
+    "@type": "sc:Manifest",
+    "label": "[LB025117], Letter from Thomas Alva Edison to George Edward Gouraud, August 20th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[LB025117], Letter from Thomas Alva Edison to George Edward Gouraud, August 20th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "Messers Dyer and Seely have referrred to me your letter under date 7th inst. In which you state  that you fail to understand  the object of your not applying for patents in short tem  countries in connection  with phonogrpah improvements  and stating furthermore that you had made application  fior patents countires in the matter of cases  84 and 86.### In reply to this letter I would say that there are several reasons  why you should not  make such apllication sthe object of which will apppear later on.### The first reasons was contained in the letter  date November 23rd  1887 written by Dyer  in which he told you  that I had asked him to sayto you that I did not wish you you to apply for for these short tem patents.### The second reason you will find in a letter  which is doubtless in your files atr the present time  written by Mr. Dyer  also reiterarting in substance the intructions  contained in his letter of the 23rd of November the former being dated 22nd 1888.### The third reason is the various conversations which you had with myself and Mr.. Dyer  in this same subject  when you were last  in America ,and the fourth reason I find embodied in your proposed  contract relating  to foreign  countires the first provision of which reads as follows:Also the said TAE furthermoreagreees that if during the existance  if this contract any new or further inventions or improvements are made by him he will furnish to Gouraud such date information and drawings  as may be necessary then able the said  Gouraud to apply  for and obtain Letter Patent in each and same of all said# provided however that the said TAE shall not be called upon tio do anything which will prevent  either the obtained  of Letters Patent upon  such inventions or improvements  in the  United States or shorter the life of any such patents where obtained### you were sufficently well versed in patent affairs to know what the case of short tem  patrents the dates  which contacts is the date of application and consequently  if you apply for a short term patent before any US patens in the same connection have been issued you therby  limit  the lives of my US patents and render them valid only so as long as the short term  patent is in force.### The matter of case 84 85 you have  dsiplayed in the rather selfish disregard  for interests of mine which you must have known were of more value to me than the short grants which have obtained  on obscure counties. In addition to this you have  acted in direct opposition  to my expressed wishes and have furthermore  violated  the first provision of a recorded agreement  which  you proposed  entering into with me###  As my instructions  to you in this connection were so repeadly not only by letter  but orally by myself and through Mr.Dyer and as I also considered  the matter of sufficent  imnportance to provide for it in my proposed  writtten agreement  with you it is difficult  for me to understand  just in what way  I can  place my views  before you  or express  mt wishes to you so to ensure  a prooper recognition of them on your part. I cable you today  expresssing briefly  my fellings  as to your actions  in the mater of cases 85 and I understand to express  myself in relation to cases 86 and 87  in a way that would admin of but one interpertation."
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": "Gouraud, George Edward"
+        },
+        {
+            "label": "Mentioned",
+            "value": "Dyer and Seely"
+        },
+        {
+            "label": "Date",
+            "value": "1888-08-20"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Contracts and other legal concerns",
+                "Patent application",
+                "Cylinder phonograph"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[LB025-F] General Letterbook Series"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "138:252"
+        },
+        {
+            "label": "Document ID",
+            "value": "LB025117"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;LB025117\">https://edisondigital.rutgers.edu/document/LB025117</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "20 August 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm138&#x2F;page&#x2F;n261&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 138</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/LB025117/fh0239.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 952,
+        "height": 1093
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/LB025117",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/80080",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/LB025117/fh0239.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 952,
+                        "height": 1093
+                    },
+                    "width": 952,
+                    "height": 1093,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/LB025117/fh0239.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 952,
+                                "height": 1093
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/LB025117/canvas/p1"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/canvas/p2",
+                    "@type": "sc:Canvas",
+                    "label": "2",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/LB025117/fh0240.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 958,
+                        "height": 1093
+                    },
+                    "width": 958,
+                    "height": 1093,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/annotation/p0002-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/LB025117/fh0240.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 958,
+                                "height": 1093
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/LB025117/canvas/p2"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/canvas/p3",
+                    "@type": "sc:Canvas",
+                    "label": "3",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/LB025117/fh0241.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 960,
+                        "height": 1093
+                    },
+                    "width": 960,
+                    "height": 1093,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/annotation/p0003-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/LB025117/fh0241.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 960,
+                                "height": 1093
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/LB025117/canvas/p3"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/canvas/p4",
+                    "@type": "sc:Canvas",
+                    "label": "4",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/LB025117/fh0242.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 955,
+                        "height": 1093
+                    },
+                    "width": 955,
+                    "height": 1093,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/annotation/p0004-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/LB025117/fh0242.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 955,
+                                "height": 1093
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/LB025117/canvas/p4"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/canvas/p5",
+                    "@type": "sc:Canvas",
+                    "label": "5",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/LB025117/fh0243.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 956,
+                        "height": 1093
+                    },
+                    "width": 956,
+                    "height": 1093,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB025117/annotation/p0005-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/LB025117/fh0243.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 956,
+                                "height": 1093
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/LB025117/canvas/p5"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

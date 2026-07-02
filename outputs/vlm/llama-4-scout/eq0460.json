@@ -1,0 +1,27 @@
+{
+  "document_id": "eq0460",
+  "method": "llama-4-scout",
+  "model": "meta-llama/llama-4-scout",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "crossout"
+  ],
+  "page_count": 1,
+  "prediction": "Johnson p      MEMORANDUM  FROM THE      EDISON ELECTRIC LIGHT CO.      16 & 18 BROAD ST.      New York Aug 30/88  To My Dr Edison  You are worth some 2 or 3 times more or less  I am on The brink of financial ruin -  At this stage you cannot gucess how every story I hear then change are with electrifying a record of 10 years  by \"going back on what I said There is  MEMORANDUM  FROM THE      EDISON ELECTRIC LIGHT CO.      16 & 18 BROAD ST.      New York Aug 30/88  To retaliate Your threats  I will not  without the slightest different hesitation - Dyer not which I have learned the right to be heard  I am Conderned to total irrecoverable ruin  Yours Truly  Chas Johnson",
+  "ground_truth": "My Dr Edison You are worth some 2 or more or less. I am on the brink of financial ruin-At this stage you accept without question every story you hear then charge me with stultifying a record of 18 years by “going back on you” and then in retaliation you turn and Knife me without the slightest Apparent hesitation. Do you not think I have earned the right to be heard before I am Condemned to total & irrevocable ruin Yours Truly E. H. Johnson I wrote you for an Apptmt-you dont reply-",
+  "metrics": {
+    "cer": 0.6639,
+    "wer": 0.8817
+  },
+  "usage": {
+    "cost": 0.000228,
+    "prompt_tokens": 1712,
+    "completion_tokens": 189
+  },
+  "runtime_seconds": 6.69,
+  "run_date": "2026-06-25T12:13:05.752557",
+  "prompt_version": "v2_edison_context"
+}

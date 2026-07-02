@@ -1,0 +1,28 @@
+{
+  "document_id": "fp0512",
+  "method": "llama-4-scout",
+  "model": "meta-llama/llama-4-scout",
+  "doc_type": "Letter",
+  "book_type": "Scrapbook/Clippings",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note",
+    "long_document"
+  ],
+  "page_count": 1,
+  "prediction": "clatur 1889 \"Edison, T.A.-Personal\" Daily Chems 14 septembre 120 Bd. St Germans Ume lettre autographe de H. Ediann L'illustre inven- teur américain nous a fait l'honneul in Hous ecifre une lettre auto- graphe dans laquelle il nous accuse réception de deux volumes que nous lui avions envoyés avec quelques exemplairos de La Nature contenant notre notice sur sur le Phonographe. Nous avons fait repro- unire cette lettre, en la réduisant légèrement par les procédés du gillotage, pensant qu'elle intéresserait nos lecteurs en général et les armateurs de graphologie en particulier: HOTEL DRHIN 4. Р. Уснобмя Friend Jissandin Ang 30 1859 Many thanks for the two books and the Copies of Le M I hope you will come to ephitutunun 1892. Bring practical aerial ship with I am sure it can ba seems to be done, but everyones the wrong track Thus a Edisi Nous donnons la traduction de l'autographe ci-dessus pour ceux da nos lecteurs qui ne savent pas l'anglais: Mon cher Tissandier; tous mes remerciements pourles deux livres et pour les exemplaires de La Nature. J'espère que vous viendrez à notru Exposition de 1892. Apportez avec vous un navire sérion penk tique. Je suis sûr que cela peut être fait, mais tout le monde paralt A ce sujet faire fausso route. vous: Thon. A. Бонол,mercions M. Edison de son aimable épitro, et nous ferons tout notre possible pour aller le voir à New-Y 1892. Le grand inventeur, en indiquant que les aéronautes font fausse route, croit assurément qu'il faudrait expérimenter des appareils d'aviation et des aéroplanes. Il a certainement raison en théorie, mais nous pen- sons que les ressources de la science actuelle ne permettent pas encore de faire pratiquement de l'aviation, tandis qu'il n'est pas impossible, dès aujourd'hui, de donnerstats allongés une une vitesse propre pour remonter aériens d'intensité Que le génie d'Edison nous apporte un motone logne, très léger, a monstrous lo spin-York on ballon dirige de l' américaine Londre [BY.] [FROM CORRESPONDENT.], FRIDAY NIGHT is gradually going out in splendid sunshine, and people soom more determined than ever to make the most of the opportunity afforded the fine weather, and to throng to the Exhibition thousands. The rush to the Champ do Mars is, in fact, just now as general as it was in the early days of the show, and the Exhibition restauratours are put on their mottie to supply their hungry guests with food and drink. The most hard-worked people on the Champ de Mars are perhaps the police inspectors, and they are looking forward to more oncous duties than ever now that the close of the Exhibition is at hand. These officials have had to control and keep in order what is really a city with a daily average population of 100,000 inhabitants of divorso nationalities, and it must be conceded that they have done their duty woll. Mr. Edison, who sails to-morrow from Havre for New York, has a Commander of the Legionour. He has at the samo time received from M. Spuller a letter, in which the Minister for Foreign Affairs says that in con- ferring this distinction upon him the Govern- ment desired to express its appreciation of the very exceptional services which he had rondered to science. Le Figaro Eiffel 13 septembre Dans la Cour Le Figaro a dit quison a quitté Paris hier et qu a marquer son la capitale par une. Voici la lettre que l'illustre Américain a fait adresser à M. Chautemps, prési- dent du conseil municipal: Monsieur le Président, J'ai l'honneur de vous adress-joint la somme de dix mille francs que M. Edison m'a chargé, avant son départ, de vous remettre pour les pauvres de Paris. Ce n'est à ses yeux qu'un faible témoignage de reconnaissance envers tous ceux qui ont contribué de son séjour à'épo- que de sa vie qu'll aimera toujours le mieux à se rappeler et qui a reçu sa consécrationteuse par le diner que la municipalité a bien voulu lui offrir. Permettez, monsieur le Président, que la Compagnie représente se joigno h M. Edison pour vous expr since- resements, ot ve l'ox- pressionération distinguée mon entier dévou Louis RAU, Adué de la , M. Chaut aussitôt transmet les dix mille francs à Peyron, di- recteur de l'Assistance publique.",
+  "ground_truth": "Aug 30 1889 Friend Tissandier Many thanks for the two books and the Copies of La Nature. I hope you will come to our exhibition in 1892. Bring a practical Aerial Ship with you- I am sure it can be done, but everyone seems to be on the wrong track. Yours Thos A Edison",
+  "metrics": {
+    "cer": 14.5468,
+    "wer": 12.463
+  },
+  "usage": {
+    "cost": 0.001203,
+    "prompt_tokens": 1750,
+    "completion_tokens": 1093
+  },
+  "runtime_seconds": 11.84,
+  "run_date": "2026-06-25T12:16:37.050500",
+  "prompt_version": "v2_edison_context"
+}

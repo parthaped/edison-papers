@@ -1,0 +1,168 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8848ABI/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8848ABI], Letter from Ezra Torrance Gilliland to Thomas Alva Edison, May 15th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8848ABI], Letter from Ezra Torrance Gilliland to Thomas Alva Edison, May 15th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "&quot;As the Phonograph is of no use without the wax cylinders can&#039;t we patent the cylinder in Canada and allow the agents to manufacture, and thereby comply with the patent laws and give full protection to our entire trade by so doing?  ###  Cockerill sends me the enclosed letter, which he took from the waste basket, to give us an idea of the thousand or more crank letter which they have received since the phonograph article was published.  He has asked me to come up and see him in regard to furnishing them with Phonographs.  ###  I want to mention to you one fact which I may forget later on; without detracting anything from Lathrop&#039;s efforts in working up the press, Price of the Electrical Review did a great deal of good work by personally visiting a great many newspaper people and doing what he could to whoop the thing up.  ###  Notwithstanding the bad weather, the Phonograph at the Club is attracting crowds.  ###  I sent over one agent today and others will be coming along very soon and I will have your school room in full blast very soon.&quot;  Yours truly, E.T. Gilliland  [Marginalia: &quot;File phono&quot;]"
+        },
+        {
+            "label": "Author",
+            "value": "Gilliland, Ezra Torrance"
+        },
+        {
+            "label": "Recipient",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Price, Charles Wilson",
+                "Lathrop, George Parsons"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1888-05-15"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Newspapers, books, other publications",
+                "Manufacturing",
+                "Cylinder record and duplicating technology"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8848-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "124:323"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8848ABI"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8848ABI\">https://edisondigital.rutgers.edu/document/D8848ABI</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "15 May 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm124&#x2F;page&#x2F;n332&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 124</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8848ABI/et0320.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 688,
+        "height": 876
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8848ABI",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/47311",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8848ABI/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8848ABI/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8848ABI/et0320.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 688,
+                        "height": 876
+                    },
+                    "width": 688,
+                    "height": 876,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8848ABI/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8848ABI/et0320.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 688,
+                                "height": 876
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8848ABI/canvas/p1"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8848ABI/canvas/p2",
+                    "@type": "sc:Canvas",
+                    "label": "2",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8848ABI/et0321.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 690,
+                        "height": 873
+                    },
+                    "width": 690,
+                    "height": 873,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8848ABI/annotation/p0002-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8848ABI/et0321.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 690,
+                                "height": 873
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8848ABI/canvas/p2"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

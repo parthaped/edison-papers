@@ -1,0 +1,35 @@
+{
+  "id": "er0006",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "image_path": "images/er0006.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8818AAE1/er0006.jpg",
+  "width": 696,
+  "height": 910,
+  "transcription": "Jan. 3, 1888 Dear Sir:- On Christmas Day in searching through various packages in my house for Christmas presents, I came across a package from yourself containing the beautiful samples which you so kindly sent me, and which had been mislaid by one of my servants. I regret exceedingly that this should have occurred and beg the acceptance of my thanks now for the curiosities, which, I assure you, I prize very highly. Mr. English tells me that you have the nearest thing to the eyeballs of a U.S. Kaldenberg Senator, namely, the eyeballs of a mummy. The first time I am in New York I shall do myself the pleasure of calling upon you, when I trust you will be able to show me these; I am quite anxious to see them. Yours truly, T.A.E.",
+  "metadata": {
+    "doc_id": "D8818AAE1",
+    "date": "1888-01-03",
+    "timestamp": "3 January 1888",
+    "author": "Edison, Thomas Alva",
+    "recipient": [
+      "Kaldenberg (F.J.) Co",
+      "Kaldenberg, Frederick Julius"
+    ],
+    "mentioned": "English, John C",
+    "subject": [
+      "TAE friends and associates"
+    ],
+    "folder_id": "[D8818-F] Document File Series -- 1888",
+    "microfilm_id": "122:7",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "typed"
+  ]
+}

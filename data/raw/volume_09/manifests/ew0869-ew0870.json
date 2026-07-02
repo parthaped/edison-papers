@@ -1,0 +1,161 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8959ADX/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8959ADX], Letter from George Edward Gouraud to Thomas Alva Edison, September 9th, 1889",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8959ADX], Letter from George Edward Gouraud to Thomas Alva Edison, September 9th, 1889"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "In confirming my letter of the 7th inst, it is of course understood that my order therein referred to, will be filled only with Phonographs of the latest type containing the improvements which you described to me in Paris, even though this should involve delay in the first shipment, anxious as I am to have it as early as possible. ### It is obviously important that Phonographs that are first put out over here should be in all respects the very best, as they will be tremendously criticised if they do not realise expectations. I know that you appreciate this and could have no other idea in your mind, but I write this more with the object of asking you to give very positive instructions to the Works to this effect, lest through oversight or any other reason, they should fill any portion of the order with other than the latest Phonographs. ### The experience of everybody here with regard to the phonograms with the grooves inside is that they slip very badly, so much so as to seriously interfere with any practical use of the machine. My personal experience with these phonograms since my return to Paris, confirms this statement. In other respects they seem to be better than those that came before. ### I feel no doubt in my mind, that if any of these Phonographs that I have thus far received had been put into use with other than experts they would have seriously injured the prospects of the business; and I must therefore make it a condition that the Phonographs which are shipped to me under my order above referred to, are either accompanied with phonograms that will not slip, by reason of some modifications in their construction of that the machine shall have some device attached to it, which shall prevent their slipping. At a very important exhibition of the Phonograph here yesterday, the phonogram slipped to such an extent as to make an exceedingly prejudicial impression. I may mention that the slipping was not attributable to any alteration in the depth of the turning off knife, or the tracking of the recorder, which was set so as to be heard only to the least degree. ### We have already written you in regard to the washer spring on the Spectacle head, and have explained to you personally its weakness. We have had to change them all here. ### We find that the small determining point on the reproducer wears out the record, and shall be glad to know if anything will be done to obviate this in the new machine."
+        },
+        {
+            "label": "Author",
+            "value": "Gouraud, George Edward"
+        },
+        {
+            "label": "Recipient",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Date",
+            "value": "1889-09-09"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Production difficulties and adjustments",
+                "Cylinder phonograph",
+                "Cylinder record and duplicating technology"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8959-F] Document File Series -- 1889"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "127:878"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8959ADX"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8959ADX\">https://edisondigital.rutgers.edu/document/D8959ADX</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "9 September 1889"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm127&#x2F;page&#x2F;n887&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 127</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8959ADX/ew0869.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 711,
+        "height": 952
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8959ADX",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/49740",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8959ADX/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8959ADX/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8959ADX/ew0869.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 711,
+                        "height": 952
+                    },
+                    "width": 711,
+                    "height": 952,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8959ADX/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8959ADX/ew0869.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 711,
+                                "height": 952
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8959ADX/canvas/p1"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8959ADX/canvas/p2",
+                    "@type": "sc:Canvas",
+                    "label": "2",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8959ADX/ew0870.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 717,
+                        "height": 949
+                    },
+                    "width": 717,
+                    "height": 949,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8959ADX/annotation/p0002-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8959ADX/ew0870.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 717,
+                                "height": 949
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8959ADX/canvas/p2"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

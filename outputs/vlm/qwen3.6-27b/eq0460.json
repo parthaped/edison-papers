@@ -1,0 +1,27 @@
+{
+  "document_id": "eq0460",
+  "method": "qwen3.6-27b",
+  "model": "qwen/qwen3.6-27b",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "crossout"
+  ],
+  "page_count": 1,
+  "prediction": "Johnson 12 MEMORANDUM. TO My Dr Edison FROM THE EDISON ELECTRIC LIGHT CO. 16 & 19 BROAD ST. New York Aug 30 1888 You are worth some 2 or 3,000,000 more or less. I am on the brink of financial ruin - At this stage you accept without question every story you hear then charge me with falsifying a record of 18 years by \"going back on you\" And then in retaliation you turn your back briefly me without the slightest apparent hesitation - Do you not think I have earned the right to be heard before I am condemned to total irrecoverable ruin Yours Truly C. A. Joicey I wrote you for an appointment one week ago -",
+  "ground_truth": "My Dr Edison You are worth some 2 or more or less. I am on the brink of financial ruin-At this stage you accept without question every story you hear then charge me with stultifying a record of 18 years by “going back on you” and then in retaliation you turn and Knife me without the slightest Apparent hesitation. Do you not think I have earned the right to be heard before I am Condemned to total & irrevocable ruin Yours Truly E. H. Johnson I wrote you for an Apptmt-you dont reply-",
+  "metrics": {
+    "cer": 0.3361,
+    "wer": 0.4516
+  },
+  "usage": {
+    "cost": 0.007925,
+    "prompt_tokens": 892,
+    "completion_tokens": 2393
+  },
+  "runtime_seconds": 70.07,
+  "run_date": "2026-06-25T09:49:06.895038",
+  "prompt_version": "v2_edison_context"
+}

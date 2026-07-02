@@ -1,0 +1,22 @@
+{
+  "document_id": "ej0561",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Technical Note",
+  "book_type": "Patent series",
+  "known_challenges": [
+    "handwriting",
+    "marginal_note",
+    "crossout"
+  ],
+  "page_count": 1,
+  "prediction": "de a np Tomitho Yitoiuteitf Dywyss uellu bethlerang PS. allor aeto Hemas d Ediom Corolo HT Gegut Eohom Pyredisy Cimgken A bocti I Ad 6 Jatent 1, a Ce - s fu Dam Cmeutraling She fpeabefth.....tcon LA to seperale non magnetie wun.ones foau Iheivi gauyne roothe Cancentrate w.cc 61 e-66icr.tf vel in cren for fumace  fr Ohecivenlin Gmnorats in - a Hemdalr 3 opicula um/ons to  LAL C4 ah yr ke Leont Grungnig heatou Jhe cocee I : Thesaine bared coolinig pailiclis 62 magnelic aud ane Then rau A the magnelie Kabtiodldiar Fem theabonteiy divemne lberk\" Mommsh Edime Z- Ciango / 188 Aepuntn mochene oleseribed ui jater Ju apphealin Jhe Crogeclou-fche falling ungnalie P adiet ELu cone Sicla cA atlued face beueg corile the non a Tne Le le - Loe cae boa 2e anche athres ae pailiclis face Clum brvcero stCruchen ( - heeliug - tomake ous saperalw t maphitic 37 Oep 6 athes LL lic Elie",
+  "ground_truth": "Dyer & Seeley Patent-Improvement in Iron Concentrating The object of this invention is to separate non magnetic iron ores from their gangue so the Concentrate will be sufficiently rich in iron for furnace use Draft Patent Application: Ore Milling October-December 1888 392 The invention consists in first pulverizing non magnetic Hemitite or specular iron ores to ten mesh or thereabout, bringing The same to a red heat. on cooling The particles will be magnetic and are Then run through the Magnetic Seperating Machine described in patent and in applications now pending- The trajectory of the falling magnetic particles being altered fall one side of a dividing board while the non magnetic particles fall on the other side- Claim process 1st crushing- 2nd heating to make it magnetic 3rd seperating by our seperator or any other magnetic seperator-\nEdison Dyer & S P.S. All ore milling patents are to be taken out in Canada for Long period- This also Edison",
+  "metrics": {
+    "cer": 0.7229,
+    "wer": 1.0
+  },
+  "runtime_seconds": 2.83,
+  "run_date": "2026-06-24T15:20:02.877843",
+  "prompt_version": null
+}

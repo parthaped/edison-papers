@@ -1,0 +1,27 @@
+{
+  "document_id": "er0027",
+  "method": "mistral-small-3.2",
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "faded"
+  ],
+  "page_count": 1,
+  "prediction": "Jan. 13, 89. Dear Mr. Brown:- In reply to your letter of the 10th instant, I would say that at present I am so busy, getting my Laboratory in running order, that I scarcely got time to sleep. A little later on I will be very glad to have one of your representatives come over and have a chat with me as to the \"Possibilities of Electricity.\" I have so much actual work in front of me just now that I really have not room in my brain to speculate on the possibilities of the future. Yours truly, T. A. E. M. Chas. R. Brown, Esq., The Central Literary Press, New York City.",
+  "ground_truth": "Jan. 12, 88. Dear Mr. Brown:- In reply to your letter of the 10th instant, I would say that at present I am so busy, getting my Laboratory in running order, that I scarcely get time to sleep. A little later on I will be very glad to have one of your representatives come over and have a chat with me as to the “Possibilities of Electricity.” I have so much actual work in front of me just now that I really have not room in my brain to speculate on the possibilities of the future. Yours truly, T.A.E. M.",
+  "metrics": {
+    "cer": 0.1429,
+    "wer": 0.19
+  },
+  "usage": {
+    "cost": 0.000114,
+    "prompt_tokens": 1129,
+    "completion_tokens": 149
+  },
+  "runtime_seconds": 0.0,
+  "run_date": "2026-06-25T13:45:24.410286",
+  "prompt_version": "v2_edison_context"
+}

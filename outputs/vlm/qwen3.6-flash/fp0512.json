@@ -1,0 +1,28 @@
+{
+  "document_id": "fp0512",
+  "method": "qwen3.6-flash",
+  "model": "qwen/qwen3.6-flash",
+  "doc_type": "Letter",
+  "book_type": "Scrapbook/Clippings",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note",
+    "long_document"
+  ],
+  "page_count": 1,
+  "prediction": "D 1889 \"Edison, T.A. - Personal\" La Nature Daily News 10 Septembre London No 361 Le Journal [BY SPECIAL WIRE.] [FROM OUR OWN CORRESPONDENT.] Une lettre autographe de M. Edison. — L'illustre inventeur américain nous a fait l'honneur de nous écrire une lettre autographe dans laquelle il nous accuse réception de deux volumes que nous lui avions envoyés avec quelques exemplaires de La Nature contenant notre notice sur le Phonographe. Nous avons fait reprographier cette lettre, en la réduisant légèrement par les procédés de la phototypie, pensant qu'elle intéresserait nos lecteurs en général et les amateurs de graphologie en particulier : PARIS, FRIDAY NIGHT. September is gradually going out in splendid sunshine, and people seem more determined than ever to make the most of the opportunity afforded them by the fine weather, and to throw to the Exhibition in hundreds of thousands. The rush to the Champ de Mars is, in fact, just now as and the Exhibition restaurateurs are put on their mettle to supply their hungry guests with food and drink. The most hard-worked people on the Champ de Mars are perhaps the police inspectors, and they are looking forward to more onerous duties than ever now that the close of the Exhibition is at hand. These officials have had to control and keep in order what is really a city with a daily average population of 100,000 inhabitants of diverse nationalities, and it must be conceded that they have done their duty well. Mr. Edison who sails to-morrow from Havre for New York, has been created a Commander of the Legion of Honour. He has at the same time received from M. Spuller a letter, in which the Minister for Foreign Affairs says that in conferring this distinction upon him the Government desired to express its appreciation of the very exceptional services which he had rendered to science. HÔTEL DU RHIN Aug 30 1889 4 Pl. VENDOÊME Théodore Tissandier Many thanks for the two books and the Copies of La Nature. I hope you will come to our exhibition in 1892. Being a practical Aerial Ship with you - I am sure it can be done, but everyone seems to be on the wrong track. Yours Thos. Edison Le Figaro \"Le Figaro a dit qu'Edison a quitté Paris hier et qu'il a tenu à marquer son passage dans la capitale par une bonne œuvre. Voici la lettre que l'illustre Américain a fait adresser à M. Chautemps, président du conseil municipal : Monsieur le Président, J'ai l'honneur de vous adresser ci-joint la somme de dix mille francs que M. Edison m'a chargé, avant son départ, de vous remettre pour les pauvres de Paris. Ce n'est à vos yeux qu'un faible témoignage de reconnaissance envers tous ceux qui ont contribué à faire de son séjour à Paris l'époque de sa vie qu'il aimera toujours le mieux à se rappeler et qui a reçu sa consécration la plus hauteuse par le donar que la municipalité a bien voulu lui offrir. Permettez, monsieur le Président, que la Compagnie que je représente se joigne à M. Edison pour vous exprimer ses plus sincères remerciements, et veuilles recevoir l'expression de ma considération distinguée et de mon entier dévouement. Louis RAY, Ad. délégué de la Cie Gie Edison. M. Chautemps a fait aussitôt transmettre les dix mille francs à M. Peyron, directeur de l'Assistance publique. Nous donnons la traduction de l'autographe ci-dessus pour ceux de nos lecteurs qui ne savent pas l'anglais : « Mon cher Tissandier : tous mes remerciements pour les deux livres et pour les exemplaires de La Nature. J'espère que vous viendrez à notre Exposition de 1892. Apportez avec vous un navire aérien pratique. Je suis sûr que cela peut être fait, mais tout le monde parait à ce sujet faire fausse route. Tout à vous : THOS. A. EDISON. » « Nous remercions M. Edison de son aimable épître, et nous ferons tout notre possible pour aller le voir à New-York en 1892. Le grand inventeur, en indiquant que les aéronautes font fausse route, croit assurément qu'il faudrait expérimenter des appareils d'aviation et des aéroplanes. Il a certainement raison en théorie, mais nous pensons que les ressources de la science actuelle ne permettent pas encore de faire pratiquement de l'aviation, tandis qu'il n'est pas impossible, dès aujourd'hui, de donner aux aérostats allongés à hélice une vitesse propre suffisante pour remonter des courants aériens d'intensité moyenne. Que le génie d'Edison nous apporte un moteur Waring, très léger, et nous irons, dans le courant de l'année prochaine, à New-York en ballon dirigeable, lors de l'Exposition américaine de 1892. G. T. »",
+  "ground_truth": "Aug 30 1889 Friend Tissandier Many thanks for the two books and the Copies of La Nature. I hope you will come to our exhibition in 1892. Bring a practical Aerial Ship with you- I am sure it can be done, but everyone seems to be on the wrong track. Yours Thos A Edison",
+  "metrics": {
+    "cer": 15.7491,
+    "wer": 13.2037
+  },
+  "usage": {
+    "cost": 0.004724,
+    "prompt_tokens": 1133,
+    "completion_tokens": 4010
+  },
+  "runtime_seconds": 69.61,
+  "run_date": "2026-06-25T12:09:32.202829",
+  "prompt_version": "v2_edison_context"
+}

@@ -1,0 +1,28 @@
+{
+  "document_id": "fp0512",
+  "method": "mistral-small-3.2",
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "doc_type": "Letter",
+  "book_type": "Scrapbook/Clippings",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note",
+    "long_document"
+  ],
+  "page_count": 1,
+  "prediction": "Le Naturel 14 Septembre 1889 1889 \"Edison, T.A. - Personal\" Daily Chroni cle London [BY SPECIAL WIRE] [FROM OUR OWN CORRESPONDENT.] PARIS, Friday, Sept. 13. September is gradually going out in splendid sunshine, and people seem more determined than ever to make the most of the opportunity afforded them by the fine weather, and to throng to the Champ de Mars, in fact, just as now generally as it was in the early days of the Exhibition. The rush to the Champ de Mars is, in fact, quite as great as ever, and the Exhibition restaurants are doing a roaring trade, and the hungry guests with whom the Champ de Mars is now filled are looking forward to more onerous duties than ever now that the close of the Exhibition is at hand. There is no doubt that the Exhibition has had to control and keep in order what is really a city with a daily population of 100,000 inhabitants, and it is a marvel that they have done their duty well. Mr. Edison, who sails to-morrow from Havre for New York, has been created a Commander of the Legion of Honour. He has just received the decoration from M. de Freycinet, the Minister for Foreign Affairs, and the Minister has sent a letter, in which he says that the distinction has been conferred on him in recognition of the very exceptional services which he has rendered to science. Le Figaro Eiffel 13 Septembre Dans la Tour Le Figaro a dit qu'Edison a quitté Paris hier et qu'il a tenu à marquer son passage dans la capitale par une bonne œuvre. Voici la lettre que l'illustre Américain a fait adresser à M. Chautemps, président du conseil municipal: Monsieur le Président, J'ai l'honneur de vous adresser ci-joint la somme de dix mille francs que M. Edison m'a chargé, avant son départ, de vous remettre pour être employée à soulager la misère. Ce n'est à ses yeux qu'un faible témoignage de reconnaissance envers tous ceux qui ont contribué à faire de son séjour à Paris l'époque la plus heureuse de sa vie, et il m'a chargé de vous exprimer ses regrets de ne pouvoir assister à l'inauguration de la plus haute tour que la municipalité a bien voulu lui offrir. Permettez, monsieur le Président, que la Compagnie de M. Edison pour vous exprimer ses plus sincères remerciements, et veuillez recevoir l'expression de mes sentiments distingués et de mon entier dévouement. Louis RAU, Ad. délégué de la Cie Edison. M. Chautemps a fait aussitôt transmettre les dix mille francs à M. Payron, directeur de l'Assistance publique. Une lettre autographe de M. Edison - L'illustre inventeur américain nous a fait l'honneur d'écrire une lettre autographe dans laquelle il nous accorde réception de deux volumes que nous lui avons envoyés avec quelques exemplaires de La Nature contenant notre notice sur la Photographie. Nous avons fait reproduire cette lettre, pensant qu'elle intéresserait nos lecteurs en général et les amateurs de graphologie en particulier: HOTEL DU RHIN 47 Vendôme Aug 30 1889 Mon cher Tissandier, tous mes remerciements pour les deux livres et pour les exemplaires de La Nature. J'espère que vous viendrez à l'Exposition de 1892. Je vous enverrai une carte d'invitation. Je suis sûr que cela vous fera plaisir. Tout à vous: Thos. A. Edison. Nous donnons la traduction de l'autographe ci-dessus pour ceux de nos lecteurs qui ne savent pas l'anglais: Mon cher Tissandier, tous mes remerciements pour les deux livres et pour les exemplaires de La Nature. J'espère que vous viendrez à l'Exposition de 1892. Je vous enverrai une carte d'invitation. Je suis sûr que cela vous fera plaisir. Tout à vous: Thos. A. Edison.",
+  "ground_truth": "Aug 30 1889 Friend Tissandier Many thanks for the two books and the Copies of La Nature. I hope you will come to our exhibition in 1892. Bring a practical Aerial Ship with you- I am sure it can be done, but everyone seems to be on the wrong track. Yours Thos A Edison",
+  "metrics": {
+    "cer": 12.2472,
+    "wer": 10.9444
+  },
+  "usage": {
+    "cost": 0.000283,
+    "prompt_tokens": 1449,
+    "completion_tokens": 872
+  },
+  "runtime_seconds": 0.0,
+  "run_date": "2026-06-25T13:49:02.839251",
+  "prompt_version": "v2_edison_context"
+}

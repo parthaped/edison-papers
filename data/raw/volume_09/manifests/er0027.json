@@ -1,0 +1,135 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAX/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8818AAX], Letter from Thomas Alva Edison to Charles R Brown, Central Literary Press, January 12th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8818AAX], Letter from Thomas Alva Edison to Charles R Brown, Central Literary Press, January 12th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "In reply to your letter of the 10th inst. [D8807AAA], I am so busy getting my laboratory in running that I have little time to sleep. A little later on, I would be glad to have one of your representatives com over a chat with me on the &quot;Possibilities of Electricity.&quot; I have so much work that I have not had time to speculate on the future."
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": [
+                "Central Literary Press",
+                "Brown, Charles R"
+            ]
+        },
+        {
+            "label": "Mentioned",
+            "value": "West Orange Laboratory"
+        },
+        {
+            "label": "Date",
+            "value": "1888-01-12"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": "Newspapers, books, other publications"
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8818-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "122:28"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8818AAX"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8818AAX\">https://edisondigital.rutgers.edu/document/D8818AAX</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "12 January 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm122&#x2F;page&#x2F;n37&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 122</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8818AAX/er0027.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 685,
+        "height": 902
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8818AAX",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/45219",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAX/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAX/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8818AAX/er0027.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 685,
+                        "height": 902
+                    },
+                    "width": 685,
+                    "height": 902,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818AAX/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8818AAX/er0027.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 685,
+                                "height": 902
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8818AAX/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,135 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8835AAI/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8835AAI], Letter from Samuel Insull to Alfred Ord Tate, January 7th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8835AAI], Letter from Samuel Insull to Alfred Ord Tate, January 7th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "&quot;I have your favor of the 6th inst. In which you ask me to send $9020.45 of our paper to Mr. Edison&#039;s order, in part payment of our loan from him.  The last time I saw Mr. Edison, which was about Dec. 1st, I shoped him what we had paid out for his account up to that date.  During the month of Dec. we rendered to him bills amounting to $18,168.95.  We have here in the office to start out Jan. bills amounting to $4045.12, so that adding these 2 amounts together, it will show a total of $22214.17 paid Mr. Edison practically within 30 days.  If I send you the Notes he now asks for it will bring this total up to $31234.62 paid back to him in this short period.  The large and rapid calls that he has made upon us for money simply puts me in the position of being compelled to refuse to assume any further liability, until I have balanced up my books for the year 1887, and am enabled thus to get a clear idea of exactly how we stand.  I am sorry to have to write this letter, but of course my first duty is to meet the liabilities that we have already incurred.  ###  I wrote Mr. Edison about 5 weeks ago that his demands on us began to scare me.  They are now growing so heavy that I must call a hald until I can see him and show him the exact situation.&quot;  Very truly yours, Saml Insull  [Marginalia: &quot;Please show this to Mr. Edison&quot;"
+        },
+        {
+            "label": "Author",
+            "value": "Insull, Samuel"
+        },
+        {
+            "label": "Recipient",
+            "value": "Tate, Alfred Ord"
+        },
+        {
+            "label": "Mentioned",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Date",
+            "value": "1888-01-07"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Finances (TAE and family)",
+                "Financial operations (companies and organizations)"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8835-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "123:440"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8835AAI"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8835AAI\">https://edisondigital.rutgers.edu/document/D8835AAI</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "7 January 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm123&#x2F;page&#x2F;n449&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 123</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8835AAI/es0436.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 690,
+        "height": 920
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8835AAI",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/46559",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8835AAI/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8835AAI/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8835AAI/es0436.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 690,
+                        "height": 920
+                    },
+                    "width": 690,
+                    "height": 920,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8835AAI/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8835AAI/es0436.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 690,
+                                "height": 920
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8835AAI/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

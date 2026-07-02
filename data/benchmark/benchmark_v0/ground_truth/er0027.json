@@ -1,0 +1,36 @@
+{
+  "id": "er0027",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "image_path": "images/er0027.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8818AAX/er0027.jpg",
+  "width": 685,
+  "height": 902,
+  "transcription": "Jan. 12, 88. Dear Mr. Brown:- In reply to your letter of the 10th instant, I would say that at present I am so busy, getting my Laboratory in running order, that I scarcely get time to sleep. A little later on I will be very glad to have one of your representatives come over and have a chat with me as to the “Possibilities of Electricity.” I have so much actual work in front of me just now that I really have not room in my brain to speculate on the possibilities of the future. Yours truly, T.A.E. M.",
+  "metadata": {
+    "doc_id": "D8818AAX",
+    "date": "1888-01-12",
+    "timestamp": "12 January 1888",
+    "author": "Edison, Thomas Alva",
+    "recipient": [
+      "Central Literary Press",
+      "Brown, Charles R"
+    ],
+    "mentioned": "West Orange Laboratory",
+    "subject": [
+      "Newspapers, books, other publications"
+    ],
+    "folder_id": "[D8818-F] Document File Series -- 1888",
+    "microfilm_id": "122:28",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "faded"
+  ]
+}

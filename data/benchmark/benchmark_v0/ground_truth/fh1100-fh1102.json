@@ -1,0 +1,54 @@
+{
+  "id": "LB028810",
+  "pages": [
+    {
+      "page_id": "fh1100",
+      "page": 1,
+      "image_path": "images/fh1100.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/LB028810/fh1100.jpg",
+      "width": 867,
+      "height": 1093
+    },
+    {
+      "page_id": "fh1101",
+      "page": 2,
+      "image_path": "images/fh1101.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/LB028810/fh1101.jpg",
+      "width": 867,
+      "height": 1093
+    },
+    {
+      "page_id": "fh1102",
+      "page": 3,
+      "image_path": "images/fh1102.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/LB028810/fh1102.jpg",
+      "width": 870,
+      "height": 1093
+    }
+  ],
+  "doc_type": "Letter",
+  "book_type": "Letter",
+  "transcription": "March 25/89 My dear Sir: I have received from Mr Dredge samples of the first run which he has made with the Ore Milling Machine erected in London, and the results obtained are very poor. I am aware that he has an excellent Engineer in charge of the plant, but it is quite impossible for any man who has not been specially trained to take hold of the Ore Milling process and operate it successfully. There are a great many details requiring attention-such as a the relation between the magnet and hopper, strength of current &c &c, all of which vary with different ores-and these demand the presence of a person thoroughly familiar with all the results and proofs of my own work. Any other man, no matter what may be his qualifications as an Engineer, is simply working in the dark and encountering all the obstacles which I was obliged to overcome during the Early stages of my Experiments. It is quite impracticable for me to send another man to England at this time. I have sent an Ore Milling installation to Paris, in competent hands, a which will answer every purpose I now have in view, and I have for these reasons written Mr Dredge asking him to take down the Machinery in the yard\nof Messrs Vautin and Newbury and box the parts of the\napparatus belonging to me. I regret that circumstances have obliged me to abandon the arrangement I originally intended carrying out. Thanking you for the interest you have displayed in this matter I am Yours very truly Thomas A Edison",
+  "metadata": {
+    "doc_id": "LB028810",
+    "date": "1889-03-25",
+    "timestamp": "25 March 1889",
+    "author": "Edison, Thomas Alva",
+    "recipient": "Wiley, William Halsted",
+    "mentioned": "Dredge, James",
+    "subject": [
+      "Labor",
+      "Ore milling and separation"
+    ],
+    "folder_id": "[LB028-F] General Letterbook Series",
+    "microfilm_id": "138:1114",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "known_challenges": [
+    "handwriting",
+    "long_document"
+  ],
+  "split": "test"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "eq0449",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "image_path": "images/eq0449.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8805AFQ/eq0449.jpg",
+  "width": 730,
+  "height": 908,
+  "transcription": "Orange, N.J., Aug 21/1888 My dear Mr Edison: I enclose record of Lamp Test for today:- At the Phonograph Works they have the first full line (No 1) of Shafting belted and running and 25 toolmakers at work. They are delayed on the other lines for want of pulleys, hangers and bench legs from the Machine Works. All the other work is going ahead in good shape. The model phonograph will be put together tonight and ready for test tomorrow. (Wednesday) Ott says the men on the 20 phonographs will begin assembling on Friday. It looks as though they won will finish just outside their time limit. I find that the total labor on these 20 machines is going to amount to about $900.-or $45.00 for each instrument. Fully half this time has been spent on tools in addition to which they the workmen are all high priced men- The cost in the Phonograph Works, when we commence there, will be away below these figures- I should say material and Labor will come somewhere in the neighborhood of $15-within a dollar one way or the other. I have received today two phonograms from Gouraud-chiefly gush-the only reference to business as follows under date 11th inst:-“I shall answer your last long cable regarding the number of Phonographs I shall require as soon as I have had the opportunity of talking with Gilliland.” M Edwin M Fox asked me to send you the copy of his letter 18th inst. attached. He has written you under separate cover. Yours faithfully Tate",
+  "metadata": {
+    "doc_id": "D8805AFQ",
+    "date": "1888-08-21",
+    "timestamp": "21 August 1888",
+    "author": "Tate, Alfred Ord",
+    "recipient": "Edison, Thomas Alva",
+    "mentioned": [
+      "Gouraud, George Edward",
+      "Ott, John F"
+    ],
+    "subject": [
+      "Labor",
+      "Manufacturing",
+      "Cylinder phonograph"
+    ],
+    "folder_id": "[D8805-F] Document File Series -- 1888",
+    "microfilm_id": "121:460",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting"
+  ]
+}

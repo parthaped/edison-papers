@@ -1,0 +1,27 @@
+{
+  "document_id": "et0696",
+  "method": "hybrid-paddle-qwen",
+  "model": "PaddleOCR-VL + Qwen3.6-27b",
+  "doc_type": "Telegram",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "crossout",
+    "insertion"
+  ],
+  "page_count": 1,
+  "prediction": "(FROM BOUGARD) Edition Oranges London May 14th 1888 Important Review Hamilton certain sailing if possible. Hamilton could sail any time but holding him for latest & important improvements. had public exhibit here great success will cable you soon when he can go &",
+  "ground_truth": "Edison Orange Important know Hamilton certain sailing if possible Hamilton could sail any time but holding him for latest & important improvements. had public exhibit here great success will cable you soon when he can go",
+  "metrics": {
+    "cer": 0.2136,
+    "wer": 0.3056
+  },
+  "usage": {
+    "cost": 0.008197,
+    "prompt_tokens": 551,
+    "completion_tokens": 3377
+  },
+  "runtime_seconds": 0.0,
+  "run_date": "2026-06-30T14:34:51.160163",
+  "prompt_version": "v2_edison_context"
+}

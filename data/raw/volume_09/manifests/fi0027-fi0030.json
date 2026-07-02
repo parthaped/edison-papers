@@ -1,0 +1,222 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB029076/manifest",
+    "@type": "sc:Manifest",
+    "label": "[LB029076], Letter from Thomas Alva Edison to George Edward Gouraud, April 12th, 1889",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[LB029076], Letter from Thomas Alva Edison to George Edward Gouraud, April 12th, 1889"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "&quot;The proposition which you make in your letter of 26th ult., in regard to the exhibition of the phonograph in Paris has marked a period beyond which I cannot go without expressing to you very fully the impression which you have made upon my mind, and upon the mind of the public at large, by the course you have pursued and are continuing in your business relations with myself.   Had I yielded to my inclinations I would long ago have made this matter the subject of a communication to you, but the hope that you would eventually realize the impropriety of your methods and correct them without interference on my part has caused me to refrain hitherto from discussing the question personally.  This letter is the evidence of my disappointment.  I feel that in justice to myself and my interests I can no longer maintain a passive resistance- for while I have not before commented very freely upon your actions I have said enough to convey to you something more than a suggestion of my real opinion. ###  That my opinion is well founded and my judgment sound is proven very clearly by the results which your policy has brought forth.  From every quarter, directly and indirectly, by letter and personally from travelers returned from Europe, are borne to me expressions of popular opinion as to the way the phonograph is handled in Europe, and all alike condemn a system which takes the instrument out of the realm of commerce to make it an adjunct to an advertising scheme which has but one equal in contemporary history – a reference which my cablegram of 8th instant will make quite clear. ###  From a purely business standpoint, and apart entirely from any personal feeling which I may have, your policy is acceptable of the gravest criticism.  I am perfectly familiar with and appreciative of the beneficial results to be derived from advertising but there is a limit to this as to everything else – a time when it is well to drop the sensational and deal with the practical side of business, and this period you reached and passed long ago, and the public which, for a while, listened respectfully to all that was to be said about the phonograph, is assuming now a very different attitude – an attitude expressive more of amusement as to personal motives than of interest in a practical and scientific novelty.  ### Under cover of existing public interest in the phonograph you have adopted a plan which retards the progress of real business and keeps the instrument before people as a curiosity with which they may make themselves familiar for a slight consideration, and so long as this preliminary system continues to pay, it appears to be your intention to sustain it.  Nothing of the kind was contemplated by me when I consented to your handling the business.  I believed that you would pursue genuine business methods and never dreamed that you would side-track the whole enterprise for the purpose of gaining time to indulge in a series of picayune sideshows which do far more harm to your real interests than can ever be compensated for by the temporary gain which they ensure. ### I do not now refer to any one particular effort which you have made – some of your plans have been excellent, others just the opposite – and it is the latter which result in rendering [unclear] all of your better and higher endeavors and produce a general effect that savors too much of the style of enterprise peculiar to a certain class of phrenologists and ventriloquists.  You have simply let your desire to make quick money run away with your better judgment. ### Your proposition in regard to the Paris Exposition is a step too far.  It cannot be that you are so blind to all sense of propriety as to be unable to see the position in which I would be placed were you to have carried out your intention in this connection, but you were evidently quite prepared to sacrifice me so long as an opportunity was afforded you of making a little money.  Your suggestion is capable of no other explanation, and it is of just much inconsiderable action in your relations with me that I complain. ###I simply wish to say in conclusion that when I gave you permission to use my name in Europe, in connection with the introduction of the phonograph, the permission was bounded by limits of reason and propriety and conveyed no license to take undue or uncalled for liberties with it.  My associates acting in my name must understand that my personality is a factor demanding respect and consideration and that there are no bonds of any nature whatever at strong enough to bind me to a business relationship from which these elements have been eliminated.&quot;  Yours truly, [signed] TAE"
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": "Gouraud, George Edward"
+        },
+        {
+            "label": "Mentioned",
+            "value": "Exhibition. Paris Universal (1889)"
+        },
+        {
+            "label": "Date",
+            "value": "1889-04-12"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Expositions, demonstrations, lectures",
+                "Cylinder phonograph"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[LB029-F] General Letterbook Series"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "139:28"
+        },
+        {
+            "label": "Document ID",
+            "value": "LB029076"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;LB029076\">https://edisondigital.rutgers.edu/document/LB029076</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "12 April 1889"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm139&#x2F;page&#x2F;n37&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 139</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/LB029076/fi0027.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 948,
+        "height": 1093
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/LB029076",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/80756",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB029076/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB029076/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/LB029076/fi0027.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 948,
+                        "height": 1093
+                    },
+                    "width": 948,
+                    "height": 1093,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB029076/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/LB029076/fi0027.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 948,
+                                "height": 1093
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/LB029076/canvas/p1"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB029076/canvas/p2",
+                    "@type": "sc:Canvas",
+                    "label": "2",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/LB029076/fi0028.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 950,
+                        "height": 1093
+                    },
+                    "width": 950,
+                    "height": 1093,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB029076/annotation/p0002-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/LB029076/fi0028.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 950,
+                                "height": 1093
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/LB029076/canvas/p2"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB029076/canvas/p3",
+                    "@type": "sc:Canvas",
+                    "label": "3",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/LB029076/fi0029.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 947,
+                        "height": 1093
+                    },
+                    "width": 947,
+                    "height": 1093,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB029076/annotation/p0003-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/LB029076/fi0029.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 947,
+                                "height": 1093
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/LB029076/canvas/p3"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/LB029076/canvas/p4",
+                    "@type": "sc:Canvas",
+                    "label": "4",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/LB029076/fi0030.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 945,
+                        "height": 1093
+                    },
+                    "width": 945,
+                    "height": 1093,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/LB029076/annotation/p0004-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/LB029076/fi0030.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 945,
+                                "height": 1093
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/LB029076/canvas/p4"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

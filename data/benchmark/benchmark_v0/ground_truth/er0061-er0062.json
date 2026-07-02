@@ -1,0 +1,52 @@
+{
+  "id": "D8818ACE",
+  "pages": [
+    {
+      "page_id": "er0061",
+      "page": 1,
+      "image_path": "images/er0061.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8818ACE/er0061.jpg",
+      "width": 701,
+      "height": 885
+    },
+    {
+      "page_id": "er0062",
+      "page": 2,
+      "image_path": "images/er0062.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8818ACE/er0062.jpg",
+      "width": 695,
+      "height": 895
+    }
+  ],
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "transcription": "Jan. 30, 88. my dear insull:- I am making arrangements with the Lamp Company, Bergmann & Co. and the Light Co. (and I wish to make a similar arrangement with the Machine Works) for a weekly advance to cover the cost of experiments which I shall conduct in the interests of each of the four concerns. These advances will be credited to their respective accounts and every quarter bills will be rendered from this office for such work as has been carried on during the preceeding three months and a balance struck which can be adjusted one way or the other. In order to arrive at a basis for these advances I have made as close an estimate as it is possible to form at the present time, in connection with work now progressing, the Machine Works proportion of which is $350.00 per week, a check for which amount can be sent me on the same day as your own pay roll is met. You will readily see that my object in making this arrangement is to have each of the shops and the Light Co. provide Capitala for their own work, which I am unable to do, and the method of weekly remittances will I apprehend be more satisfactory all around than the payment of largerb sums at longer intervals. Yours very truly, T.A.E.",
+  "metadata": {
+    "doc_id": "D8818ACE",
+    "date": "1888-01-30",
+    "timestamp": "30 January 1888",
+    "author": "Edison, Thomas Alva",
+    "recipient": [
+      "Edison Machine Works",
+      "Insull, Samuel"
+    ],
+    "mentioned": [
+      "Edison Lamp Co",
+      "Bergmann &amp; Co"
+    ],
+    "subject": [
+      "Financial operations (companies and organizations)",
+      "Research and development"
+    ],
+    "folder_id": "[D8818-F] Document File Series -- 1888",
+    "microfilm_id": "122:62",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "known_challenges": [
+    "typed",
+    "marginal_note"
+  ],
+  "split": "test"
+}

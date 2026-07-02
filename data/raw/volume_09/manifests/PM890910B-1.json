@@ -1,0 +1,112 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/PM890910B/manifest",
+    "@type": "sc:Manifest",
+    "label": "[PM890910B], Thomas Alva Edison to Alexandre Gustave Eiffel,  September 10th, 1889",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[PM890910B], Thomas Alva Edison to Alexandre Gustave Eiffel,  September 10th, 1889"
+        },
+        {
+            "label": "Bibliographic Citation",
+            "value": "<p><em>Le Figaro</em>, 11 Sept. 1889, 1 (col. 4).</p>"
+        },
+        {
+            "label": "Transcription",
+            "value": "<p>Top Eiffel-Tower [Paris,] September 10&mdash;1889<br />\nTo M. Eiffel1 the engineer, the brave builder of so gigantic&nbsp;original specimen of modern engineering from one who has<br />\nthe greatest respect and admiration for all engineers including&nbsp;the great engineer the Bon Dieu.</p>\n\n<p>Thomas A. Edison</p>"
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": "Eiffel, Alexandre Gustave"
+        },
+        {
+            "label": "Mentioned",
+            "value": "Le Figaro"
+        },
+        {
+            "label": "Date",
+            "value": "1889-09-10"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Folder ID",
+            "value": "[PA2-F] Published Works and Other Writings"
+        },
+        {
+            "label": "Document ID",
+            "value": "PM890910B"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;PM890910B\">https://edisondigital.rutgers.edu/document/PM890910B</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Public Domain"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "10 September 1889"
+        }
+    ],
+    "description": "Le Figaro, 11 Sept. 1889, 1 (col. 4).",
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/PM890910B",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/496335",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/PM890910B/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/PM890910B/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": null,
+                    "width": 325,
+                    "height": 604,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/PM890910B/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/PM890910B/PM890910B-1.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 325,
+                                "height": 604
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/PM890910B/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

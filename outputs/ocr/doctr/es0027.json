@@ -1,0 +1,22 @@
+{
+  "document_id": "es0027",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note"
+  ],
+  "page_count": 1,
+  "prediction": "Mnome Edison Blectric dight Qo. GENERAL SUPERINTENDENTS OFFICE, Hoom 03. DEPARTMENT OF ENGINEERING, frecitive Officco, AND AULA CENTRAL STATION CONSTRUOTION. 16 and 18 Broad Street, EDWD. H, JOHNSON, Prest. F,S. HASTINGS, Sec'y and Trene. AIAKT J. H, VAIL, Gen'l Supt. J. H. MOCLEMI ENT, Comptir. qulloik May 12th. 1888 T. A. Edison, Esq. Orange, N. J. Arullene Dear Sir : - Semy 3 Referring to the letter sent you some weeks ago rega rding the use of motor dynamos for long distance lighting, I would state, that we have asked the Machine Works for prices on these dynamos, and they replied stating that you have advised them not to make any prices, as you have a new device which is expected to be super- ior to motor dynamos. Anything of this nature will be very wel come in our bus- iness at this time. We are now putting up a station in Newport, R. I. and have demand for a large number of lights in the numer ous summer residences which are located from one to three miles from the sta- tion. These residences are widely sca ttered. Will you kindly advise me how soon this new appara tus will be ready, whether you have at the laboratory a model which I can Bee in operation if I come over, also whether the apparatus can be worked in multiple arc on the three-wire system the same as the motor dynamos could be worked. S",
+  "ground_truth": "Dear Sir:- Referring to the letter sent you some weeks ago regarding\nthe use of motor dynamos for long distance lighting, I would state, that we have asked the Machine Works for prices on these dynamos, and they replied stating that you have advised them not to make any prices, as you have a new device which is expected to be superior to motor dynamos. Anything of this nature will be very welcome in our business at this time. We are now putting up a station in Newport, R.I. and have demand for a large number of lights in the numerous summer residences which are located from one to three miles from the station. These residences are widely scattered. Will you kindly advise me how soon this new apparatus will be ready, whether you have at the laboratory a model which I can see in operation if I come over, also whether the apparatus can be worked in multiple arc on the three-wire system the same as the motor dynamos could be worked.? There are several other places besides Newport where this could be applied promptly if we can get it out this season. Yours truly. J. H. Vail Gen’l Supt.<Will have it Soon E>",
+  "metrics": {
+    "cer": 0.4991,
+    "wer": 0.5561
+  },
+  "runtime_seconds": 3.81,
+  "run_date": "2026-06-24T15:20:47.035675",
+  "prompt_version": null
+}

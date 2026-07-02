@@ -1,0 +1,89 @@
+{
+  "id": "D8805AAJ2",
+  "pages": [
+    {
+      "page_id": "eq0187",
+      "page": 1,
+      "image_path": "images/eq0187.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0187.jpg",
+      "width": 725,
+      "height": 946
+    },
+    {
+      "page_id": "eq0188",
+      "page": 2,
+      "image_path": "images/eq0188.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0188.jpg",
+      "width": 731,
+      "height": 926
+    },
+    {
+      "page_id": "eq0189",
+      "page": 3,
+      "image_path": "images/eq0189.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0189.jpg",
+      "width": 733,
+      "height": 931
+    },
+    {
+      "page_id": "eq0190",
+      "page": 4,
+      "image_path": "images/eq0190.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0190.jpg",
+      "width": 725,
+      "height": 933
+    },
+    {
+      "page_id": "eq0191",
+      "page": 5,
+      "image_path": "images/eq0191.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0191.jpg",
+      "width": 741,
+      "height": 928
+    },
+    {
+      "page_id": "eq0192",
+      "page": 6,
+      "image_path": "images/eq0192.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0192.jpg",
+      "width": 723,
+      "height": 926
+    },
+    {
+      "page_id": "eq0193",
+      "page": 7,
+      "image_path": "images/eq0193.jpg",
+      "image_url": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0193.jpg",
+      "width": 722,
+      "height": 933
+    }
+  ],
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "transcription": "Orange, N.J., 1a Kennelly- Sir Frederick Bramwell desires to deliver a lecture before the Royal Institution on some of my inventions- He desires descriptions, and such apparatus as I can furnish him Mr Hamilton will leave for England in about 3 weeks with phonograph to learn my agent there- Mr H can be shewn here before he goes how to work the apparatus The following I want got ready with descriptions- Motograph Mirror Galvanometer now makingb Test this for maximum sensibility & give its good and bad points- See that Mr Ott has the old hand screw press set up an couple dozen chalk cylinders made. a Lampstand and scale should be sent with it- The spot of Light should be clearly defined to show Audience This apparatus is to be run by one of The new motors now making-9c <Mr Ott> Motograph Relay now making- get greatest resistance it works through with one Daniel- A Sounder goes with this also Key and one of the new motors drive it- <Mr Ott> Put up that Magnetic Bridge and if you find it gives acurate results, we will send that- <Mr Ott> The Motograph Telephone now making arranged to talk very loud & provided with a good Edison transmitter. Talking should be heard 500 feet away otherwise we will not send it- <Mr Ott> Volt Indicator zero method now in use in Engine room & made by the Lamp factory12c <Mr Edison> The phonoplex system consisting of 3 stations with phonoplex & morse at each station. We have these instruments already set up- Hamilton understands this sytem-have him explain it to you- Tate will give you printed matter relating to it also data as to number of Railroads using in it in this country- <Mr Tate> Railroad Induction system-13c get apparatus for this. it consists of a regular telephone at both ends for receiving two induction coils with vibrating diaphragms in front of them and a key to control the vibrations <Mr Edison> Two paralell wires are put up a few feet from Each other. Hamilton also understands this sytem- Gilliland can get you all the printed matter relating to this system. <Mr Gilliland> New municipal Lamp with central wire14-get ½ dozen from Lamp factory= Get ½ dozen new 15 per hp lamps tested for spots iee put down at dull red to see if there is any spots- New 200 Volt candle power lamps ½ dozen we are making a few for test here- <Mr Edison> Continuousb Current transformer, one of the new motors driving a commutator, with a dozen Inductionb Coils in circle like a gramme ring & commutated. Speak to me about this so I can get John Ott to design it- <Mr Ott> Get through Batchelor who will obtain from Machine Works the data about new rotating Continuous Current transformer tested at Machine Worksc <Mr Batchelor> New system of working tram car Railroads by using continuous currentf transformers with 2000 Volts all arranged in multiple arc and reducing the tension down to 15 volts & connecting this direct to traffic rails at intervals. I will Explain this to you- <Mr Edison> Small models (working) of the pyromagnetic Generator and also the pyromagnetic motor, to illustrate the principle- See me about this Ott will have to design them. <Mr Ott> Better set up that long magnet 100 feet long I think & see if what I stated is correct we can probably work this in- <Mr Ott> Edison",
+  "metadata": {
+    "doc_id": "D8805AAJ2",
+    "date": "1888-01-00",
+    "timestamp": "1 January 1888",
+    "author": "Edison, Thomas Alva",
+    "recipient": "Kennelly, Arthur Edwin",
+    "mentioned": [
+      "Hamilton, Hugh De Coursey",
+      "Bramwell, Frederick Joseph"
+    ],
+    "subject": [
+      "Expositions, demonstrations, lectures",
+      "Phonoplex and railroad telegraphy",
+      "Electromotograph"
+    ],
+    "folder_id": "[D8805-F] Document File Series -- 1888",
+    "microfilm_id": "121:198",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "known_challenges": [
+    "handwriting"
+  ],
+  "split": "test"
+}

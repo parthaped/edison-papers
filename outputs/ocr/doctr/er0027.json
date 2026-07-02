@@ -1,0 +1,22 @@
+{
+  "document_id": "er0027",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "faded"
+  ],
+  "page_count": 1,
+  "prediction": "n Tnn. , 36. Dear Hr. Brov:- In roply to you' lottor of the 10th instant, I vould say that at prosont I am so busy, sottins my Jaboratory in mming order, tiat I scercely ot timo to sloer. A littlo lator on I wil1 to very ed to heve one of your ropresontasives cona ovor artrave n clut with no as to tho \"Ponsihilitios of an locuricit..\" I TuNo so nnicl nem1el TOE in Dront 01 mo just now tet I zoally lievo not room in my brain to spooulate on the possibilitics of the fituro. Yours taiy, 27 . Chas, R. Bromn, Kaq., The Contral Titorary Pross, How York City.",
+  "ground_truth": "Jan. 12, 88. Dear Mr. Brown:- In reply to your letter of the 10th instant, I would say that at present I am so busy, getting my Laboratory in running order, that I scarcely get time to sleep. A little later on I will be very glad to have one of your representatives come over and have a chat with me as to the “Possibilities of Electricity.” I have so much actual work in front of me just now that I really have not room in my brain to speculate on the possibilities of the future. Yours truly, T.A.E. M.",
+  "metrics": {
+    "cer": 0.3333,
+    "wer": 0.64
+  },
+  "runtime_seconds": 2.19,
+  "run_date": "2026-06-24T15:20:38.396809",
+  "prompt_version": null
+}

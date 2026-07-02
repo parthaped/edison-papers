@@ -1,0 +1,21 @@
+{
+  "document_id": "LB028810",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Letter",
+  "book_type": "Letter",
+  "known_challenges": [
+    "handwriting",
+    "long_document"
+  ],
+  "page_count": 3,
+  "prediction": "810 oharalss/rg CIA COslee a \"isaeter Glaee - chuvtort chynenediv Ravereecises pou chs Oredpe danphs flle Fire whichhe has sinahewit slun the oweh.ting-peaashinoresh) sin boudow, O RAD cheptesuets abtariele Crree ee Jaees RA - A thashhas awereltent 2 ere - à  OnaRgP heat - ii gail K a theplant, a .  impecciale 1h  RM hasnet de - traine totaNe helo ofike L anallan procesd anio peratatiucwe Kere are a great/many detals attintion suehao Kequuining 811 Araz RO taurulation à cemeguel anokerpa See brnnt Leve, a writh dffrntoh demana the haeenee e famitiavwitk L - teenralta and fuaofo ery pwaword ang Cthevma -  materwhe ReRis  - b à Ao dimplag ana LAR 45 whied LAA  duuring fie  éxpereme 4 PVVA detosle foorme tdna RR PPeV A atmiotime. PRase englaves Jentan : Peeohilling bstallation Lo Gario, ineoupolent ands 812 CRnP hande whiohevil Inowhawta Seus ar muodrat for bhese a WreNEn mibudar acdlang kan lade dewate Machinenr sn  Yars ( Varitin AABS ofuoturgaua bm farts parto pds ape CRAPRE elonging tome Irogee tefatereerreesnestane have aAe abendont ineadel arranger elg Carryeng peit. Raudirg untreat yuur na  22 Lan thao maten Au Maursheny reu emsalsin",
+  "ground_truth": "March 25/89 My dear Sir: I have received from Mr Dredge samples of the first run which he has made with the Ore Milling Machine erected in London, and the results obtained are very poor. I am aware that he has an excellent Engineer in charge of the plant, but it is quite impossible for any man who has not been specially trained to take hold of the Ore Milling process and operate it successfully. There are a great many details requiring attention-such as a the relation between the magnet and hopper, strength of current &c &c, all of which vary with different ores-and these demand the presence of a person thoroughly familiar with all the results and proofs of my own work. Any other man, no matter what may be his qualifications as an Engineer, is simply working in the dark and encountering all the obstacles which I was obliged to overcome during the Early stages of my Experiments. It is quite impracticable for me to send another man to England at this time. I have sent an Ore Milling installation to Paris, in competent hands, a which will answer every purpose I now have in view, and I have for these reasons written Mr Dredge asking him to take down the Machinery in the yard\nof Messrs Vautin and Newbury and box the parts of the\napparatus belonging to me. I regret that circumstances have obliged me to abandon the arrangement I originally intended carrying out. Thanking you for the interest you have displayed in this matter I am Yours very truly Thomas A Edison",
+  "metrics": {
+    "cer": 0.6126,
+    "wer": 0.9663
+  },
+  "runtime_seconds": 4.82,
+  "run_date": "2026-06-24T15:22:00.741430",
+  "prompt_version": null
+}

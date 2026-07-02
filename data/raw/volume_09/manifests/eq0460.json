@@ -1,0 +1,131 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFX/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8805AFX], Letter from Edward Hibberd Johnson to Thomas Alva Edison, August 30th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8805AFX], Letter from Edward Hibberd Johnson to Thomas Alva Edison, August 30th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "&quot;You are worth some 2 or $3 [illeg] more or less.  I am on the brink of financial ruin- ### At this stage you accept without question every story you hear then charge me with stultifying a record of 18 years by &#039;going back on you&#039; and then in retaliation you turn and knife me without the slightest apparent hesitation.  Do you not think I have earned the right to be heard before I am condemned to total irrevocable ruin.&quot; PS: &quot;I wrote you for an apptmt-you don&#039;t reply-&quot;"
+        },
+        {
+            "label": "Author",
+            "value": "Johnson, Edward Hibberd"
+        },
+        {
+            "label": "Recipient",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Date",
+            "value": "1888-08-30"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Finances (TAE and family)",
+                "Stocks, bonds, and investments"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8805-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "121:471"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8805AFX"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8805AFX\">https://edisondigital.rutgers.edu/document/D8805AFX</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "30 August 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm121&#x2F;page&#x2F;n481&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 121</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AFX/eq0460.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 704,
+        "height": 887
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8805AFX",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/44693",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFX/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFX/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AFX/eq0460.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 704,
+                        "height": 887
+                    },
+                    "width": 704,
+                    "height": 887,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AFX/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AFX/eq0460.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 704,
+                                "height": 887
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AFX/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

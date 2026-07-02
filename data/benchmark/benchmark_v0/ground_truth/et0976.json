@@ -1,0 +1,37 @@
+{
+  "id": "et0976",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "image_path": "images/et0976.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8855AAE3/et0976.jpg",
+  "width": 923,
+  "height": 720,
+  "transcription": "Orange, N.J., Febr. 4 1888a Dear Sir Several gentlemen working in this laboratory expressed to me the wish, to have lectures here in the Elements of chemistry. I am ready to keep a course of lectures on the above named matter and should like to get allowed to use the lecture room for this purpose. I should like to be able in the next lecture of Mr. Kennelly to talk to the said gentlemen about the time of this lecturer. If you will be kind enough, dear Sir, to allow me this you will very much oblige Yours respectfully Dr. J. Braun <All right If you lecture illustrate it with Experiments otherwise these Lectures are no use>",
+  "metadata": {
+    "doc_id": "D8855AAE3",
+    "date": "1888-02-04",
+    "timestamp": "4 February 1888",
+    "author": "Braun, Johannes",
+    "recipient": "Edison, Thomas Alva",
+    "mentioned": [
+      "West Orange Laboratory",
+      "Kennelly, Arthur Edwin"
+    ],
+    "subject": [
+      "Expositions, demonstrations, lectures"
+    ],
+    "folder_id": "[D8855-F] Document File Series -- 1888",
+    "microfilm_id": "124:985",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "marginal_note",
+    "crossout",
+    "insertion"
+  ]
+}

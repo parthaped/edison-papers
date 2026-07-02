@@ -1,0 +1,27 @@
+{
+  "document_id": "et0696",
+  "method": "hybrid",
+  "model": "docTR + Qwen3.6-27b",
+  "doc_type": "Telegram",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "crossout",
+    "insertion"
+  ],
+  "page_count": 1,
+  "prediction": "Edison (FROM GOURAUD) London May 14th 1888 Oranges Important News Hamilton certain sailing & possible. Hamilton could sail any time but holding him for latest & important improvements. had public exhibit here great success will cable you soon when he can go &",
+  "ground_truth": "Edison Orange Important know Hamilton certain sailing if possible Hamilton could sail any time but holding him for latest & important improvements. had public exhibit here great success will cable you soon when he can go",
+  "metrics": {
+    "cer": 0.2045,
+    "wer": 0.3056
+  },
+  "usage": {
+    "cost": 0.003679,
+    "prompt_tokens": 645,
+    "completion_tokens": 1102
+  },
+  "runtime_seconds": 20.75,
+  "run_date": "2026-06-25T13:14:04.972033",
+  "prompt_version": "v2_edison_context"
+}

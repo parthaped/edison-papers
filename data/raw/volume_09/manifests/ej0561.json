@@ -1,0 +1,134 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABM1/manifest",
+    "@type": "sc:Manifest",
+    "label": "[PT032ABM1], Technical Note, Thomas Alva Edison, October 1st, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[PT032ABM1], Technical Note, Thomas Alva Edison, October 1st, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "Draft patent app.  &quot;Improvements in Iron concentrating.  The object of this invention is to seperate non magnetic iron ores from their gangue so the concentrate will be sufficiently rich in iron for furnace use.  ##  The invention consists in first pulverizing the nonmagnetic Hemitite or specula iron ores to ten mesh or thereabout, bringing the same to a red heat.  On cooling the partticles will be magnetic and are then run through the magnetic seperating machine described in patent ______ and in applications now pending.  The trajectory of the falling magnetic particles being altered fall one side of a dividing board while the non magnetic particles fall on the other side.  ###  Claim process 1st crushing  2nd heating to make it magnetic 3rd seperating by our seperator or any other magnetic seperator.  Edison&quot; Dyer &amp; S P.S. All ore milling patents are to be taken out in Canada for long period-- This also Edison [Recd Oct 2, 88 H. W. Seely]"
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Dyer and Seely",
+                "Seely, Henry W"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1888-10-01"
+        },
+        {
+            "label": "Type",
+            "value": "Technical Note"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Patent application",
+                "Ore milling and separation"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[PT032ABM-F] Patent Series -- Patent Application Files"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "114:563"
+        },
+        {
+            "label": "Document ID",
+            "value": "PT032ABM1"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;PT032ABM1\">https://edisondigital.rutgers.edu/document/PT032ABM1</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "1 October 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm114&#x2F;page&#x2F;n572&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 114</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/PT032ABM1/ej0561.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 777,
+        "height": 992
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/PT032ABM1",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/119393",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABM1/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABM1/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/PT032ABM1/ej0561.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 777,
+                        "height": 992
+                    },
+                    "width": 777,
+                    "height": 992,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/PT032ABM1/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/PT032ABM1/ej0561.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 777,
+                                "height": 992
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/PT032ABM1/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

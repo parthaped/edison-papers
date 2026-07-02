@@ -1,0 +1,28 @@
+{
+  "document_id": "D8818AAJ",
+  "method": "paddleocr-vl",
+  "model": "PaddleOCR-VL-1.6 (0.9B)",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "typed",
+    "faded",
+    "insertion",
+    "long_document"
+  ],
+  "page_count": 2,
+  "prediction": "My Dear Insull: I have seen your letter to me. He did not completely express what I wanted to convey. I kind that these Japanese gentlemen have come over from Japan for the purpose of buying a Central station outside it either in New York or England, or buying such things as they can't buy in England here, and engineer, boilers in England. Those men propose to put up their own central station. They pay cash for all the goods I.0, 0, 0, New York. They have been around and obtained estimates from all the competing Longendies. They are very much prejudiced in favor of our system. They don't want any system but one, but are not by an estimate from Mr. Franz when it is obviously high-en onestimate that will noctur or laser, kill all our Japanese business. I never understood that Mr. Franz was to buy goods of us at our shop price and then add such a tremendous percentage. I supposed that we gave him the goods at shop prices that he would put his prices down to a decent profit. You can only see that those Japanese gentlemen, who leave for England soon, will be able to buy London-Nipkin and other English machines, quite as good as ours, for very near the price that we charge Mr. Franz; that they are not going to pay $1,500 for a machine that we sell for $600. Neither are they going to pay $5 cents for lamps to Mr. Franz when they will be able to purchase all the lamps they require in London, Berlin and Paris for very much less money; neither will they buy Beobock boilers or engines from Mr. Franz as they have already got prices here from the manufacturers. I think Mr. Franz is making a great mistake. My idea of this business is that when parties like these smart Japanese come here to buy machinery and pay cash for it in New York, where there is no risk whatever for Mr. Brazar, that if Mr. Brazar makes 20% clear profit, it should be very satisfactory to him, and we certainly should take pains to restrict him to a moderate profit for the sake of our future business. I recognize the fact that where Mr. Frazier takes a contract to put up a Central Station, with all the risks of shipment, that it is a different basis and that he must charge a large margin. but I am speaking now about people who come here to buy and pay cash for machinery. Without some arrangement like this is made they will not, although they want to very much, buy our machinery. They already have our price list, got from some Central Station. Please give me your ideas on the subject. You're a truly,",
+  "ground_truth": "Jan. 5, 88. My Dear Insull:- I have seen your letter to Tate. He did not not exactly express what I wanted to convey. I find that these Japanese gentlemen have come over from Japan for the purpose of buying a Central Station outfit either in New York or England, or buying such things as they can’t buy in England here, and engines, boilers &c. in England. These men propose to put up their own Central Station. They pay cash for all the goods F.O.B. New York. They have been around and obtained estimates from all the competing Companies. They are very much prejudiced in favor of our system. They don’t want any system but ours, but are met by an estimate from Mr. Frazar which is abnormally high-an estimate that will, sooner or later, kill all our Japanese business. I never understood that Mr. Frazar was to buy goods of us at our shop prices and then add such a tremendous percentage. I supposed that ifa we gave him the goods at shop prices that he would put his prices down to a decent profit. You can easily see that these Japanese gentlemen, who leave for England soon, will be able to buy Edison-Hopkinson and other English machines, quite as good as ours, for very near the price that we charge Mr. Frazar; that they are not going to pay $1,500 for a machine that we sell for $800. Neither are they going to pay 85 cents for lamps to Mr. Frazar, when they will be able to purchase all the lamps they require in London, Berlin and Paris for very much less money; neither will they buy Babcock boilers or engines from Mr. Frazar as they have already got prices here from the manufacturers. I think Mr. Frazar is making a great mistake. My idea of this business is that when parties like these smart Japanese come here to buy machinery and pay cash for it in New York, where there is no risk whatever for Mr. Frazar, that if Mr. Frazar makes 20% clear profit, it should be very satisfactory to him, and we certainly should take pains to restrict him to a moderate profit for the sake of our future business. I recognize the fact that where Mr. Frazar takes a contract to put up a Central Station, with all the risks of shipment, that it is a different basis and that he must charge a large margin, but I am speaking now about people who come here to buy and pay cash for machinery. Without some arrangement like this is made they will not, although they want to very much, buy our machinery. They already have our price list, got from some Central Station. Please give me your ideas on the subject. Yours truly, T.A.E.",
+  "metrics": {
+    "cer": 0.097,
+    "wer": 0.1191
+  },
+  "usage": {
+    "cost": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  "runtime_seconds": 0.02,
+  "run_date": "2026-06-26T12:34:54.198871",
+  "prompt_version": null
+}

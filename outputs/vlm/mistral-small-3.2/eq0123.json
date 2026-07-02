@@ -1,0 +1,28 @@
+{
+  "document_id": "eq0123",
+  "method": "mistral-small-3.2",
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note",
+    "faded"
+  ],
+  "page_count": 1,
+  "prediction": "A. B. DICK COMPANY, The Edison Mimeograph, 152 & 154 LAKE STREET, CHICAGO. May 3, 1888. Mr. Thomas A. Edison, Orange, N. J. Dear Sir: I am in search of a very thin, transparent, elastic varnish or solution for coating our type-writer stencil paper which will make it impervious to ink, and to be spread over the stencil sheet after we have paraffinized the fibrous paper with a very thin coating. I have tried collodion, but with poor success as it does not adhere to the wax sufficiently well to make satisfactory work. You spoke to me, when last in your laboratory, of a thin coating which could be used for this purpose or rather which could be used without the paraffin, and I thought perhaps it would be just what we are looking for to use in connection with the paraffin to make the sheets absolutely impervious to ink. If you can help us on this it will be appreciated. Yours very truly, [Signature] Dick. [Marginal note] Boil linseed oil down to consistency of molasses takes a day. Coat wax or then immerse or flow over it. Chloride of Sulphur. Experiment on glass, place tell you get film of proper thickness & evenness flexibility. Edison. The action of the Sulphur in the oil is almost invisible when thin.",
+  "ground_truth": "Chicago. May 5 1888. Dear Sir:-I am in search of a very thin, transparent, elastic Varnish or substance for coating our Type-writer stencil paper which will make it impervious to ink, and to be spread over the stencil sheet after we have paraffined the fiberous paper with a very thin coating. I have tried Collodion but with poor success as it does not adhere to the wax sufficiently well to make satisfactory work. You spoke to me, when last in your Laboratory, of a thin coating which could be used for this purpose or rather which could be used without the paraffine, and I thought perhaps it would be just what we are looking for to use in connection with the paraffine to make the sheets absolutely impervious to ink. If you can help us on this it will be appreciated. Yours very truly, A. B. Dick Compy <Dick Boil Linseed oil down to consistency of molasses takes a day- Coat wax & then expose to fumes or flow over it, Chloride of Sulphur- Experiment on glass plate till you get film of proper thinness evenness & flexibility- The action of the Sulphur on the oil is almost instantaneous when thin- E>",
+  "metrics": {
+    "cer": 0.1686,
+    "wer": 0.2525
+  },
+  "usage": {
+    "cost": 0.000162,
+    "prompt_tokens": 1351,
+    "completion_tokens": 304
+  },
+  "runtime_seconds": 0.01,
+  "run_date": "2026-06-25T13:44:38.409344",
+  "prompt_version": "v2_edison_context"
+}

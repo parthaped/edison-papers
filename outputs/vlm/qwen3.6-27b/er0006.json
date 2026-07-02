@@ -1,0 +1,26 @@
+{
+  "document_id": "er0006",
+  "method": "qwen3.6-27b",
+  "model": "qwen/qwen3.6-27b",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed"
+  ],
+  "page_count": 1,
+  "prediction": "Jan. 3, 1888 Mr. W. J. Waldenberg, Broadway, near Franklin St., N. Y. City. Dear Sir :- On Christmas Day in searching through various packages in my house for Christmas presents, I came across a package from yourself containing the beautiful samples which you so kindly sent me, and which had been mislaid by one of my ser- vants. I regret exceedingly that this should have occurred and beg the acceptance of my thanks now for the curiosities, which, I assure you, I prize very highly. Mr. English tells me that you have the nearest thing to the eyeballs of a U. S. Senator, namely, the eyeballs of a mummy. The first time I am in New York I shall do myself the pleasure of calling upon you, when I trust you will be able to show me them; I am quite anxious to see them. Yours truly, T. A. E.",
+  "ground_truth": "Jan. 3, 1888 Dear Sir:- On Christmas Day in searching through various packages in my house for Christmas presents, I came across a package from yourself containing the beautiful samples which you so kindly sent me, and which had been mislaid by one of my servants. I regret exceedingly that this should have occurred and beg the acceptance of my thanks now for the curiosities, which, I assure you, I prize very highly. Mr. English tells me that you have the nearest thing to the eyeballs of a U.S. Kaldenberg Senator, namely, the eyeballs of a mummy. The first time I am in New York I shall do myself the pleasure of calling upon you, when I trust you will be able to show me these; I am quite anxious to see them. Yours truly, T.A.E.",
+  "metrics": {
+    "cer": 0.1116,
+    "wer": 0.1544
+  },
+  "usage": {
+    "cost": 0.004419,
+    "prompt_tokens": 891,
+    "completion_tokens": 1734
+  },
+  "runtime_seconds": 37.97,
+  "run_date": "2026-06-25T09:50:08.288777",
+  "prompt_version": "v2_edison_context"
+}

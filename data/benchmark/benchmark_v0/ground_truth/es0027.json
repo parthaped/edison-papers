@@ -1,0 +1,34 @@
+{
+  "id": "es0027",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "image_path": "images/es0027.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8830AAM/es0027.jpg",
+  "width": 724,
+  "height": 926,
+  "transcription": "Dear Sir:- Referring to the letter sent you some weeks ago regarding\nthe use of motor dynamos for long distance lighting, I would state, that we have asked the Machine Works for prices on these dynamos, and they replied stating that you have advised them not to make any prices, as you have a new device which is expected to be superior to motor dynamos. Anything of this nature will be very welcome in our business at this time. We are now putting up a station in Newport, R.I. and have demand for a large number of lights in the numerous summer residences which are located from one to three miles from the station. These residences are widely scattered. Will you kindly advise me how soon this new apparatus will be ready, whether you have at the laboratory a model which I can see in operation if I come over, also whether the apparatus can be worked in multiple arc on the three-wire system the same as the motor dynamos could be worked.? There are several other places besides Newport where this could be applied promptly if we can get it out this season. Yours truly. J. H. Vail Gen’l Supt.<Will have it Soon E>",
+  "metadata": {
+    "doc_id": "D8830AAM",
+    "date": "1888-05-12",
+    "timestamp": "12 May 1888",
+    "author": "Vail, John H",
+    "recipient": "Edison, Thomas Alva",
+    "mentioned": "Edison Machine Works",
+    "subject": [
+      "Dynamos and generators",
+      "Central stations"
+    ],
+    "folder_id": "[D8830-F] Document File Series -- 1888",
+    "microfilm_id": "123:28",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note"
+  ]
+}

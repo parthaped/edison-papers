@@ -1,0 +1,26 @@
+{
+  "document_id": "er0006",
+  "method": "mistral-small-3.2",
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed"
+  ],
+  "page_count": 1,
+  "prediction": "Jan. 3, 1888 Mr. E. J. Waldenberg, Broadway, near Franklin St., N. Y. City. Dear Sir:— On Christmas Day in searching through various packages in my house for Christmas presents, I came across a package from yourself containing the beautiful samples which you so kindly sent me, and which had been mislaid by one of my servants. I regret exceedingly that this should have occurred and beg the acceptance of my thanks now for the curiosities, which, I assure you, I prize very highly. Mr. Uglish tells me that you have the nearest thing to the eyeballs of a U. S. Senator, namely, the eyeballs of a mummy. The first time I am in New York I shall do myself the pleasure of calling upon you, when I trust you will be able to show me these; I am quite anxious to see them. Yours truly, T. A. E.",
+  "ground_truth": "Jan. 3, 1888 Dear Sir:- On Christmas Day in searching through various packages in my house for Christmas presents, I came across a package from yourself containing the beautiful samples which you so kindly sent me, and which had been mislaid by one of my servants. I regret exceedingly that this should have occurred and beg the acceptance of my thanks now for the curiosities, which, I assure you, I prize very highly. Mr. English tells me that you have the nearest thing to the eyeballs of a U.S. Kaldenberg Senator, namely, the eyeballs of a mummy. The first time I am in New York I shall do myself the pleasure of calling upon you, when I trust you will be able to show me these; I am quite anxious to see them. Yours truly, T.A.E.",
+  "metrics": {
+    "cer": 0.1075,
+    "wer": 0.125
+  },
+  "usage": {
+    "cost": 0.000162,
+    "prompt_tokens": 1129,
+    "completion_tokens": 201
+  },
+  "runtime_seconds": 0.0,
+  "run_date": "2026-06-25T13:45:09.955098",
+  "prompt_version": "v2_edison_context"
+}

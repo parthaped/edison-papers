@@ -1,0 +1,316 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8805AAJ2], Letter from Thomas Alva Edison to Arthur Edwin Kennelly, January 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8805AAJ2], Letter from Thomas Alva Edison to Arthur Edwin Kennelly, January 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": [
+                "[TAE autograph]  &quot;Sir Frederick Bramwell desires to deliver a lecture before the Royal Institution on some of my inventions. He desires descriptions, and such appatratus as I can furnish him Mr. Hamilton will leave for England in about 3 weeks with the phonograph to leave my agent there--Mr. H can be shewn here before he goes to work the apparatus.  The following I want got ready with descriptions.&quot;  Seven-page descriptive list follows:  motograph mirror galv; motograph relay; magnetic bridge; motograph telephone; volt indicator zero method made by lamp factory; phonoplex system; railroad induction teleg; new municipal lamp with central wire (lamp factory); continuous current transformer [one of the new motors driving a commutator, with a dozen induction coils in circle like a gramme ring &amp; commutated.  Speak to me about this so I can get John Ott to design it]###Get through Batchelor who will obtain from Machine Works the data about new rotating continuous current transformer tested at Machine Works]; &quot;new system of working train car railroad&quot; 2,000 volts reduced to 15 volts; working models of pyromag motor and generator; 100-foot magnet.",
+                "Supplied year and month"
+            ]
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": "Kennelly, Arthur Edwin"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Hamilton, Hugh De Coursey",
+                "Bramwell, Frederick Joseph"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1888-01-00"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Expositions, demonstrations, lectures",
+                "Phonoplex and railroad telegraphy",
+                "Electromotograph"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8805-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "121:198"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8805AAJ2"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8805AAJ2\">https://edisondigital.rutgers.edu/document/D8805AAJ2</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "1 January 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm121&#x2F;page&#x2F;n208&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 121</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AAJ2/eq0187.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 725,
+        "height": 946
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8805AAJ2",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/44531",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AAJ2/eq0187.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 725,
+                        "height": 946
+                    },
+                    "width": 725,
+                    "height": 946,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0187.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 725,
+                                "height": 946
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p1"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p2",
+                    "@type": "sc:Canvas",
+                    "label": "2",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AAJ2/eq0188.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 731,
+                        "height": 926
+                    },
+                    "width": 731,
+                    "height": 926,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/annotation/p0002-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0188.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 731,
+                                "height": 926
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p2"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p3",
+                    "@type": "sc:Canvas",
+                    "label": "3",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AAJ2/eq0189.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 733,
+                        "height": 931
+                    },
+                    "width": 733,
+                    "height": 931,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/annotation/p0003-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0189.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 733,
+                                "height": 931
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p3"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p4",
+                    "@type": "sc:Canvas",
+                    "label": "4",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AAJ2/eq0190.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 725,
+                        "height": 933
+                    },
+                    "width": 725,
+                    "height": 933,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/annotation/p0004-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0190.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 725,
+                                "height": 933
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p4"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p5",
+                    "@type": "sc:Canvas",
+                    "label": "5",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AAJ2/eq0191.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 741,
+                        "height": 928
+                    },
+                    "width": 741,
+                    "height": 928,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/annotation/p0005-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0191.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 741,
+                                "height": 928
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p5"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p6",
+                    "@type": "sc:Canvas",
+                    "label": "6",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AAJ2/eq0192.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 723,
+                        "height": 926
+                    },
+                    "width": 723,
+                    "height": 926,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/annotation/p0006-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0192.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 723,
+                                "height": 926
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p6"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p7",
+                    "@type": "sc:Canvas",
+                    "label": "7",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8805AAJ2/eq0193.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 722,
+                        "height": 933
+                    },
+                    "width": 722,
+                    "height": 933,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/annotation/p0007-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8805AAJ2/eq0193.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 722,
+                                "height": 933
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8805AAJ2/canvas/p7"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

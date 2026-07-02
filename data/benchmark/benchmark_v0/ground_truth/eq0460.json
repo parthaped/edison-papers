@@ -1,0 +1,34 @@
+{
+  "id": "eq0460",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "image_path": "images/eq0460.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8805AFX/eq0460.jpg",
+  "width": 704,
+  "height": 887,
+  "transcription": "My Dr Edison You are worth some 2 or more or less. I am on the brink of financial ruin-At this stage you accept without question every story you hear then charge me with stultifying a record of 18 years by “going back on you” and then in retaliation you turn and Knife me without the slightest Apparent hesitation. Do you not think I have earned the right to be heard before I am Condemned to total & irrevocable ruin Yours Truly E. H. Johnson I wrote you for an Apptmt-you dont reply-",
+  "metadata": {
+    "doc_id": "D8805AFX",
+    "date": "1888-08-30",
+    "timestamp": "30 August 1888",
+    "author": "Johnson, Edward Hibberd",
+    "recipient": "Edison, Thomas Alva",
+    "mentioned": null,
+    "subject": [
+      "Finances (TAE and family)",
+      "Stocks, bonds, and investments"
+    ],
+    "folder_id": "[D8805-F] Document File Series -- 1888",
+    "microfilm_id": "121:471",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "crossout"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "document_id": "et0696",
+  "method": "doctr",
+  "model": "docTR (FAST + CRNN VGG16)",
+  "doc_type": "Telegram",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "crossout",
+    "insertion"
+  ],
+  "page_count": 1,
+  "prediction": "(FROM) GOURAVD Loido 1887 I l IU May SJAAL  € Bauullon certure A luu - L ble PUX à Hamiclm Could dail anytiine but haldine hm tor Lalast 4 uapert uuproutuer 4 had pablie thibit hene guat Ouccead coLll Colle 4n soouohen he anne 90 A",
+  "ground_truth": "Edison Orange Important know Hamilton certain sailing if possible Hamilton could sail any time but holding him for latest & important improvements. had public exhibit here great success will cable you soon when he can go",
+  "metrics": {
+    "cer": 0.5409,
+    "wer": 1.2222
+  },
+  "runtime_seconds": 1.48,
+  "run_date": "2026-06-24T15:21:18.723648",
+  "prompt_version": null
+}

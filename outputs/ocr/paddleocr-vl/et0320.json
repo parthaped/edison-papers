@@ -1,0 +1,26 @@
+{
+  "document_id": "et0320",
+  "method": "paddleocr-vl",
+  "model": "PaddleOCR-VL-1.6 (0.9B)",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed"
+  ],
+  "page_count": 1,
+  "prediction": "NEW YORK. Má 15th, 1883. Thos. A. Edison, Esq., Orange, N.J. My dear Edison: As the Phonograph is of no use without the wax cylinders can't we patent the cylinder in Canada and allow the agents to manufacture, and thereby comply with the patent laws and give full protection to our entire trade by so doing? cockerill sends me the enclosed letter, which he took from the waste basket, to give us an idea of the thousand or more crank letters which they have received since the phonograph article was published. He has asked me to come up and see him in regard to furnishing them with Phonographs. I want to mention to you one fact which I may forget later on; without detracting anything from Iathrop's efforts in working up the press, Price of the Electrical Review did a great deal of good work by personally visiting a great many newspaper people and doing what he could to whoop the thing up. Notwithstanding the bad weather, the Phonograph at the Club is attracting crowds. I sent over one agent today and others will be coming",
+  "ground_truth": "My dear Edison:-As the Phonograph is of no use without the wax cylinders can’t we patent the cylinder in Canada and allow the agents to manufacture, and thereby comply with the patent laws and give full protection to our entire trade by so doing? Cockerill sends me the enclosed letter, which he took from the waste basket, to give us an idea of the thousand or more crank letters which they have received since the phonograph article was published. He has asked me to come up and see him in regard to furnishing them with Phonographs. I want to mention to you one fact which I may forget later on; without detracting anything from Lathrop’s efforts in working up the press, Price of the Electrical Review did a great deal of good work by personally visiting a great many newspaper people and doing what he could to whoop the thing up. Notwithstanding the bad weather, the Phonograph at the Club is attracting crowds. I sent over one agent today and others will be coming along very soon and I will have your school room in full blast very soon. Yours truly, E. T. Gilliland",
+  "metrics": {
+    "cer": 0.2672,
+    "wer": 0.2165
+  },
+  "usage": {
+    "cost": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  "runtime_seconds": 0.02,
+  "run_date": "2026-06-26T12:34:54.298912",
+  "prompt_version": null
+}

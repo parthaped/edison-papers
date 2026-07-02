@@ -1,0 +1,170 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818ACE/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8818ACE], Letter from Thomas Alva Edison to Edison Machine Works, Samuel Insull, January 30th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8818ACE], Letter from Thomas Alva Edison to Edison Machine Works, Samuel Insull, January 30th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "&quot;I am amaking arrangements with the Lamp Company, Bergmann &amp; Co. and the Light Co. (and I wish to make a similar arrangement with the Machine Works) for a weekly advance to cover the cost of experiements which I shall conduct in the interests of each of the four concerns.&quot; TAE then goes into detail about payment of the advances and their amount."
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": [
+                "Edison Machine Works",
+                "Insull, Samuel"
+            ]
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Edison Lamp Co",
+                "Bergmann &amp; Co"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1888-01-30"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "Financial operations (companies and organizations)",
+                "Research and development"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8818-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "122:62"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8818ACE"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8818ACE\">https://edisondigital.rutgers.edu/document/D8818ACE</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "30 January 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm122&#x2F;page&#x2F;n71&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 122</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8818ACE/er0061.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 701,
+        "height": 885
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8818ACE",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/45251",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818ACE/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818ACE/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8818ACE/er0061.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 701,
+                        "height": 885
+                    },
+                    "width": 701,
+                    "height": 885,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818ACE/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8818ACE/er0061.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 701,
+                                "height": 885
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8818ACE/canvas/p1"
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818ACE/canvas/p2",
+                    "@type": "sc:Canvas",
+                    "label": "2",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8818ACE/er0062.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 695,
+                        "height": 895
+                    },
+                    "width": 695,
+                    "height": 895,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8818ACE/annotation/p0002-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8818ACE/er0062.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 695,
+                                "height": 895
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8818ACE/canvas/p2"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

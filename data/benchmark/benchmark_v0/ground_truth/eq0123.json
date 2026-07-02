@@ -1,0 +1,36 @@
+{
+  "id": "eq0123",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "image_path": "images/eq0123.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8803AAK/eq0123.jpg",
+  "width": 715,
+  "height": 1115,
+  "transcription": "Chicago. May 5 1888. Dear Sir:-I am in search of a very thin, transparent, elastic Varnish or substance for coating our Type-writer stencil paper which will make it impervious to ink, and to be spread over the stencil sheet after we have paraffined the fiberous paper with a very thin coating. I have tried Collodion but with poor success as it does not adhere to the wax sufficiently well to make satisfactory work. You spoke to me, when last in your Laboratory, of a thin coating which could be used for this purpose or rather which could be used without the paraffine, and I thought perhaps it would be just what we are looking for to use in connection with the paraffine to make the sheets absolutely impervious to ink. If you can help us on this it will be appreciated. Yours very truly, A. B. Dick Compy <Dick Boil Linseed oil down to consistency of molasses takes a day- Coat wax & then expose to fumes or flow over it, Chloride of Sulphur- Experiment on glass plate till you get film of proper thinness evenness & flexibility- The action of the Sulphur on the oil is almost instantaneous when thin- E>",
+  "metadata": {
+    "doc_id": "D8803AAK",
+    "date": "1888-05-05",
+    "timestamp": "5 May 1888",
+    "author": "Dick, Albert Blake",
+    "recipient": "Edison, Thomas Alva",
+    "mentioned": null,
+    "subject": [
+      "Cellulose, resins, rubber, and related products",
+      "Electric pen and mimeograph",
+      "Chemicals, chemical products, and chemical processes"
+    ],
+    "folder_id": "[D8803-F] Document File Series -- 1888",
+    "microfilm_id": "121:133",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note",
+    "faded"
+  ]
+}

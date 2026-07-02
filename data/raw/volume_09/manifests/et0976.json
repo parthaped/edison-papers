@@ -1,0 +1,135 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8855AAE3/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8855AAE3], Letter from Johannes Braun to Thomas Alva Edison, February 4th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8855AAE3], Letter from Johannes Braun to Thomas Alva Edison, February 4th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "[On TAE laboratory letterhead]  &quot;Several gentlemen working in this laboratory expressed to me the wish to have lectures here in the elements of the writing.  I am ready to keep a course of lectures on the above named matter and should like to get allowed to use the lecture room for this purpose.  I should like to be able to the next lecture of Mr. Kennelly to talk to the said gentleman about the time of this lecture.  ### If you will be kind enough, Dear Sir, to allow me this you will very much oblige.&quot;  [TAE marg: All right If you lecture illustrate it with experiments otherwise these lectures are no use]"
+        },
+        {
+            "label": "Author",
+            "value": "Braun, Johannes"
+        },
+        {
+            "label": "Recipient",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "West Orange Laboratory",
+                "Kennelly, Arthur Edwin"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1888-02-04"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": "Expositions, demonstrations, lectures"
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8855-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "124:985"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8855AAE3"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8855AAE3\">https://edisondigital.rutgers.edu/document/D8855AAE3</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "4 February 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm124&#x2F;page&#x2F;n994&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 124</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8855AAE3/et0976.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 923,
+        "height": 720
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8855AAE3",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/47433",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8855AAE3/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8855AAE3/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8855AAE3/et0976.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 923,
+                        "height": 720
+                    },
+                    "width": 923,
+                    "height": 720,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8855AAE3/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8855AAE3/et0976.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 923,
+                                "height": 720
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8855AAE3/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

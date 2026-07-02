@@ -1,0 +1,37 @@
+{
+  "id": "eq1026",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "image_path": "images/eq1026.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/D8815AAK/eq1026.jpg",
+  "width": 685,
+  "height": 891,
+  "transcription": "Jan. 18, 88. Dear Miss Shine:- In reply to your letter of the 13th instant, I regret to say that I do not employ girls in my Laboratory. You might write to the Edison Lamp Co., East Newark, N.J., where a great many girls are employed. Yours truly, T.A.E.",
+  "metadata": {
+    "doc_id": "D8815AAK",
+    "date": "1888-01-18",
+    "timestamp": "18 January 1888",
+    "author": "Edison, Thomas Alva",
+    "recipient": "Shine, Mary E",
+    "mentioned": [
+      "Edison Lamp Co",
+      "West Orange Laboratory"
+    ],
+    "subject": [
+      "TAE opinions and prejudices",
+      "Labor"
+    ],
+    "folder_id": "[D8815-F] Document File Series -- 1888",
+    "microfilm_id": "121:1041",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "faded"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "document_id": "fp0512",
+  "method": "paddleocr-vl",
+  "model": "PaddleOCR-VL-1.6 (0.9B)",
+  "doc_type": "Letter",
+  "book_type": "Scrapbook/Clippings",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "marginal_note",
+    "long_document"
+  ],
+  "page_count": 1,
+  "prediction": "Une lettre autographe de M. Edman, L'illustre inventeur américain nous a fait l'honneur en nous écrire une lettre autographe dans laquelle il nous accuse réception de deux volumes que nous lui avions envoyés avec quelques exemplaires de La Nature contenant notre notice sur le Phonographe. Nous avons fait reprouize cette lettre, en la réduisant légèrement par les procédés du gillotage, pensant qu'elle intéresserait nos lecteurs en général et les amateurs de graphologie en particulier : Nous donnons la traduction de l'autographe ci-dessus pour ceux de nos lecteurs qui ne savent pas l'anglais : Mon cher Tissandier ; tous mes remerciements pour les deux livres et pour les exemplaires de La Nature. J'espère que vous viendrez à notre Exposition de 1892. Apportez avec vous un navire serien pratique. Je suis sûr que cela peut être fait, mais tout le monde paraît à ce sujet faire fausse route. Tout à vous : Thon. A. Eosson. Nous remerciens M. Edison de son aimable építro, et-nous ferons tout notre possible pour aller le voir à New-York en 1892. Le grand inventeur, en indiquant que les arônantes font fausse route, croît assurément qu'il faudrait expérimenter des appareils d'aviation et des éproplanes. Il a certainement raison en théorie, mais nous pensons que les ressources de la science actuelle ne permettent pas encore de faire pratiquement de l'aviation, tandis qu'il n'est pas impossible, dès aujourd'hui, de donner aux érostatifs allongés à hélicé une vitesse propre suffisante pour remonter des courants adriens d'intensité moyenne. Que le génie d'Edison nous apporte un moteur Mgmt. très légère, et nous trois le, pour à Res-York en ballon dirigible, lors de l'Exposition américaine de 1899. C. T. \"Edison, T.A. - Personal\" [BY SPECIAL WIRE.] FROM OUR OWN CORRESPONDENT. PARIS. Friday Night. September is gradually going out in splendid sunshine, and people soon more determined than ever to make the most of the opportunity afforded them by the fine weather, and to throng to the Exhibition in hundreds of thousands. The rush to the Champ do Mars is, in fact, just now as general as it was in the early days of the show, and the Exhibition restaurants are put on their mettle to supply their hungry guests with food and drink. The most hard-worked people on the Champ do Mars are perhaps the police inspectors, and they are looking forward to more onerous duties than ever now that the close of the Exhibition is at hand. These officials have had to control and keep in order what is really a city with a daily average population of 100,000 inhabitants of diverse nationalities, and it must be conceded that they have done their duty well. Mr. Edison, who sails to-morrow from Havro for New York, has been created a Commander of the Legion of Honour. He has at the same time received from M. Spuller a letter, in which the Minister for Foreign Affairs says that in conferring this distinction upon him the Government desired to express its appreciation of the very exceptional services which he had rendered to science. Le Figaro a dit qu'Edison a quitté Paris hier et qu'il a tenu a marquer son passage dans la capitale par une bonne œuvre. Voici la lettre que l'illustre Américain a fait adresser à M. Chautemps, président du conseil municipal : Monsieur le Président J'ai l'honneur de vous adresser ci-joint la somme de dix mille francs que M. Edison m'a chargé, avant son départ, de vous remettre pour les pauvres de Paris. Ce n'est à ses yeux qu'un faible témoignage de reconnaissance envers tous ceux qui ont contribué à faire de son séjour à Paris l'époque de sa vie qu'il aimera toujours le mieux à se rappeler et qui a reçu sa consécration la plus flattense par le diner que la municipalité a bien voulu lui offrir. Permettez, monsieur le Président, que la Compagnie que je représente se joigne à M. Edison pour vous exprimer ses plus sincères remerciements, et vouillez recevoir l'expression de ma considération distinguée et de mon entier dévouement. Louis RAU, Ad. délégué de la 01 $ ^{e} $ 01 $ ^{e} $ Edison M. Chautemps a fait aussitôt transmettre les dix mille francs à M. Peyron, directeur de l'Assistance publique.",
+  "ground_truth": "Aug 30 1889 Friend Tissandier Many thanks for the two books and the Copies of La Nature. I hope you will come to our exhibition in 1892. Bring a practical Aerial Ship with you- I am sure it can be done, but everyone seems to be on the wrong track. Yours Thos A Edison",
+  "metrics": {
+    "cer": 16.3258,
+    "wer": 13.1667
+  },
+  "usage": {
+    "cost": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  "runtime_seconds": 371.69,
+  "run_date": "2026-06-26T13:05:57.662585",
+  "prompt_version": null
+}

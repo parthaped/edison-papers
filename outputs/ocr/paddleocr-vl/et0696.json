@@ -1,0 +1,27 @@
+{
+  "document_id": "et0696",
+  "method": "paddleocr-vl",
+  "model": "PaddleOCR-VL-1.6 (0.9B)",
+  "doc_type": "Telegram",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "crossout",
+    "insertion"
+  ],
+  "page_count": 1,
+  "prediction": "Edition London May 14th 1888 Grung Important keyon Hamilton certain sailing of possible Hamilton could sail any time but holding him for the important improvement, had public exhibit here great success will cable un soon when he can go",
+  "ground_truth": "Edison Orange Important know Hamilton certain sailing if possible Hamilton could sail any time but holding him for latest & important improvements. had public exhibit here great success will cable you soon when he can go",
+  "metrics": {
+    "cer": 0.1864,
+    "wer": 0.3333
+  },
+  "usage": {
+    "cost": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  },
+  "runtime_seconds": 0.0,
+  "run_date": "2026-06-26T12:34:54.298912",
+  "prompt_version": null
+}

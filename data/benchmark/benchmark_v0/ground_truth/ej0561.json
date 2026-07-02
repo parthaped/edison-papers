@@ -1,0 +1,37 @@
+{
+  "id": "ej0561",
+  "page": 1,
+  "doc_type": "Technical Note",
+  "book_type": "Patent series",
+  "image_path": "images/ej0561.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/PT032ABM1/ej0561.jpg",
+  "width": 777,
+  "height": 992,
+  "transcription": "Dyer & Seeley Patent-Improvement in Iron Concentrating The object of this invention is to separate non magnetic iron ores from their gangue so the Concentrate will be sufficiently rich in iron for furnace use Draft Patent Application: Ore Milling October-December 1888 392 The invention consists in first pulverizing non magnetic Hemitite or specular iron ores to ten mesh or thereabout, bringing The same to a red heat. on cooling The particles will be magnetic and are Then run through the Magnetic Seperating Machine described in patent and in applications now pending- The trajectory of the falling magnetic particles being altered fall one side of a dividing board while the non magnetic particles fall on the other side- Claim process 1st crushing- 2nd heating to make it magnetic 3rd seperating by our seperator or any other magnetic seperator-\nEdison Dyer & S P.S. All ore milling patents are to be taken out in Canada for Long period- This also Edison",
+  "metadata": {
+    "doc_id": "PT032ABM1",
+    "date": "1888-10-01",
+    "timestamp": "1 October 1888",
+    "author": "Edison, Thomas Alva",
+    "recipient": null,
+    "mentioned": [
+      "Dyer and Seely",
+      "Seely, Henry W"
+    ],
+    "subject": [
+      "Patent application",
+      "Ore milling and separation"
+    ],
+    "folder_id": "[PT032ABM-F] Patent Series -- Patent Application Files",
+    "microfilm_id": "114:563",
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Thomas Edison National Historical Park",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "handwriting",
+    "marginal_note",
+    "crossout"
+  ]
+}

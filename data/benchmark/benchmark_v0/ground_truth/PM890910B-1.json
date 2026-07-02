@@ -1,0 +1,29 @@
+{
+  "id": "PM890910B-1",
+  "page": 1,
+  "doc_type": "Letter",
+  "book_type": "Published Materials",
+  "image_path": "images/PM890910B-1.jpg",
+  "image_url": "https://edisondigital.rutgers.edu/files/original/PM890910B/PM890910B-1.jpg",
+  "width": 325,
+  "height": 604,
+  "transcription": "Top Eiffel-Tower September 10-1889. To M. Eiffel the engineer, the brave builder of so gigantic original specimen of modern engineering from one who has the greatest respect and admiration for all engineers including the great engineer the Bon Dieu. Thomas-A. Edison.",
+  "metadata": {
+    "doc_id": "PM890910B",
+    "date": "1889-09-10",
+    "timestamp": "10 September 1889",
+    "author": "Edison, Thomas Alva",
+    "recipient": "Eiffel, Alexandre Gustave",
+    "mentioned": "Le Figaro",
+    "subject": [],
+    "folder_id": "[PA2-F] Published Works and Other Writings",
+    "microfilm_id": null,
+    "source": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University",
+    "rights": "Public Domain",
+    "license": "CC0 1.0 Universal"
+  },
+  "split": "test",
+  "known_challenges": [
+    "typed"
+  ]
+}

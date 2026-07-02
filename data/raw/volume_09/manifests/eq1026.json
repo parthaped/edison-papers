@@ -1,0 +1,138 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8815AAK/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8815AAK], Letter from Thomas Alva Edison to Mary E Shine, January 18th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8815AAK], Letter from Thomas Alva Edison to Mary E Shine, January 18th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "re your letter 13th, I regret to say that I do not employ girls in my Lab. You might write write to the Edison Lamp Co, East Newark, NJ, where a great many girls are employed."
+        },
+        {
+            "label": "Author",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Recipient",
+            "value": "Shine, Mary E"
+        },
+        {
+            "label": "Mentioned",
+            "value": [
+                "Edison Lamp Co",
+                "West Orange Laboratory"
+            ]
+        },
+        {
+            "label": "Date",
+            "value": "1888-01-18"
+        },
+        {
+            "label": "Type",
+            "value": "Letter"
+        },
+        {
+            "label": "Subject",
+            "value": [
+                "TAE opinions and prejudices",
+                "Labor"
+            ]
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8815-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "121:1041"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8815AAK"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8815AAK\">https://edisondigital.rutgers.edu/document/D8815AAK</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "18 January 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm121&#x2F;page&#x2F;n1051&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 121</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8815AAK/eq1026.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 685,
+        "height": 891
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8815AAK",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/45089",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8815AAK/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8815AAK/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8815AAK/eq1026.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 685,
+                        "height": 891
+                    },
+                    "width": 685,
+                    "height": 891,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8815AAK/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8815AAK/eq1026.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 685,
+                                "height": 891
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8815AAK/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

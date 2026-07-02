@@ -1,0 +1,132 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8850ABN/manifest",
+    "@type": "sc:Manifest",
+    "label": "[D8850ABN], Telegram from George Edward Gouraud to Thomas Alva Edison, May 14th, 1888",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "[D8850ABN], Telegram from George Edward Gouraud to Thomas Alva Edison, May 14th, 1888"
+        },
+        {
+            "label": "Editor's Notes",
+            "value": "&quot;Important know Hamilton certain sailing if possible.&quot;"
+        },
+        {
+            "label": "Author",
+            "value": "Gouraud, George Edward"
+        },
+        {
+            "label": "Recipient",
+            "value": "Edison, Thomas Alva"
+        },
+        {
+            "label": "Mentioned",
+            "value": "Hamilton, Hugh De Coursey"
+        },
+        {
+            "label": "Date",
+            "value": "1888-05-14"
+        },
+        {
+            "label": "Type",
+            "value": "Telegram"
+        },
+        {
+            "label": "Subject",
+            "value": "International business operations"
+        },
+        {
+            "label": "Folder ID",
+            "value": "[D8850-F] Document File Series -- 1888"
+        },
+        {
+            "label": "Microfilm ID",
+            "value": "124:701"
+        },
+        {
+            "label": "Document ID",
+            "value": "D8850ABN"
+        },
+        {
+            "label": "URL",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;edisondigital.rutgers.edu&#x2F;document&#x2F;D8850ABN\">https://edisondigital.rutgers.edu/document/D8850ABN</a>"
+        },
+        {
+            "label": "Rights",
+            "value": "Thomas Edison National Historical Park"
+        },
+        {
+            "label": "Publisher",
+            "value": "Thomas A. Edison Papers, School of Arts and Sciences, Rutgers University"
+        },
+        {
+            "label": "License",
+            "value": "CC0 1.0 Universal"
+        },
+        {
+            "label": "Timestamp",
+            "value": "14 May 1888"
+        },
+        {
+            "label": "Has Version",
+            "value": "<a class=\"uri-value-link\" target=\"_blank\" href=\"https&#x3A;&#x2F;&#x2F;archive.org&#x2F;details&#x2F;edisonmicrofilm124&#x2F;page&#x2F;n710&#x2F;mode&#x2F;1up\">Archive.org Viewer, Microfilm Series Reel 124</a>"
+        }
+    ],
+    "thumbnail": {
+        "@id": "https://edisondigital.rutgers.edu/files/medium/D8850ABN/et0696.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "width": 756,
+        "height": 480
+    },
+    "viewingDirection": "left-to-right",
+    "attribution": "CC0 1.0 Universal",
+    "related": {
+        "@id": "https://edisondigital.rutgers.edu/document/D8850ABN",
+        "format": "text/html"
+    },
+    "seeAlso": {
+        "@id": "https://edisondigital.rutgers.edu/api/items/45797",
+        "format": "application/ld+json"
+    },
+    "sequences": [
+        {
+            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8850ABN/sequence/normal",
+            "@type": "sc:Sequence",
+            "label": "Current Page Order",
+            "viewingDirection": "left-to-right",
+            "canvases": [
+                {
+                    "@id": "https://edisondigital.rutgers.edu/iiif/2/D8850ABN/canvas/p1",
+                    "@type": "sc:Canvas",
+                    "label": "1",
+                    "thumbnail": {
+                        "@id": "https://edisondigital.rutgers.edu/files/medium/D8850ABN/et0696.jpg",
+                        "@type": "dctypes:Image",
+                        "format": "image/jpeg",
+                        "width": 756,
+                        "height": 480
+                    },
+                    "width": 756,
+                    "height": 480,
+                    "images": [
+                        {
+                            "@id": "https://edisondigital.rutgers.edu/iiif/2/D8850ABN/annotation/p0001-image",
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "resource": {
+                                "@id": "https://edisondigital.rutgers.edu/files/original/D8850ABN/et0696.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "image/jpeg",
+                                "width": 756,
+                                "height": 480
+                            },
+                            "on": "https://edisondigital.rutgers.edu/iiif/2/D8850ABN/canvas/p1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
