@@ -1,0 +1,29 @@
+{
+  "page_id": "fh0240",
+  "method": "hybrid-paddle-qwen",
+  "prediction": "to you that I did not wish you to apply for these should to our patents. The second reason you will find in a letter which is doubtless in your files at the present time, written by Ch. Osgood, and restating in substance the instructions contained in his letter of the 23rd of November, the former being dated March 22nd 1888. The third reason is the various conversations which you had with myself and Ch. Osgood on this same subject when you were last in America, and the fourth reason I find embodied in your proposed contract relating to foreign countries, the first provision of which reads as follows: \"Either the said known further agrees that after the date of the existence of this contract being either of further inventions or improvements",
+  "usage": {
+    "prompt_tokens": 1330,
+    "completion_tokens": 160,
+    "total_tokens": 1490,
+    "cost": 0.000719,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000719,
+      "upstream_inference_prompt_cost": 0.000399,
+      "upstream_inference_completions_cost": 0.00032
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-05T00:06:44.709946"
+}

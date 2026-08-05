@@ -1,0 +1,29 @@
+{
+  "page_id": "fh0239",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "117 Aug 20th 87 Col. Jas. E. Bordman, Little Falls, N. Y. or more wood. Surrey, England. Dear Sir: Messrs. Dyer and Seely have referred to me your letter under date 7th inst., in which you state that you fail to understand the object of your not applying for patents in short term countries in connection with phonograph improvements, and stating furthermore that you had made applications for patents in short term countries in the matter of Cases 84 and 85. In reply to this letter I would say that there are several reasons why you should not make such applications, the object of which will appear later on. The first reason was contained in a letter dated November 23rd 1887 written by Mr. Dyer in which he told you that I had asked him to say",
+  "usage": {
+    "prompt_tokens": 1406,
+    "completion_tokens": 182,
+    "total_tokens": 1588,
+    "cost": 0.0007236,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0007236,
+      "upstream_inference_prompt_cost": 0.00037962,
+      "upstream_inference_completions_cost": 0.00034398
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:57:11.253452"
+}

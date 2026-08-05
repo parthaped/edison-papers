@@ -176,6 +176,12 @@ def run_vlm(img_path, model_id, prompt=VLM_PROMPT, retries=5):
         'temperature': 0,
         'max_tokens': 4096,
         'include_reasoning': False,
+        # Qwen3.6 is a hybrid-reasoning model. Left alone it can spend the entire max_tokens budget
+        # on internal reasoning and return content=None with finish_reason="length" -- which is what
+        # dropped 6-7 documents from each hybrid method. include_reasoning only hides reasoning from
+        # the response; this switches the generation off. Raising max_tokens does not help (12k
+        # tokens, still empty), and this path is ~27x cheaper on the pages that were failing.
+        'reasoning': {'enabled': False},
         'provider': {'ignore': ['Phala']},
     }).encode('utf-8')
 
@@ -188,12 +194,16 @@ def run_vlm(img_path, model_id, prompt=VLM_PROMPT, retries=5):
             })
             with urlopen(req, timeout=45) as resp:
                 result = json.loads(resp.read())
-            content = result.get('choices', [{}])[0].get('message', {}).get('content')
+            choice = (result.get('choices') or [{}])[0]
+            content = (choice.get('message') or {}).get('content')
             if content is None:
+                # Say *why* it was empty. Collapsing an API error, a truncation and a genuine null
+                # into one message is what made this take a day to diagnose.
+                detail = result.get('error') or f'finish_reason={choice.get("finish_reason")!r}'
                 if attempt < retries - 1:
                     time.sleep(5 * (attempt + 1))
                     continue
-                raise ValueError(f'Empty response after {retries} attempts')
+                raise ValueError(f'Empty response after {retries} attempts: {detail}')
             usage = result.get('usage', {})
             content = re.sub(r'\s*\n\s*', ' ', content).strip()
             return content, usage

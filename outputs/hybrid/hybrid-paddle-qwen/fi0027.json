@@ -1,0 +1,29 @@
+{
+  "page_id": "fi0027",
+  "method": "hybrid-paddle-qwen",
+  "prediction": "April 12, 1889. Col. Georg R. Gouraud, Little Menlo, Upper Norwood, Surrey, England. My Dear Sir: The proposition which you make in your letter of 25th ult., in regard to the exhibition of the phonograph in Paris, has marked a period beyond which I cannot go without expressing to you very fully the impression which you have made upon my mind, and upon the mind of the public at large, by the course you have pursued and are continuing in your business relations with myself. Had I yielded to my inclinations I would long ago have made this matter the subject of a communication to you, but the hope that you would eventually realize the impropriety of your methods and correct them without interference on my part has caused me to refrain hitherto from discussing the question personally. This letter is the evidence of my disappointment. I feel that in justice to myself and my interests I can no longer maintain a passive resistance - for while I have not before commented very freely upon your actions, I have said enough to convey to you something",
+  "usage": {
+    "prompt_tokens": 1380,
+    "completion_tokens": 224,
+    "total_tokens": 1604,
+    "cost": 0.000862,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000862,
+      "upstream_inference_prompt_cost": 0.000414,
+      "upstream_inference_completions_cost": 0.000448
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-05T00:07:24.294436"
+}

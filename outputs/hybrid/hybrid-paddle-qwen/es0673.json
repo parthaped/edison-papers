@@ -1,0 +1,29 @@
+{
+  "page_id": "es0673",
+  "method": "hybrid-paddle-qwen",
+  "prediction": "Thomas A. Edison, President. CHAS. BATHGELOR, Vice Pres. SAMUEL INSULL, Treas. & Genl. Manager. J. HUTCHINSON, Secretary. JOHN KRUESI, Asst. Genl. Mgr. The Edison Machine Works. No. 19 Dey Street, New York, N.Y. Jan. 13, 1883. Mr. Thos. A. Edison, Orange, N.J. Dear Sir: I saw Mr. Upton after leaving you this morning and have just conversed with Frazar's chief clerk through the telephone, and it seems to me that in view of the situation we are in duty bound to let the Japanese deal with Frazar and Company or let us not deal at all in this Country for the Edison Plant. Frazar and Company have sold about $75,000 of the product of the Edison Shops in Japan and outside of them we have done no business whatever. They have hired two experienced men in the interest of the Edison Light and now have them in Japan at work and under salary. They have sufficient amount of experience in Japan business to justify them in claiming that, in comparison, we know absolutely nothing about the Japanese business. The importance of keeping up a good trade in Japan is of much more moment to them than it is to you or any of the Edison Shops. It seems to me, for us to be led into opposing Frazar and Company as to their methods of doing business, by two strange Japanese, whom we know nothing about, is paying a poor compliment to Frazar and Company. It is not alone the interest of the Edison Machine Works which is involved, but it also involves Bergmann and Company and the Lamp Company. When the",
+  "usage": {
+    "prompt_tokens": 1127,
+    "completion_tokens": 370,
+    "total_tokens": 1497,
+    "cost": 0.00154464,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00154464,
+      "upstream_inference_prompt_cost": 0.00036064,
+      "upstream_inference_completions_cost": 0.001184
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T14:24:26.869324"
+}

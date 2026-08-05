@@ -1,0 +1,29 @@
+{
+  "page_id": "eq0193",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "\"Kohler Edison -Edison, New York\" From the Laboratory of Thomas. A. Edison. Orange, N.J. 1888 Small models (working) of the pyromagnetic Generator and also the pyromagnetic Motor, to illustrate the principle - See me about this Ott will have to design/show; Better set up that long magnet 100 feet long I think a see if what I stated is correct we can probably work this in Edison.",
+  "usage": {
+    "prompt_tokens": 949,
+    "completion_tokens": 98,
+    "total_tokens": 1047,
+    "cost": 0.00044145,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00044145,
+      "upstream_inference_prompt_cost": 0.00025623,
+      "upstream_inference_completions_cost": 0.00018522
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:54:22.811884"
+}

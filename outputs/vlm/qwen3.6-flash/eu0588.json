@@ -1,0 +1,29 @@
+{
+  "page_id": "eu0588",
+  "method": "qwen3.6-flash",
+  "prediction": "Edison Stop The World Mar. 24/89 EDITORIAL ROOMS World Building Park Row NEW YORK. March 30/89 Prof. Thos. A. Edison Dear Sir - We are greatly bothered by letters and people, concerning the bright star to be seen every evening in the western heavens. The belief has become universal that the star is an electric light designed by you and sent up every evening attached to a balloon.",
+  "usage": {
+    "prompt_tokens": 635,
+    "completion_tokens": 284,
+    "total_tokens": 919,
+    "cost": 0.0004385625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004385625,
+      "upstream_inference_prompt_cost": 0.0001190625,
+      "upstream_inference_completions_cost": 0.0003195
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 189,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-07-30T11:42:36.447914"
+}

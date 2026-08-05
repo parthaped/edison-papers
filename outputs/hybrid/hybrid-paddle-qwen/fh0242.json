@@ -1,0 +1,29 @@
+{
+  "page_id": "fh0242",
+  "method": "hybrid-paddle-qwen",
+  "prediction": "short term patent before any United States patent in the same connection have been issued you thereby limit the lives of any U.S. patents, and render them valid only so long as the short term patent is in force. In the matter of Cases 94 and 55 you have displayed an written and selfish disregard for interests of mine which you must have known were of more value to me than the short grants which you have obtained in obscure countries. In addition to this you have acted in direct opposition to my expressed wishes, and have furthermore violated the very first provision of a recording agreement which you proposed entering into with me. As my instructions to you in this connection were made to repeatedly",
+  "usage": {
+    "prompt_tokens": 1303,
+    "completion_tokens": 138,
+    "total_tokens": 1441,
+    "cost": 0.000707767,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000707767,
+      "upstream_inference_prompt_cost": 0.000376567,
+      "upstream_inference_completions_cost": 0.0003312
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-05T00:07:02.707488"
+}

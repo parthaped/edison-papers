@@ -1,0 +1,29 @@
+{
+  "page_id": "fh0241",
+  "method": "hybrid-paddle-qwen",
+  "prediction": "improvements as made by him or as he will furnish to the said Government such data information and drawings as may be necessary to enable the said Government to apply for and obtain Letters Patent upon each and every the invention aforesaid Provided however that the said Edison shall not be called upon to do anything which will prevent either the obtaining of Letters Patent upon such inventions or improvements in the United States or shorten the life of any such patents when obtained You are sufficiently well posted in patent affairs to know that in the case of shortening patents the date which controls is the date of application and consequently if you apply for a short",
+  "usage": {
+    "prompt_tokens": 1284,
+    "completion_tokens": 125,
+    "total_tokens": 1409,
+    "cost": 0.00081088,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00081088,
+      "upstream_inference_prompt_cost": 0.00041088,
+      "upstream_inference_completions_cost": 0.0004
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-05T00:06:53.128895"
+}

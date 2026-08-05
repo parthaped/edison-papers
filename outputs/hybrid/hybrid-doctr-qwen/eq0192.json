@@ -1,0 +1,29 @@
+{
+  "page_id": "eq0192",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "\"Cable-Address \"Edison, New York.\" From the Laboratory of Thomas A. Edison. Orange, N.J. 1888 Get through Batchelor who will obtain from Machine Co. the data about new relating Continuous Current transformer tested at Machine Works. New system of working tram Car Railroad, by using Current Continuous transformers with 2000 Volts all arranged in Multiple line and reducing the tension down to 15 Volts or connecting this line of to traffic rails at intervals, I will explain this to you\"",
+  "usage": {
+    "prompt_tokens": 980,
+    "completion_tokens": 110,
+    "total_tokens": 1090,
+    "cost": 0.00054722,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 960,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00054722,
+      "upstream_inference_prompt_cost": 0.00028322,
+      "upstream_inference_completions_cost": 0.000264
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:54:17.477555"
+}

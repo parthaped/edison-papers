@@ -1,0 +1,29 @@
+{
+  "page_id": "eq0188",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "\"Electric Advertiser, Edison, New York.\" From the Laboratory of Thomas A. Edison. Orange, N.J. 1888 Matograph Mirror Galvanometer now making Test this for maximum sensibility + give its good and bad points - See that Mr O H has the old hand screw press set up on Couple dozen Chalk Cylinders made a lamp stand and scale should be sent with it - The spot of light showed be clearly defined to show Audience The apparatus to be run by one of the new Motors now making Matograph Relay now making - get great resistance it works through with me Daniel - a sounder goes with this also Key and one of the new motors drive it - Put up that Magnetic Bridge and if you find it gives accurate results, we will send that -",
+  "usage": {
+    "prompt_tokens": 1049,
+    "completion_tokens": 161,
+    "total_tokens": 1210,
+    "cost": 0.00058752,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00058752,
+      "upstream_inference_prompt_cost": 0.00028323,
+      "upstream_inference_completions_cost": 0.00030429
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:53:46.277110"
+}

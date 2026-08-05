@@ -1,0 +1,29 @@
+{
+  "page_id": "fi0030",
+  "method": "hybrid-paddle-qwen",
+  "prediction": "Col. G. R. G. -4- connection, but you were evidently quite prepared to sacrifice me so long as an opportunity was afforded you of making a little money. Your suggestion is capable of no other explanation, and it is of just such inconsiderate action in your relations with me that I complain. I simply wish to say in conclusion that when I gave you permission to use my name in Europe, in connection with the introduction of the phonograph, the permission was bounded by limits of reason and propriety and conveyed no license to take undue or uncalled for liberties with it. My associates acting in my name must understand that my personality is a factor demanding respect and consideration and that there are no bonds of any nature whatever strong enough to bind me to a business relationship from which these elements have been eliminated. Yours truly, Thomas A. Edison",
+  "usage": {
+    "prompt_tokens": 1324,
+    "completion_tokens": 173,
+    "total_tokens": 1497,
+    "cost": 0.00097728,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00097728,
+      "upstream_inference_prompt_cost": 0.00042368,
+      "upstream_inference_completions_cost": 0.0005536
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-05T00:08:08.546412"
+}

@@ -1,0 +1,29 @@
+{
+  "page_id": "fh0241",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "119 improvements as made by him or as will be made to the said Invention such data information and drawings as may be necessary to enable the said Governor to apply for and obtain Letters Patent upon such improvements the same as aforesaid Provided however that the said Indian State shall be called upon to do anything which will prevent either the obtaining of Letters Patent upon such inventions or improvements in the United States or shorten the life of any such patents when obtained You are sufficiently well posted in patent affairs to know that in the case of shortening patents the date which controls is the date of application and consequently if you apply for a short",
+  "usage": {
+    "prompt_tokens": 1397,
+    "completion_tokens": 127,
+    "total_tokens": 1524,
+    "cost": 0.00061722,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00061722,
+      "upstream_inference_prompt_cost": 0.00037719,
+      "upstream_inference_completions_cost": 0.00024003
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:57:36.474645"
+}

@@ -49,6 +49,10 @@ def load_results():
             continue
         for f in sorted(out_dir.glob('*.json')):
             d = json.loads(f.read_text(encoding='utf-8'))
+            # The runner caches per-page predictions in the same directory for resume support.
+            # Those carry no 'metrics' and are not documents -- only doc-level records are scored.
+            if 'metrics' not in d:
+                continue
             doc_id = d.get('document_id', f.stem)
             d['_is_outlier'] = doc_id in OUTLIER_IDS
             results.append(d)

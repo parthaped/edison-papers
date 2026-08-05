@@ -1,0 +1,29 @@
+{
+  "page_id": "eq0189",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "Cable Address \"Edison, New York\" From the Laboratory of Thomas A. Edison. Orange, N.J. 1888 The Matagraph Telephone now making arranged to talk very loud & provided with a good Edison transmitter. Talking showed be heard 300 feet away otherwise we will not audit it - Volt Indicator zero method now in use in Engine room & made by the Lamp factory The Phonoplex System Consisting of 3 stations with Phonoplex & Morse at each Station, We have these instruments already set up - Hamilton understands this system - have him explain it to you - Jate will give you printed matter relating to it also data as to number of Railroads using it in this Country -",
+  "usage": {
+    "prompt_tokens": 1029,
+    "completion_tokens": 147,
+    "total_tokens": 1176,
+    "cost": 0.00055566,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00055566,
+      "upstream_inference_prompt_cost": 0.00027783,
+      "upstream_inference_completions_cost": 0.00027783
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:53:52.634784"
+}

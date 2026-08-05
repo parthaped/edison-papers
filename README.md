@@ -19,7 +19,7 @@ future database integration and model training.
 
 - **8 methods** benchmarked: 2 local OCR, 4 cloud VLMs, 2 hybrid pipelines.
 - **26 evaluated documents** from Volume 9 (2 outliers excluded), labeled with challenge tags.
-- **Best method:** `hybrid-paddle-qwen` — **CER 0.199 / WER 0.270**.
+- **Best method:** `hybrid-paddle-qwen` — **CER 0.198 / WER 0.261**.
 - Evaluation broken down **by document challenge** (handwriting, typed, faded, crossout, etc.).
 - A polished **Streamlit review app** (`app/`) for human correction, tagging, and JSON export.
 
@@ -33,11 +33,11 @@ future database integration and model training.
 
 | Method | Type | Docs | Avg CER | Avg WER | Total Cost | Prompt Tok | Completion Tok |
 |--------|------|-----:|--------:|--------:|-----------:|-----------:|---------------:|
-| **hybrid-paddle-qwen** | Hybrid | 19 | **0.1992** | **0.2698** | $0.1801 | 29,329 | 62,516 |
-| hybrid-doctr-qwen | Hybrid | 20 | 0.2189 | 0.2791 | $0.2019 | 32,454 | 70,806 |
-| qwen3.6-27b | VLM | 25 | 0.2254 | 0.2850 | $0.5692 | 46,052 | 202,890 |
-| qwen3.6-flash | VLM | 25 | 0.2359 | 0.3002 | $0.1747 | 46,604 | 147,486 |
-| llama-4-scout | VLM | 25 | 0.2391 | 0.3311 | $0.0134 | 82,781 | 9,106 |
+| **hybrid-paddle-qwen** | Hybrid | 26 | **0.1980** | **0.2607** | $0.1984 | 51,354 | 66,640 |
+| qwen3.6-27b | VLM | 26 | 0.2179 | 0.2757 | $0.5791 | 47,923 | 207,565 |
+| hybrid-doctr-qwen | Hybrid | 26 | 0.2203 | 0.2784 | $0.2331 | 57,065 | 80,702 |
+| llama-4-scout | VLM | 26 | 0.2335 | 0.3236 | $0.0141 | 86,205 | 9,639 |
+| qwen3.6-flash | VLM | 26 | 0.2349 | 0.2988 | $0.1792 | 47,898 | 151,330 |
 | paddleocr-vl | OCR-VL | 26 | 0.2440 | 0.3196 | local | – | – |
 | mistral-small-3.2 | VLM | 26 | 0.4516 | 0.5031 | $0.0089 | 61,389 | 13,789 |
 | doctr | OCR | 26 | 0.5162 | 0.8233 | local | – | – |
@@ -52,13 +52,13 @@ future database integration and model training.
 
 | Challenge | doctr | qwen3.6-27b | qwen3.6-flash | llama-4-scout | mistral-small-3.2 | paddleocr-vl | hybrid-doctr-qwen | hybrid-paddle-qwen |
 |-----------|------:|------------:|--------------:|--------------:|------------------:|-------------:|------------------:|-------------------:|
-| handwriting   | 0.526 | 0.249 | 0.270 | 0.258 | 0.248 | 0.269 | 0.249 | **0.216** |
-| typed         | 0.431 | 0.195 | 0.207 | 0.206 | 0.516 | 0.210 | 0.171 | **0.133** |
-| marginal_note | 0.490 | 0.238 | 0.251 | 0.206 | 0.256 | 0.237 | 0.237 | **0.184** |
-| faded         | 0.371 | 0.113 | 0.120 | 0.190 | 0.132 | 0.190 | **0.110** | 0.140 |
-| crossout      | 0.688 | 0.321 | 0.340 | 0.332 | 0.362 | 0.300 | 0.322 | **0.272** |
-| insertion     | 0.543 | 0.269 | 0.295 | 0.225 | **0.217** | 0.279 | 0.244 | 0.220 |
-| long_document | 0.609 | 0.068 | 0.082 | 0.151 | 1.079 | 0.114 | 0.066 | **0.055** |
+| handwriting   | 0.526 | 0.249 | 0.268 | 0.258 | 0.248 | 0.269 | 0.253 | **0.226** |
+| typed         | 0.431 | 0.186 | 0.207 | 0.199 | 0.516 | 0.210 | 0.190 | **0.162** |
+| marginal_note | 0.490 | 0.238 | 0.248 | 0.206 | 0.256 | 0.237 | 0.238 | **0.202** |
+| faded         | 0.371 | 0.113 | 0.120 | 0.190 | 0.132 | 0.190 | **0.110** | 0.118 |
+| crossout      | 0.688 | 0.321 | 0.340 | 0.332 | 0.362 | **0.300** | 0.332 | 0.305 |
+| insertion     | 0.543 | 0.269 | 0.295 | 0.225 | 0.217 | 0.279 | 0.249 | **0.197** |
+| long_document | 0.609 | 0.061 | 0.082 | 0.141 | 1.079 | 0.114 | 0.063 | **0.055** |
 
 *Values are average CER; `n` per cell varies. Best per row in **bold**.*
 
@@ -70,9 +70,9 @@ future database integration and model training.
 
 ### Key findings
 
-1. **Best overall:** `hybrid-paddle-qwen` (CER 0.199) — PaddleOCR-VL layout + Qwen refinement.
-2. **Best for typed text:** `hybrid-paddle-qwen` (CER 0.133).
-3. **Best for handwriting:** `hybrid-paddle-qwen` (CER 0.216).
+1. **Best overall:** `hybrid-paddle-qwen` (CER 0.198) — PaddleOCR-VL layout + Qwen refinement.
+2. **Best for typed text:** `hybrid-paddle-qwen` (CER 0.162).
+3. **Best for handwriting:** `hybrid-paddle-qwen` (CER 0.226).
 4. **Best for faded documents:** `hybrid-doctr-qwen` (CER 0.110).
 5. **docTR (local OCR)** is fast but struggles badly with handwriting and layout (CER 0.516).
 6. **Hybrid ≠ guaranteed win:** hybrid pipelines help most on typed/long documents; on some

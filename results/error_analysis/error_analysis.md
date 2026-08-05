@@ -27,8 +27,9 @@ visible text, but ground truth only covers the English portion.
 
 ## Best Performing Documents (CER < 0.1)
 
-**qwen3.6-27b** (8 docs):
+**qwen3.6-27b** (9 docs):
   - D8818AAJ: CER=0.027 [typed, faded, insertion, long_document]
+  - D8959ADX: CER=0.031 [typed, long_document]
   - ew0305: CER=0.035 [handwriting, typed, marginal_note]
   - LB029076: CER=0.037 [typed, faded]
   - xx0093: CER=0.057 [handwriting, marginal_note, long_document]
@@ -48,11 +49,12 @@ visible text, but ground truth only covers the English portion.
   - LB025117: CER=0.080 [handwriting, long_document]
   - D8818ACE: CER=0.087 [typed, marginal_note]
 
-**llama-4-scout** (5 docs):
+**llama-4-scout** (6 docs):
   - ew0305: CER=0.054 [handwriting, typed, marginal_note]
   - LB029076: CER=0.060 [typed, faded]
   - xx0093: CER=0.075 [handwriting, marginal_note, long_document]
   - D8818ACE: CER=0.090 [typed, marginal_note]
+  - D8959ADX: CER=0.092 [typed, long_document]
   - es0321: CER=0.097 [handwriting, typed, marginal_note, long_document]
 
 **mistral-small-3.2** (8 docs):
@@ -72,24 +74,29 @@ visible text, but ground truth only covers the English portion.
   - xx0093: CER=0.091 [handwriting, marginal_note, long_document]
   - D8818AAJ: CER=0.097 [typed, faded, insertion, long_document]
 
-**hybrid-doctr-qwen** (8 docs):
+**hybrid-doctr-qwen** (10 docs):
   - D8818AAJ: CER=0.017 [typed, faded, insertion, long_document]
+  - D8959ADX: CER=0.032 [typed, long_document]
   - ew0305: CER=0.034 [handwriting, typed, marginal_note]
   - LB029076: CER=0.036 [typed, faded]
   - ej0428: CER=0.072 [handwriting, marginal_note, crossout]
   - LB028810: CER=0.076 [handwriting, long_document]
   - es0321: CER=0.083 [handwriting, typed, marginal_note, long_document]
+  - LB025117: CER=0.086 [handwriting, long_document]
   - xx0093: CER=0.086 [handwriting, marginal_note, long_document]
   - D8818ACE: CER=0.088 [typed, marginal_note]
 
-**hybrid-paddle-qwen** (8 docs):
+**hybrid-paddle-qwen** (11 docs):
   - ew0305: CER=0.024 [handwriting, typed, marginal_note]
   - D8818AAJ: CER=0.029 [typed, faded, insertion, long_document]
+  - LB029076: CER=0.031 [typed, faded]
+  - D8959ADX: CER=0.033 [typed, long_document]
   - D8907AAX: CER=0.050 [handwriting, typed, marginal_note]
   - ej0428: CER=0.052 [handwriting, marginal_note, crossout]
   - xx0093: CER=0.058 [handwriting, marginal_note, long_document]
   - es0321: CER=0.064 [handwriting, typed, marginal_note, long_document]
   - LB028810: CER=0.069 [handwriting, long_document]
+  - LB025117: CER=0.080 [handwriting, long_document]
   - D8818ACE: CER=0.090 [typed, marginal_note]
 
 ## Challenge-Specific Observations
@@ -98,34 +105,34 @@ visible text, but ground truth only covers the English portion.
 
 - doctr: avg CER=0.526 (n=22)
 - qwen3.6-27b: avg CER=0.249 (n=22)
-- qwen3.6-flash: avg CER=0.270 (n=21)
+- qwen3.6-flash: avg CER=0.268 (n=22)
 - llama-4-scout: avg CER=0.258 (n=22)
 - mistral-small-3.2: avg CER=0.248 (n=22)
 - paddleocr-vl: avg CER=0.269 (n=22)
-- hybrid-doctr-qwen: avg CER=0.249 (n=17)
-- hybrid-paddle-qwen: avg CER=0.216 (n=17)
+- hybrid-doctr-qwen: avg CER=0.253 (n=22)
+- hybrid-paddle-qwen: avg CER=0.226 (n=22)
 
 ### Typed
 
 - doctr: avg CER=0.431 (n=17)
-- qwen3.6-27b: avg CER=0.195 (n=16)
-- qwen3.6-flash: avg CER=0.207 (n=16)
-- llama-4-scout: avg CER=0.206 (n=16)
+- qwen3.6-27b: avg CER=0.186 (n=17)
+- qwen3.6-flash: avg CER=0.207 (n=17)
+- llama-4-scout: avg CER=0.199 (n=17)
 - mistral-small-3.2: avg CER=0.516 (n=17)
 - paddleocr-vl: avg CER=0.211 (n=17)
-- hybrid-doctr-qwen: avg CER=0.171 (n=13)
-- hybrid-paddle-qwen: avg CER=0.133 (n=11)
+- hybrid-doctr-qwen: avg CER=0.190 (n=17)
+- hybrid-paddle-qwen: avg CER=0.162 (n=17)
 
 ### Marginal Note
 
 - doctr: avg CER=0.490 (n=12)
 - qwen3.6-27b: avg CER=0.238 (n=12)
-- qwen3.6-flash: avg CER=0.251 (n=11)
+- qwen3.6-flash: avg CER=0.248 (n=12)
 - llama-4-scout: avg CER=0.206 (n=12)
 - mistral-small-3.2: avg CER=0.256 (n=12)
 - paddleocr-vl: avg CER=0.237 (n=12)
-- hybrid-doctr-qwen: avg CER=0.237 (n=11)
-- hybrid-paddle-qwen: avg CER=0.184 (n=11)
+- hybrid-doctr-qwen: avg CER=0.238 (n=12)
+- hybrid-paddle-qwen: avg CER=0.202 (n=12)
 
 ### Faded
 
@@ -136,7 +143,7 @@ visible text, but ground truth only covers the English portion.
 - mistral-small-3.2: avg CER=0.132 (n=5)
 - paddleocr-vl: avg CER=0.190 (n=5)
 - hybrid-doctr-qwen: avg CER=0.110 (n=5)
-- hybrid-paddle-qwen: avg CER=0.140 (n=4)
+- hybrid-paddle-qwen: avg CER=0.118 (n=5)
 
 ### Crossout
 
@@ -146,8 +153,8 @@ visible text, but ground truth only covers the English portion.
 - llama-4-scout: avg CER=0.332 (n=6)
 - mistral-small-3.2: avg CER=0.362 (n=6)
 - paddleocr-vl: avg CER=0.300 (n=6)
-- hybrid-doctr-qwen: avg CER=0.322 (n=4)
-- hybrid-paddle-qwen: avg CER=0.272 (n=5)
+- hybrid-doctr-qwen: avg CER=0.332 (n=6)
+- hybrid-paddle-qwen: avg CER=0.305 (n=6)
 
 ### Insertion
 
@@ -157,16 +164,16 @@ visible text, but ground truth only covers the English portion.
 - llama-4-scout: avg CER=0.225 (n=5)
 - mistral-small-3.2: avg CER=0.217 (n=5)
 - paddleocr-vl: avg CER=0.279 (n=5)
-- hybrid-doctr-qwen: avg CER=0.244 (n=3)
-- hybrid-paddle-qwen: avg CER=0.220 (n=4)
+- hybrid-doctr-qwen: avg CER=0.249 (n=5)
+- hybrid-paddle-qwen: avg CER=0.197 (n=5)
 
 ### Long Document
 
 - doctr: avg CER=0.609 (n=6)
-- qwen3.6-27b: avg CER=0.068 (n=5)
+- qwen3.6-27b: avg CER=0.062 (n=6)
 - qwen3.6-flash: avg CER=0.082 (n=6)
-- llama-4-scout: avg CER=0.151 (n=5)
+- llama-4-scout: avg CER=0.141 (n=6)
 - mistral-small-3.2: avg CER=1.079 (n=6)
 - paddleocr-vl: avg CER=0.113 (n=6)
-- hybrid-doctr-qwen: avg CER=0.066 (n=4)
-- hybrid-paddle-qwen: avg CER=0.055 (n=4)
+- hybrid-doctr-qwen: avg CER=0.063 (n=6)
+- hybrid-paddle-qwen: avg CER=0.055 (n=6)

@@ -1,0 +1,29 @@
+{
+  "page_id": "eq0187",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "Cable Address \"Edison, New York\" From the Laboratory of Thomas A. Edison. Orange, N.J. 1888 Kennelly — Sir Frederick Bramwell desires to deliver a lecture before the Royal Institution on some of my inventions — He desires descriptions, and such apparatus as I can furnish him Mr. Hamiltan will leave for England in about 3 weeks with the phonograph to learn my agent there — Mr H can be shown here before he goes how to work the apparatus The following I want got ready with descriptions —",
+  "usage": {
+    "prompt_tokens": 999,
+    "completion_tokens": 111,
+    "total_tokens": 1110,
+    "cost": 0.0006549,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0006549,
+      "upstream_inference_prompt_cost": 0.0002997,
+      "upstream_inference_completions_cost": 0.0003552
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:53:39.794643"
+}

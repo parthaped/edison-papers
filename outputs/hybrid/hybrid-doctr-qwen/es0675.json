@@ -1,0 +1,29 @@
+{
+  "page_id": "es0675",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "1888-01-13 THOMAS A. EDISON, President. CHAS. BATCHELOR, Vice Pres't. SAMUEL INSULL, Treas. & Genl. Manager. J. HUTCHINSON, Secretary. JOHN KRUEGER, Asst. Genl. Mgr. General Office and Works SCHENECTADY, N.Y. The Edison Machine Works No. 19 Dey Street. New York, N.Y. Cable Address, \"EDISON, New York.\" T.A.E.& Co. Jan. 13, 1888. carry out the policy which they have in doing our business, unless they are permitted to do it their own way. If they had taken hold of our business in a half-hearted manner, there might be some excuse for our attempting to dictate to them, but in view of the fact that they started and have carried on our business in a most liberal and systematic manner, it is certainly very bad grace for us to put up our judgment as to what they ought to do, as against their own, and our insisting upon having our method adopted, will result in paralizing and demoralizing the Agency. Frazar and Company expressed themselves very strongly and you may be sure that unless they are permitted to handle this Niwa case, in their own way, it will throw a wet blanket on our Japanese business. I think there is only one course to take and that is for you to tell Niwa that the provisions of your contract with Frazar give them exclusively the Japanese business, and that not being familiar with the details of your contract you failed to remember this when you conversed with them. They will probably want you to give them your assurance that Frazar and Company's figures are not too high and I think you can conscientiously do this, for they made considerable of a reduction from their first figures. Niwa said that he considered Frazar and Company's figures only about 11% higher than they would be if the cost were taken and 12% added.",
+  "usage": {
+    "prompt_tokens": 1206,
+    "completion_tokens": 430,
+    "total_tokens": 1636,
+    "cost": 0.0017378,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0017378,
+      "upstream_inference_prompt_cost": 0.0003618,
+      "upstream_inference_completions_cost": 0.001376
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:56:31.640109"
+}

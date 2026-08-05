@@ -1,0 +1,29 @@
+{
+  "page_id": "fi0029",
+  "method": "hybrid-paddle-qwen",
+  "prediction": "Under cover of exciting public interest in the phonograph you have adopted a plan which retards the progress of real business and keeps the instrument before people as a curiosity with which they may make themselves familiar for a slight consideration, and so long as this preliminary system continues to pay, it appears to be your intention to maintain it. Nothing of the kind was contemplated by me when I consented to your handling the business. I believed that you would pursue genuine business methods and never dreamed that you would side-track the whole enterprise for the purpose of gaining time to involve in a series of playground side-shows which do far more harm to your real interests than can ever be compensated for by the temporary gain which they ensure. I do not now refer to any one particular effort which you have made - some of your plans have been excellent, others just the opposite - and it is the latter which result in rendering nugatory all of your better and higher endeavors and produce a general effect that savors too much of the style of enterprise peculiar to a certain class of phrenologists and ventriloquists. You have simply let your desire to make quick money run away with your better judgment. Your proposition in regard to the Paris Exposition is a step too far. It cannot be that you are so blind to all sense of propriety as to be unable to see the position in which I would be placed were you to have carried out your intention in this",
+  "usage": {
+    "prompt_tokens": 1439,
+    "completion_tokens": 289,
+    "total_tokens": 1728,
+    "cost": 0.00142785,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00142785,
+      "upstream_inference_prompt_cost": 0.00064755,
+      "upstream_inference_completions_cost": 0.0007803
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-05T00:07:59.976988"
+}

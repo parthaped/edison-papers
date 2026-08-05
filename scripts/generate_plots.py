@@ -167,8 +167,20 @@ def plot_per_doc_scatter():
     print('  -> per_doc_cer_scatter.png')
 
 
+def _exp_radial_scale(v, k=3.0):
+    """Maps a [0, 1] score onto [0, 1] radial position with exponential (not linear) growth:
+    f(0)=0, f(1)=1, and the derivative increases with v. Most methods' per-challenge scores
+    (1 - CER) cluster in a narrow high band (roughly 0.7-0.95), where a plain linear radius
+    barely separates them visually; this spreads that cluster out near the rim while
+    compressing the low-value region near center, so real performance gaps between methods
+    are actually visible rather than all lines overlapping near the edge."""
+    return (np.exp(k * v) - 1) / (np.exp(k) - 1)
+
+
 def plot_method_radar():
-    """Radar chart showing method strengths across challenge types."""
+    """Radar chart showing method strengths across challenge types. Radial axis is exponential
+    (see _exp_radial_scale), not linear -- gridlines are labeled with the underlying 1-CER value
+    at each transformed radius so the nonlinear spacing is still readable."""
     fig, ax = plt.subplots(figsize=(8, 8), subplot_kw=dict(polar=True))
 
     categories = [CH_LABELS[c] for c in CHALLENGES]
@@ -181,7 +193,8 @@ def plot_method_radar():
         for ch in CHALLENGES:
             ch_data = summary[method]['by_challenge'].get(ch)
             # Invert: lower CER = better, so use 1 - CER for radar
-            vals.append(1 - ch_data['avg_cer'] if ch_data else 0)
+            raw = 1 - ch_data['avg_cer'] if ch_data else 0
+            vals.append(_exp_radial_scale(max(raw, 0)))
         vals += vals[:1]
         ax.plot(angles, vals, 'o-', linewidth=2, label=LABELS[method].replace('\n', ' '),
                 color=COLORS[method])
@@ -190,7 +203,14 @@ def plot_method_radar():
     ax.set_xticks(angles[:-1])
     ax.set_xticklabels(categories, fontsize=9)
     ax.set_ylim(0, 1)
-    ax.set_title('Method Strengths by Challenge\n(higher = better, 1-CER)', fontsize=13, fontweight='bold', y=1.08)
+    # Gridlines at meaningful 1-CER values, placed at their exponentially-scaled radius --
+    # the labels stay in the original (linear, interpretable) units even though the rings
+    # they sit on are not evenly spaced.
+    tick_vals = [0.5, 0.7, 0.8, 0.9, 0.95, 1.0]
+    ax.set_yticks([_exp_radial_scale(v) for v in tick_vals])
+    ax.set_yticklabels([f'{v:.2f}' for v in tick_vals], fontsize=7)
+    ax.set_title('Method Strengths by Challenge\n(higher = better, 1-CER, exponential scale)',
+                 fontsize=13, fontweight='bold', y=1.08)
     ax.legend(loc='upper right', bbox_to_anchor=(1.3, 1.1), fontsize=10)
 
     plt.tight_layout()

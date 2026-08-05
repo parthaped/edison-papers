@@ -1,0 +1,29 @@
+{
+  "page_id": "eq0190",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "\"Cable Address 'Edison, New York.' From the Laboratory of Thomas A. Edison. Orange, N.J. 1888 Railroad Induction system - Get apparatus for this, it consists of a regular telephone at both ends for receiving two induction coils with vibrating diaphragms in front of them and a key to control the vibrations Two parallel wire are put up a few feet from each other Hamilton also understands this system - Gilhool can get you all the printed matter relating to this system .",
+  "usage": {
+    "prompt_tokens": 968,
+    "completion_tokens": 103,
+    "total_tokens": 1071,
+    "cost": 0.0007137,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0007137,
+      "upstream_inference_prompt_cost": 0.0004356,
+      "upstream_inference_completions_cost": 0.0002781
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:54:02.281452"
+}

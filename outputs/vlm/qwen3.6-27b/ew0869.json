@@ -1,0 +1,29 @@
+{
+  "page_id": "ew0869",
+  "method": "qwen3.6-27b",
+  "prediction": "[ENCLOSURE] Copy letter from Colonel Gouraud to Mr Edison. 9th September, 1889. Dear Sir, In confirming my letter of the 7th inst, it is of course understood that my order therein referred to, will be filled only with Phonographs of the latest type containing the improvements which you described to me in Paris, even though this should involve delay in the first shipment, anxious as I am to have it as early as possible. It is obviously important that Phonographs that are first put out over here should be in all respects the very best, as they will be tremendously criticised if they do not realise expectations. I know that you appreciate this and could have no other idea in your mind, but I write this more with the object of asking you to give very positive instructions to the Works to this effect, lest through oversight or any other reason, they should fill any portion of the order with other than the latest Phonographs. The experience of everybody here with regard to the phonograms with the grooves inside is that they slip very badly, so much so as to seriously interfere with any practical use of the machine. My personal experience with these phonograms since my return from Paris, confirms this statement. In other respects they seem to be better than those that came before. I feel no doubt in my own mind, that if any of these Phonographs that I have thus far received had been put into use with other than experts they would have seriously injured the prospects of the business; and I must therefore make it a condition that the Phonographs which are shipped to me under my order above referred to, are either accompanied with phonograms that will not slip, by reason of some modifications in their construction or that the machine shall have some device attached to it, which shall prevent their slipping. At a very important exhibition of the Phonograph here yesterday, the phonogram slipped to such an extent as to make an exceedingly prejudicial impression. I may mention that the slipping was not attributable to any alteration in the depth of the turning off knife, or the tracking of the recorder, which was set so as to be heard only to the fast degree. We have already written you in regard to the washer spring on the Spectacle head, and have explained to you personally its weakness. We have had to change them all here.",
+  "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 1987,
+    "total_tokens": 2922,
+    "cost": 0.0042545,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0042545,
+      "upstream_inference_prompt_cost": 0.0002805,
+      "upstream_inference_completions_cost": 0.003974
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-07-30T11:36:53.093739"
+}

@@ -1,0 +1,29 @@
+{
+  "page_id": "es0674",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "THOMAS A. EDISON, President. CHAS. BATCHELOR, Vice Prest. SAMUEL INSULL, Treas. & Genl. Manager. J. HUTCHINSON, Secretary. JOHN KRAUESI, Ass't. Genl. Mang. The Edison Machine Works No. 19 Dey Street, New York, N.Y Jan. 13, 1888. Japanese went to Bergmann's Shop they had to go with a representative of Frazar and Company, and Bergmann refused to quote any prices except list, leaving the discounts to be arranged entirely by Frazar. We stand in the position of claiming to exercise better judgment than Frazar and Company in dealing with these Japanese and I think it is preposterous for any of us to think that we can do it better than Frazar and Company. This aside from the just claim which Frazar and Company has in the premises, that their Agency should be respected. It is utterly useless to attempt to carry on business in such a territory, if any stray \"Jap\" who happens to be in New York can go behind our Agents and get prices less than quoted by our official recognized Agent. We have no assurance whatever that the price quoted by Frazar and Company is more than he can get, and it is utterly unreasonable for us to suppose that we can keep the European manufacturers out of Japan by quoting low prices. Siemens & Halske have their representative already in Japan, and as far as low prices will bring business, that far they will go and we can do nothing to prevent it. The only thing which will be most likely to sustain the volume of our business in Japan, is to be represented on the ground by a reputable Agent. This is worth ten times as much as to have a poor Agency and to sell goods cheap in New York. Frazar and Company assure me that they cannot",
+  "usage": {
+    "prompt_tokens": 1369,
+    "completion_tokens": 395,
+    "total_tokens": 1764,
+    "cost": 0.00111618,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00111618,
+      "upstream_inference_prompt_cost": 0.00036963,
+      "upstream_inference_completions_cost": 0.00074655
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:55:16.511750"
+}

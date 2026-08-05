@@ -1,0 +1,27 @@
+{
+  "document_id": "eq0460",
+  "method": "hybrid-paddle-qwen",
+  "model": "PaddleOCR-VL + Qwen3.6-27b",
+  "doc_type": "Letter",
+  "book_type": "Document",
+  "known_challenges": [
+    "handwriting",
+    "typed",
+    "crossout"
+  ],
+  "page_count": 1,
+  "prediction": "Johnson 17. TO My Dr Edison MEMORANDUM. FROM THE EDISON ELECTRIC LIGHT CO. 16 & 19 BROAD ST. New York Aug 30th 188 You are worth some 2 or 3. More or less. I ask on the brink of financial ruin - At this stage you accept without question every story you hear then charge me with stillifying a record of 18 years by \"Going back on you\" And then in MEMORANDUM. FROM THE EDISON ELECTRIC LIGHT CO. 16 & 19 BROAD ST. retaliation you turn and bribe me without the slightest apparent hesitation - Do you not think I have learned the right to be heard before I am condemned to total irrevocable ruin Yours Truly I invite you for an Appital am dont rebel- C.A. Schoonover",
+  "ground_truth": "My Dr Edison You are worth some 2 or more or less. I am on the brink of financial ruin-At this stage you accept without question every story you hear then charge me with stultifying a record of 18 years by “going back on you” and then in retaliation you turn and Knife me without the slightest Apparent hesitation. Do you not think I have earned the right to be heard before I am Condemned to total & irrevocable ruin Yours Truly E. H. Johnson I wrote you for an Apptmt-you dont reply-",
+  "metrics": {
+    "cer": 0.4701,
+    "wer": 0.5806
+  },
+  "usage": {
+    "cost": 0.000699,
+    "prompt_tokens": 899,
+    "completion_tokens": 183
+  },
+  "runtime_seconds": 460.66,
+  "run_date": "2026-08-04T14:06:09.613299",
+  "prompt_version": "v2_edison_context"
+}

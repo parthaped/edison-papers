@@ -1,0 +1,29 @@
+{
+  "page_id": "es0676",
+  "method": "hybrid-doctr-qwen",
+  "prediction": "1399-01-13 THOMAS A. EDISON, President. CHAS. BATCHELOR, Vice-Pres. SAMUEL INSULL, Treas. & Genl. Manager. J. HUTCHINSON, Secretary. JOHN KRUESI, Asst. Genl. Mgr. The Edison Machine Works. No. 19 Dey Street. New York, N. Y Jan. 13, 1888. If you will write a letter to me telling me to go to them and explain that you were in error in failing to remember that Frazar and Company Agency gave them exclusive rights and that you think their figures right, I will go to them as soon as I get the letter and settle it in this way, which seems to me the only right course for us to take. Yours very truly, J. Hutchinson, Sec'y.",
+  "usage": {
+    "prompt_tokens": 1233,
+    "completion_tokens": 189,
+    "total_tokens": 1422,
+    "cost": 0.00069012,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00069012,
+      "upstream_inference_prompt_cost": 0.00033291,
+      "upstream_inference_completions_cost": 0.00035721
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-08-04T13:56:40.291073"
+}

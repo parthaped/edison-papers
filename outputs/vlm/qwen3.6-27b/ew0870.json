@@ -1,0 +1,29 @@
+{
+  "page_id": "ew0870",
+  "method": "qwen3.6-27b",
+  "prediction": "[ENCLOSURE] We find that the small determining point on the repro- ducer wears out the record, and shall be glad to know if anything will be done to obviate this in the new machine. April 28, 1891.",
+  "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 2688,
+    "total_tokens": 3624,
+    "cost": 0.0056112,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0056112,
+      "upstream_inference_prompt_cost": 0.00026208,
+      "upstream_inference_completions_cost": 0.00534912
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2470,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "run_date": "2026-07-30T11:41:59.710149"
+}
